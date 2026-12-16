@@ -1,0 +1,5 @@
+M4_euler_minus_rings_to_plus	build 24 s	test 39 s	exit 101	failed_tests 34	CAUGHT
+M5_area3d_div_to_mul	build 25 s	test 48 s	exit 101	failed_tests 4	CAUGHT
+M6_twice_signed_area_body_to_zero	build 47 s	test 58 s	exit 0	failed_tests 0	MISSED
+M7_self_cross_guard_lt_to_le	build 41 s	test 56 s	exit 101	failed_tests 3	CAUGHT
+done 2026-12-02T21:42:40Z

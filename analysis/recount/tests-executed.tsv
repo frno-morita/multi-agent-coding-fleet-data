@@ -1,0 +1,29 @@
+# log: analysis/recount/raw/cargo-test-e0324546.log; provenance: analysis/recount/raw/cargo-test-e0324546.env
+# log complete: yes, exit=0
+# command: cargo test --workspace --locked --no-fail-fast
+# commit: e0324546 (study-end commit of code/northern-lights); checkout: git archive e0324546, extracted into an empty directory (no submodule working tree involved)
+# rustc: rustc 1.97.1 (8bab26f4f 2026-07-14), host aarch64-apple-darwin, LLVM 22.1.6 | cargo: cargo 1.97.1 (c980f4866 2026-06-30) | toolchain source: analysis/recount/raw/cargo-test-e0324546.env
+# machine: Apple M4 Pro, 14 cores (10 performance + 4 efficiency), macOS 26.7.3; run date: 2026-12-02; profile: test (debug, unoptimized + debuginfo), cold target directory
+# note: The checkout path is replaced by "<checkout of e0324546>" in the log. Nothing else is edited.
+# build profile: test [unoptimized + debuginfo]; compile step finished in 19.82 s; whole command wall 53.615 s (user 121.90 s, sys 12.41 s)
+# finished_s is the harness's own 'finished in' per binary (test execution only, no build); task.sh test-total = sum of passed over all binaries
+binary_kind	package	crate_dir	target	src	binary	running	passed	failed	ignored	measured	filtered_out	finished_s	listed_ok	listed_ignored	listed_failed	status
+unit (lib)	aurora-kernel	crate	lib:aurora	src/lib.rs	target/debug/deps/aurora-afdd659db7137c9a	2186	2183	0	3	0	0	22.17	2183	3	0	complete
+integration	aurora-kernel	crate	test:gate	tests/gate.rs	target/debug/deps/gate-f7fe6eabfa301d02	10	10	0	0	0	0	0.05	10	0	0	complete
+integration	aurora-kernel	crate	test:purity	tests/purity.rs	target/debug/deps/purity-557cd172d2446065	33	33	0	0	0	0	0.49	33	0	0	complete
+integration	aurora-kernel	crate	test:registry_reachability	tests/registry_reachability.rs	target/debug/deps/registry_reachability-1aaee8ed75715883	23	23	0	0	0	0	0.27	23	0	0	complete
+integration	aurora-kernel	crate	test:replay_determinism	tests/replay_determinism.rs	target/debug/deps/replay_determinism-73536f3cebd1e862	3	2	0	1	0	0	0.01	2	1	0	complete
+integration	aurora-kernel	crate	test:subtract_band_walk	tests/subtract_band_walk.rs	target/debug/deps/subtract_band_walk-b384f88295d8ba6a	3	3	0	0	0	0	0.02	3	0	0	complete
+integration	aurora-kernel	crate	test:undo	tests/undo.rs	target/debug/deps/undo-67fe30eb6e4877e2	5	5	0	0	0	0	0.00	5	0	0	complete
+unit (example)	aurora-kernel	crate	example:check	examples/check.rs	target/debug/examples/check-ea7b80490a37bb6c	11	11	0	0	0	0	0.01	11	0	0	complete
+unit (example)	aurora-kernel	crate	example:perf-baseline	examples/perf/baseline_driver.rs	target/debug/examples/perf_baseline-b7e754fa2909dc0f	5	5	0	0	0	0	0.00	5	0	0	complete
+unit (lib)	aurora-service	crate-service	lib:aurora_service	src/lib.rs	target/debug/deps/aurora_service-2433718de729a7af	66	66	0	0	0	0	0.02	66	0	0	complete
+unit (bin)	aurora-service	crate-service	bin:aurora-service	src/bin/aurora-service.rs	target/debug/deps/aurora_service-8f05fef488b19ded	6	6	0	0	0	0	0.00	6	0	0	complete
+unit (lib)	aurora-wasm	crate-wasm	lib:aurora_wasm	src/lib.rs	target/debug/deps/aurora_wasm-5368b305ce6942d6	0	0	0	0	0	0	0.00	0	0	0	complete
+integration	aurora-wasm	crate-wasm	test:shaders	tests/shaders.rs	target/debug/deps/shaders-0fe6a37e9f9fd8b9	22	22	0	0	0	0	0.07	22	0	0	complete
+doc-test	aurora-kernel	crate	doc:aurora	(rustdoc)	Doc-tests aurora	27	27	0	0	0	0	6.21	27	0	0	complete
+doc-test	aurora-service	crate-service	doc:aurora_service	(rustdoc)	Doc-tests aurora_service	1	0	0	1	0	0	0.00	0	1	0	complete
+doc-test	aurora-wasm	crate-wasm	doc:aurora_wasm	(rustdoc)	Doc-tests aurora_wasm	0	0	0	0	0	0	0.00	0	0	0	complete
+TOTAL non-doc (lib+bin+example+integration)						2373	2369	0	4	0	0	23.11	2369	4	0	13 binaries
+TOTAL doc-tests						28	27	0	1	0	0	6.21	27	1	0	3 binaries
+TOTAL all binaries						2401	2396	0	5	0	0	29.32	2396	5	0	16 binaries

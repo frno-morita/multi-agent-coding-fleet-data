@@ -1,0 +1,2103 @@
+## bash: /opt/homebrew/bin/bash GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin25.6.0)
+## shellcheck: version: 0.11.0
+## uptime: 22:27  up 22 days,  4:56, 2 users, load averages: 5.11 6.17 4.87
+## start 2026-12-02T21:27:46Z
+  ok    the sandbox copy differs by the two delays AND the cache-home rewrite, nothing else
+  ok    and its cache home is INSIDE the sandbox, so a suite entry can never skip a real gate
+task.sh selftest -- script under test: /work/probes/A1/tree/scripts/task.sh
+sandbox: /work/probes/A1/tmp/aurora-selftest.Ztgw3n (chunks run in sandboxes of their own)
+chunks: 14, up to 14 at once
+[selftest] chunk progress: 0 of 14 chunks started (up to 14 at once)
+[selftest] chunk 1 of 14 started: the prelude-expect_ guard fails RED on a planted call (TOOL-258)
+[selftest] chunk 3 of 14 started: TOOL-73: status collapses the DONE MAJORITY to one line, --full
+[selftest] chunk 4 of 14 started: --wait: the supported way through, and it waits on nothing else
+[selftest] chunk 2 of 14 started: mine / release / done accept a claim made by ANOTHER SESSION of the
+[selftest] chunk 5 of 14 started: lint: waiver ACCOUNTING -- listed == declared == counted, so a lint
+[selftest] chunk 6 of 14 started: mint: usage errors refuse before touching anything
+[selftest] chunk 8 of 14 started: commit: usage errors refuse before touching the repository
+[selftest] chunk 7 of 14 started: stats: one telemetry row per session, derived from the opencode
+[selftest] chunk 9 of 14 started: workspace: created detached at the board tip, its build cache its
+[selftest] chunk 11 of 14 started: file writes in the claim's tree (TOOL-255): a claimed filer in the
+[selftest] chunk 12 of 14 started: workspace remove: refuses dirty trees and unlanded commits, removes
+[selftest] chunk 14 of 14 started: start/finish (TOOL-76): the fixture rows, committed and landed so a
+[selftest] chunk 10 of 14 started: land: the RACE -- the loser rebases onto the winner, re-runs the
+[selftest] chunk 13 of 14 started: workspace: TWENTY at once (the Stage B acceptance count) -- each
+[selftest] chunk 11 of 14 finished (finished 1 of 14, started 14, running: 1,3,4,2,5,6,8,7,9,12,14,10,13)
+[selftest] chunk 8 of 14 finished (finished 2 of 14, started 14, running: 1,3,4,2,5,6,7,9,12,14,10,13)
+[selftest] chunk 9 of 14 finished (finished 3 of 14, started 14, running: 1,3,4,2,5,6,7,12,14,10,13)
+[selftest] chunk 12 of 14 finished (finished 4 of 14, started 14, running: 1,3,4,2,5,6,7,14,10,13)
+[selftest] chunk 2 of 14 finished (finished 5 of 14, started 14, running: 1,3,4,5,6,7,14,10,13)
+[selftest] chunk 14 of 14 finished (finished 6 of 14, started 14, running: 1,3,4,5,6,7,10,13)
+[selftest] chunk 13 of 14 finished (finished 7 of 14, started 14, running: 1,3,4,5,6,7,10)
+[selftest] chunk 7 of 14 finished (finished 8 of 14, started 14, running: 1,3,4,5,6,10)
+[selftest] chunk 10 of 14 finished (finished 9 of 14, started 14, running: 1,3,4,5,6)
+[selftest] chunk 3 of 14 finished (finished 10 of 14, started 14, running: 1,4,5,6)
+[selftest] chunk 6 of 14 finished (finished 11 of 14, started 14, running: 1,4,5)
+[selftest] chunk 1 of 14 finished (finished 12 of 14, started 14, running: 4,5)
+[selftest] chunk 5 of 14 finished (finished 13 of 14, started 14, running: 4)
+[selftest] chunk 4 of 14 finished (finished 14 of 14, started 14, running: )
+[selftest] all 14 chunks finished (finished 14 of 14, started 14, running: )
+[selftest] chunk 1 of 14: the prelude-expect_ guard fails RED on a planted call (TOOL-258) (sequential, --jobs 1)
+
+the prelude-expect_ guard fails RED on a planted call (TOOL-258)
+  ok    a planted prelude expect_eq call turns the guard red
+  ok    and the red output names the offending line
+
+the OUT matchers survive a pipe-buffer-crossing OUT (the macOS
+parallel flake): grep -c, never grep -q, so no SIGPIPE-under-pipefail
+  ok    expect_out finds the needle across the pipe buffer
+  ok    expect_no_out stays correct across the pipe buffer
+  ok    expect_out_re matches across the pipe buffer
+
+usage and unknown input (TOOL-1 shipped a regression here precisely
+because it asserted the exit code and never the OUTPUT)
+  ok    unknown subcommand -> exit 2
+  ok    unknown subcommand prints usage
+  ok    usage lists claim
+  ok    usage lists session
+  ok    usage lists mint (TOOL-52)
+  ok    usage documents exit codes
+  ok    usage documents exit 3
+  ok    usage documents exit 4 (TOOL-47)
+  ok    usage documents exit 5 (TOOL-63)
+  ok    usage lists the wait flag
+  ok    usage lists the fused start (TOOL-76)
+  ok    usage lists the fused finish (TOOL-76)
+  ok    usage lists test-total (TOOL-385)
+  ok    usage lists cargo-test (TOOL-392)
+  ok    usage does not bleed the shebang
+  ok    usage does not bleed source lines
+  ok    claim with no id -> exit 2
+  ok    show with no id -> exit 2
+  ok    done with no id -> exit 2
+  ok    release with no id -> exit 2
+  ok    show unknown id -> exit 2
+  ok    claim unknown id -> exit 2
+  ok    done unknown id -> exit 2
+  ok    start with no id -> exit 2
+  ok    and says what it wanted
+  ok    start of an unknown id -> exit 2
+  ok    a second bare word is refused (the caller slot is single) -> exit 2
+  ok    an unknown flag never falls through into the caller slot -> exit 2
+  ok    finish with no id -> exit 2
+  ok    and says what it wanted
+  ok    finish of an unknown id -> exit 2
+  ok    finish with no message -> exit 2
+  ok    the missing message is named
+  ok    finish never absorbs a conflicted replay's flags (TOOL-67) -> exit 2
+  ok    pointing at the command that owns them
+
+read-only subcommands
+  ok    status on a clean board -> exit 0
+  ok    status shows an available task
+  ok    status shows a blocked task
+  ok    status names the unmet dependency
+  ok    next with work available -> exit 0
+  ok    next lists the available task, wave annotated (TOOL-329)
+  ok    next hides the blocked task
+  ok    next prints file ownership
+  ok    show a known task -> exit 0
+  ok    show reports state
+  ok    cross-references are silent with no PLAN.md to read
+  ok    show reports unmet deps
+  ok    mine with no claims (TOOL-1: this used to report failure) -> exit 0
+  ok    mine says so when nothing is claimed
+
+claim / release
+  ok    claim an available task -> exit 0
+  ok    claim confirms ownership
+  ok    claim creates the ref on the board
+  ok    and the ref's blob records the owner
+  ok    claim a task another agent holds -> exit 1
+  ok    claim a blocked task -> exit 1
+  ok    claim a second task with the same owner -> exit 0
+  ok    claim warns about a duplicate owner name
+  ok    mine with live claims -> exit 0
+  ok    mine lists the first claim
+  ok    mine lists the second claim
+  ok    mine for an owner with nothing -> exit 0
+  ok    mine filters by owner
+  ok    test-total on a fixture log -> exit 0
+  ok    the exact TOTAL sentence over several binaries and a label mix
+  ok    a log with no 'test result:' line is not an error -> exit 0
+  ok    but prints NOTHING -- it must not answer '0' for a log that never ran tests
+  ok    a missing logfile is a usage-class error -> exit 2
+  ok    test-total with no logfile -> exit 2
+  ok    and says what it wanted
+  ok    release a held claim -> exit 0
+  ok    release an already-released claim is not an error -> exit 0
+  ok    release removes the ref from the board
+
+two CLONES race one claim (MIGRATION.md section 5's acceptance): the
+board is the arbiter, so exactly one wins and the loser is told who --
+the mkdir contract, now holding across working trees and machines
+  ok    of two racing clones exactly one claims A and the other is refused
+  ok    and the loser's refusal names the actual winner, read back off the board
+  ok    status from the second clone -> exit 0
+  ok    shows the claim whoever's tree made it
+  ok    with its owner
+  ok    claims (the run-mode menu's live-claim fact) from the second clone -> exit 0
+  ok    lists the same holder
+
+staleness is VISIBLE (MIGRATION.md section 5): a ref cannot be dated
+by eyeballing a directory, so status/claims mark a claim older than
+24h -- the takeover recipe (release, re-claim) is unchanged
+  ok    a month-old claim is flagged on the board listing
+  ok    and by claims
+  ok    which names the takeover recipe
+  ok    a stale claim still refuses a rival -- flagging is not releasing -> exit 1
+  ok    the documented takeover path still works -> exit 0
+  ok    and clears the board
+
+an unreachable board REFUSES, never guesses (MIGRATION.md section 5:
+no command falls back to local state and calls it the board)
+  ok    the script under test still declares board_sync's production backoff, sleep 0.4
+  ok    and the copy these cases drive backs off at 0.02s instead
+  ok    a claim exists before the outage -> exit 0
+  ok    status with the board gone refuses -> exit 1
+  ok    and says exactly that
+  ok    it does NOT present the claimed row as free
+  ok    claim with the board gone refuses -> exit 1
+  ok    with the same message
+  ok    mine refuses too: local leftovers are not the board -> exit 1
+  ok    restoring the remote restores every command -> exit 0
+  ok    and the claim was on the board all along, untouched
+  ok    cleanup: release the outage-test claim -> exit 0
+
+session ids: raised-by names a SESSION, not an agent (TOOL-21, D33).
+Six names serve dozens of sessions, so the suffix is what makes a
+raised-by value mean one run -- while OWNERSHIP still keys on the stem
+  ok    session with no stem and no AURORA_AGENT refuses -> exit 2
+  ok    and names the vocabulary rather than inventing a stem
+  ok    session mints <stem>.<utc date>-<utc time>-<pid>
+  ok    the export hint goes to stderr, so $(task.sh session) captures the value alone
+  ok    two mints in the same second differ (a bare date was measured insufficient: two corona and two borealis sessions ran on 2026-08-07)
+  ok    an AURORA_AGENT that already names a session is echoed, not re-minted
+  ok    a bare AURORA_AGENT is the stem to mint from
+  ok    an explicit stem argument is reduced to its stem
+  ok    and re-minted rather than echoed, so it cannot hand back a stale session id
+  ok    session creates no claim state
+  ok    session pushes nothing into refs/aurora/claims
+  ok    session records refs/aurora/sessions/<id> on the board (D74)
+
+the duplicate-owner guard keys on the STEM (D33's load-bearing half:
+comparing the full owner string would make two sessions of one agent
+read as two agents, DELETING the warning the suffix exists to preserve)
+  ok    a second session of one stem still claims (warn, not refuse) -> exit 0
+  ok    two SESSIONS of one stem still trip the duplicate guard
+  ok    and the warning names the other SESSION in full, so 'me, earlier' is distinguishable from 'someone else'
+  ok    a bare name and a session of that stem are ONE agent
+  ok    a different stem claims cleanly -> exit 0
+  ok    two different stems are two different agents
+
+claim REFUSES an owner that names nobody (TOOL-28, D53). The owner
+column has genuinely held 'deck-397636' -- claim's own whoami-and-pid
+fallback, a string identifying no agent, which nothing ever refused
+  ok    an owner matching neither accepted shape is refused -> exit 2
+  ok    and the board is untouched: no ref is created
+  ok    the refusal says what is wrong
+  ok    and how to obtain an id that does name somebody
+  ok    the owner 'me' is refused -> exit 2
+  ok    the owner 'agent' is refused -> exit 2
+  ok    the owner 'opencode' is refused -> exit 2
+  ok    the owner 'tester' is refused -> exit 2
+  ok    a BARE vocabulary stem is still accepted -> exit 0
+  ok    and is recorded as given, not rewritten
+  ok    a minted session id is accepted -> exit 0
+  ok    a minted id is accepted whatever its stem: it still names a run -> exit 0
+  ok    an unknown stem with a malformed tag matches neither shape -> exit 2
+  ok    and claims nothing
+  ok    no owner argument and no AURORA_AGENT is refused, not invented -> exit 2
+  ok    and again nothing is claimed
+  ok    the refusal names the command that mints an id
+
+the id survives WITHOUT an environment variable (D53's second half):
+'session' records what it mints and 'claim' reads it back. Measured
+three times now -- an export in one tool call is EMPTY in the next
+  ok    session records the id it minted
+  ok    and records exactly the string it printed on stdout
+  ok    the record directory ignores itself
+  ok    with a pattern covering everything it holds
+  ok    claim with no owner and no environment resolves the record -> exit 0
+  ok    and says so, so a misattribution is visible in the output
+  ok    the lock records the minted id, not a whoami fallback
+  ok    with two sessions recorded, claim refuses rather than choose -> exit 2
+  ok    and lists the candidates, so the right one can be passed
+  ok    nothing is claimed while it is ambiguous
+  ok    an explicit argument outranks the records -> exit 0
+  ok    and is what gets recorded
+  ok    AURORA_AGENT still wins where it survives -> exit 0
+  ok    and the records are not consulted
+  ok    session with no stem and no environment echoes the one recorded id
+  ok    session refuses to pick between two recorded ids -> exit 2
+  ok    and still names the vocabulary rather than inventing one
+  ok    a recorded session is not a claim
+  ok    and the board still offers the work -> exit 0
+  ok    with the recorded stem's task still available
+
+a record a LIVE claim depends on is not overwritten (IDEA-151, folded
+into TOOL-49): measured on the real board -- a second agent's 'session
+substorm' destroyed the id that was holding F1, and with it the only
+recovery path a harness that drops AURORA_AGENT leaves
+  ok    the recorded id takes a claim -> exit 0
+  ok    a second mint on a live stem still returns a new id
+  ok    and the record still names the session holding the claim
+  ok    preserving the record is a warning, not a refusal -> exit 0
+  ok    the mint says the record was left alone
+  ok    and names the session that owns it
+  ok    and the claim that makes it load bearing
+  ok    so the promise that a bare claim finds this id is withdrawn
+  ok    the holder still recovers its own id from the record
+  ok    a fresh mint on an idle stem is a new id
+  ok    and it replaces the record, the ordinary case being untouched
+
+running-session guards on the D74 sessions namespace (TOOL-65, promotes
+IDEA-147): every guard above keys on live CLAIMS, so a session holding
+none is invisible -- which is how two agents ran one stem for a whole
+session and one of them re-derived the other's measurement from scratch
+  ok    a claim beside a CLAIMLESS session of the same stem still succeeds (warn, never refuse: an agent that died and came back under its own stem is the documented recovery) -> exit 0
+  ok    and the claim really is on the board
+  ok    the warning names today's other session on the stem -- which holds nothing, so every claim-keyed guard above it is silent
+  ok    and labels it as holding nothing, which IS the IDEA-147 gap
+  ok    a session from another day is not today's: scope is the DATE inside the id (a string compare -- bash 3.2 has no date arithmetic)
+  ok    and the pre-existing duplicate-owner guard stayed silent, so this is a NEW signal rather than the old one re-worded
+  ok    a claim under a different stem -> exit 0
+  ok    a session on another stem is not reported: the guard keys on the stem, like every other ownership question (D33)
+  ok    claiming AS that very session -> exit 0
+  ok    your own id is excluded, or the warning would fire on every claim any session ever makes
+
+and the same fact is available BY TOOL, not only at claim time:
+'is somebody else on my stem right now?' is one command
+  ok    mine for a stem -> exit 0
+  ok    lists today's sessions beside the claims
+  ok    including the claimless one no claim listing can show
+  ok    and only today's
+  ok    saying what 'today' can and cannot mean, since D74 ships visibility and not lifecycle
+  ok    a session that DOES hold a claim is labelled with it, so 'me, an hour ago' stays distinguishable from 'someone else'
+  ok    claims with no live claim at all -> exit 0
+  ok    still leads with its own answer, unchanged
+  ok    and the one command the run-mode menu reads now says how many agents it cannot see
+  ok    pointing at the command that lists them
+  ok    and the note stays quiet when every session today is accounted for by a claim
+
+a dep added to a row a live claim holds (IDEA-147's SECOND shape: F1
+was flipped to blocked six minutes into someone else's claim, and
+'status' prints such a row as a plain 'claimed')
+  ok    lint reports the held row that stopped being claimable
+  ok    and names the dependency that flipped it
+  ok    and the holder nothing else will tell
+  ok    the report is NOT a finding -- same exit code with and without it, because a finding would redden every session's D18 queue report until an unrelated agent released a claim
+  ok    and nothing is said when no claim is held at all
+  ok    nor when the held row's deps are met: the report is about rows that MOVED, not about claims
+
+no aurora-* temp survives a command (TOOL-388): the board/verify/
+rebase mktemps were removed at their call sites, including the exit
+paths that used to strand the very log a refusal printed
+  ok    status/next/lint leave no aurora-* temp behind (board_sync's fetch temp)
+  ok    a refused 'done' removes the verify log its refusal printed
+[selftest] chunk 2 of 14: mine / release / done accept a claim made by ANOTHER SESSION of the (sequential, --jobs 1)
+
+mine / release / done accept a claim made by ANOTHER SESSION of the
+same stem -- an agent that died and came back is the case, not an edge
+  ok    mine <stem> finds a claim made by a session of that stem -> exit 0
+  ok    and prints the SESSION that holds it, not the stem
+  ok    mine <another session of the stem> finds it too
+  ok    a different stem is still filtered out
+  ok    mine with no argument splits AURORA_AGENT too
+  ok    release accepts a claim another session of the stem made -> exit 0
+  ok    and the claim ref is gone
+  ok    done accepts a claim another session of the stem made -> exit 0
+  ok    the completion marker records WHICH SESSION finished it (D33's room for IDEA-70/D28)
+
+done and release WARN when the claim is someone else's, and NEVER
+refuse (TOOL-40): claim has checked identity since D53, these two read
+no owner at all, so a mistyped id silently finishes another agent's task
+  ok    release by a different stem still succeeds (warn, not refuse) -> exit 0
+  ok    and the ref is really gone: takeover is not blocked
+  ok    release warns that the claim was another agent's
+  ok    the warning names the OWNER in full
+  ok    and the CALLER, so 'which of us is wrong' is answerable
+  ok    release by another SESSION of the owning stem still succeeds -> exit 0
+  ok    and says nothing: one stem is one agent, whatever the session (D33)
+  ok    done by a different stem still completes (warn, not refuse) -> exit 0
+  ok    and the completion marker is written
+  ok    done warns that the claim was another agent's
+  ok    naming the owner
+  ok    and the caller
+  ok    done by another session of the owning stem completes -> exit 0
+  ok    and stays silent -- the D33 case asserted above, still green
+  ok    release with the caller in AURORA_AGENT only -> exit 0
+  ok    AURORA_AGENT is read when no argument is given
+  ok    release with neither argument nor environment -> exit 0
+  ok    the one session recorded today is the last resort, exactly as in claim
+  ok    an unresolvable caller does not block the release -> exit 0
+  ok    the claim ref is still gone
+  ok    and nothing is claimed about a caller that could not be resolved
+  ok    a mistyped option is still a usage error, not an owner -> exit 2
+  ok    and nothing is completed by a typo
+  ok    two bare words is a usage error: only one of them can be the caller -> exit 2
+  ok    and again nothing is completed
+  ok    releasing an unclaimed row is still not an error -> exit 0
+  ok    and reports exactly that
+  ok    with no owner to mismatch against, there is nothing to warn about
+
+display keeps the FULL session -- printing only the stem would discard
+exactly what the suffix was added for
+  ok    status prints the full session id
+  ok    show prints the full session id
+
+claim warns when a LIVE claim owns a file you are about to edit (TOOL-7:
+a dep edge orders the ROWS, not the SESSIONS)
+  ok    claim with a colliding live claim still succeeds (warn, not refuse) -> exit 0
+  ok    the claim itself goes through
+  ok    claim warns about the collision, on stderr
+  ok    the warning names the shared file
+  ok    the warning names the other owner
+  ok    claim a task with no shared files -> exit 0
+  ok    the claim goes through
+  ok    no collision warning when files are disjoint
+  ok    claim D with nothing else live -> exit 0
+  ok    no warning when the overlapping row is unclaimed
+
+next -> exit 3 when nothing is available (a meaningful code:
+flattening it to 0 makes an idle board look like work)
+  ok    next with everything claimed or blocked -> exit 3
+  ok    next says so explicitly
+  ok    next warns against inventing work
+[selftest] chunk 3 of 14: TOOL-73: status collapses the DONE MAJORITY to one line, --full (sequential, --jobs 1)
+
+TOOL-73: status collapses the DONE MAJORITY to one line, --full
+restores it, and next's idle-board fallback shows no done row at all
+  ok    status with done rows on the board -> exit 0
+  ok    the header names the closure input size (TOOL-400)
+  ok    a not-done row still prints in full
+  ok    ...with its detail intact -- the collapse is of DONE rows only
+  ok    a done row does not print
+  ok    nor a second one
+  ok    the summary line carries the TRUE done count
+  ok    and names the flag that lists them
+  ok    a FORCED completion is named, not swallowed by the collapse
+  ok    status --full -> exit 0
+  ok    --full restores the done rows
+  ok    ...all of them
+  ok    and still prints the not-done rows
+  ok    no collapse line when nothing was collapsed
+  ok    --full prints the same header (TOOL-400)
+  ok    the header's live/done split follows the board too (TOOL-400)
+  ok    the count follows the board
+  ok    ...and agrees with itself grammatically
+  ok    the earlier figure is gone -- nothing carried over
+  ok    status with an unknown flag is a usage error -> exit 2
+  ok    ...and says what it accepts
+  ok    next still returns 3 on an idle board (the exit code is unchanged) -> exit 3
+  ok    the banner is unchanged
+  ok    the fallback shows no done row
+  ok    not one
+  ok    it shows the claimed frontier
+  ok    ...with the owner, which is what a waiting agent needs
+  ok    and the blocked rows, which is what unblocks next
+  ok    next --full also returns 3 -> exit 3
+  ok    --full restores the whole table under the banner
+  ok    next with an unknown flag is a usage error -> exit 2
+  ok    ...and says what it accepts
+
+done, success path, end to end -- the check TOOL-5's mktemp bug
+would have failed on before any verification leg even ran
+  ok    done on a green tree -> exit 0
+  ok    done ran the test leg
+  ok    done ran the clippy leg
+  ok    done ran the fmt leg
+  ok    done ran the citations leg (D23 item 6: always on)
+  ok    done confirms completion
+  ok    the citations leg runs FIRST, before the cargo legs (TOOL-74)
+  ok    and the Rust legs keep their own order behind it -- tests before clippy
+  ok    clippy before fmt
+  ok    the tests leg prints the total it just measured, per target
+  ok    a zero-count target stays in the breakdown -- a binary that stops running tests shows nowhere else
+  ok    the closing block repeats the total beside the SESSIONS.md duty
+  ok    a Rust-only row does not run the shellcheck leg
+  ok    a Rust-only row does not run the selftest leg
+  ok    a Rust-only row does not run the typecheck leg
+  ok    a Rust-only completion never mentions Node (D23 item 3)
+  ok    closing message names A's checkbox
+  ok    closing message names A's own section
+  ok    done ran the wasm32 leg
+  ok    done writes the completion marker
+  ok    done KEEPS the claim until land (D75)
+  ok    and says so beside DONE
+  ok    marker records the owner
+  ok    marker records the finish time
+  ok    a clean completion is not marked forced
+  ok    status --full shows the task done
+  ok    a clean completion carries no FORCED flag
+  ok    next after a completion -> exit 0
+  ok    completing A unblocked B
+  ok    done on an already-done task is a no-op -> exit 0
+  ok    claim a completed task -> exit 1
+
+the test total is COUNTED from this run, not a constant (TOOL-49):
+three tests in the crate must print three, or the figure SESSIONS.md
+quotes is decoration
+  ok    done on the three-test crate -> exit 0
+  ok    the total moved with the crate, and pluralised
+  ok    the one-test figure is gone -- nothing carried over
+
+done reports the OPEN ideas rows it may have just falsified (TOOL-25,
+D34). Every case above ran with NO ideas.d/ in the sandbox, which is
+also the assertion that the scan is skipped cleanly when the queue is
+absent -- the whole done suite would have gone red otherwise
+  ok    done still succeeds with an ideas.d/ present -> exit 0
+  ok    done reports the rows its completion may have falsified
+  ok    an OPEN row naming the finished id is reported
+  ok    an OPEN row naming a FILE the finished task owns is reported
+  ok    a row that has already been triaged is NOT reported -- it cannot go stale
+  ok    a row naming neither the id nor its files is not reported
+  ok    and the report states D34's correction form
+  ok    and says this is not triage
+  ok    done on a task no open idea names -> exit 0
+  ok    prints nothing at all rather than a nothing-to-do line
+
+done, refusal paths -- one per verification leg
+  ok    done refuses on test_fail -> exit 1
+  ok    test_fail refusal is explicit
+  ok    test_fail writes no completion marker
+  ok    test_fail keeps the claim (the work is not finished)
+  ok    done refuses on clippy_fail -> exit 1
+  ok    clippy_fail refusal is explicit
+  ok    clippy_fail writes no completion marker
+  ok    clippy_fail keeps the claim (the work is not finished)
+  ok    done refuses on fmt_fail -> exit 1
+  ok    fmt_fail refusal is explicit
+  ok    fmt_fail writes no completion marker
+  ok    fmt_fail keeps the claim (the work is not finished)
+  ok    the fmt refusal advises crate-wide fmt (safe since D75)
+  ok    the shared-tree caveat died with the shared tree
+
+done names the offending file (TOOL-5) and the other live claims
+(TOOL-3), so a refusal caused by a neighbour is attributable
+  ok    refusal lists offending files
+  ok    offending file is repo-relative, not manifest-relative
+  ok    solo refusal is attributed to the reader
+  ok    refusal names concurrent claims
+  ok    refusal names the other owner
+  ok    refusal names the other owner's files
+
+wasm32 leg: host-green, wasm-red must still refuse (without this the
+check could be silently inert, which is TOOL-4's non-vacuity proof)
+  ok    host cargo test passes on the wasm-only breakage
+  ok    done refuses a breakage only the wasm32 build can see -> exit 1
+  ok    refusal identifies the wasm leg
+  ok    wasm-only breakage writes no marker
+
+the citations leg is NON-VACUOUS (TOOL-11, D23 item 6): the leg exists
+because 0.6a's done printed four OKs while a mid-flight rename had
+already broken a PLAN.md anchor, so it must go red on exactly that
+  ok    done refuses when a PLAN.md anchor no longer resolves -> exit 1
+  ok    the refusal identifies the citations leg
+  ok    a broken citation writes no completion marker
+  ok    a broken citation keeps the claim
+  ok    and refuses before any cargo leg has run -- the ~2s check no longer waits on the ~60s ones (TOOL-74)
+  ok    and passes again once the anchor resolves -> exit 0
+  ok    closing message names C's dated-heading convention
+  ok    and does NOT invent a checkbox C has not got
+
+done names the PLAN.d brief when the row has one (D71): after the A4
+split the fragment is the brief's home, and the closing message points
+at the file the finishing agent must date -- beside any PLAN.md marker
+  ok    done with a PLAN.d brief present -> exit 0
+  ok    the fragment heading is the named target
+  ok    and C's pre-D71 PLAN.md section is still named beside it
+
+a break in a file the row does NOT own, that a LIVE claim DOES, is a
+different refusal with a different exit code (TOOL-47). Both directions
+are asserted: the whole risk of this feature is telling an agent that
+its own broken code is somebody else's problem
+  ok    a wholly foreign breakage refuses with the distinct code -> exit 4
+  ok    and says so
+  ok    on the FIRST line -- the complaint was that it came fifth
+  ok    naming the file, the row that owns it and its owner
+  ok    and offering the way through
+  ok    and NOT offering --force for a timing collision
+  ok    a foreign breakage writes no completion marker
+  ok    and keeps the claim
+  ok    a breakage in a file the row OWNS still refuses exactly as before -> exit 1
+  ok    and is never excused, even with a live claim over the same file
+  ok    the refusal is the unchanged one
+  ok    an unowned breakage refuses with its OWN code -- not excused, not 'yours' either -> exit 5
+  ok    and says which case this is
+  ok    on the FIRST line, where TOOL-47 put the verdict
+  ok    naming the file and its unheld state
+  ok    and claims no attribution it cannot support
+  ok    the wait is offered -- a neighbour's in-flight tree is one of the two readings
+  ok    and the override is refused for it, which was the whole complaint
+  ok    an unheld breakage writes no completion marker
+  ok    and keeps the claim
+[selftest] chunk 4 of 14: --wait: the supported way through, and it waits on nothing else (sequential, --jobs 1)
+
+--wait: the supported way through, and it waits on nothing else
+  ok    the script under test still declares the production poll, WAIT_POLL_SECS=15
+  ok    and the copy these cases drive polls at 0.25s instead
+  ok    the two differing by the delay lines, the cache-home line, and nothing else
+  ok    --wait on YOUR OWN break refuses immediately -> exit 1
+  ok    and never sleeps -- it polls a neighbour, not your code
+  ok    --wait with --force is a usage error -> exit 2
+  ok    --wait beyond the ceiling is a usage error, not an all-day block -> exit 2
+  ok    a bare --wait still parses (the seconds argument is optional) -> exit 1
+  ok    --wait completes the task once the neighbour's tree goes green -> exit 0
+  ok    having actually waited rather than passed on the first attempt
+  ok    and re-run the WHOLE gate, not just the leg that was red
+  ok    the completion is an ordinary one
+  ok    with an ordinary marker
+  ok    carrying no forced flag -- waiting is not overriding
+  ok    --wait polls an UNHELD break too, and completes when it clears -> exit 0
+  ok    having actually waited on a file no live claim holds
+  ok    with an ordinary marker
+
+attribution is claimed ONLY where it is sound: the citations leg names
+PLAN.md lines, and 0.4l was refused on four anchors pointing at a path
+3.5 had just DELETED -- belonging to no claim while being entirely 3.5's
+  ok    a citations failure is never auto-attributed, even with a live neighbour -> exit 1
+  ok    because a PLAN.md line number cannot answer whose break it is
+  ok    and the silence is explained rather than left to read as guilt
+  ok    the citations leg's findings still name their file
+  ok    which here is PLAN.md itself
+  ok    and the unfiltered neighbour list is gone when the findings exclude it
+  ok    replaced by the one-line verdict the brief fixes
+  ok    and D is not named as a suspect it could never have been
+  ok    a citations red with a claim on the finding's file still refuses -> exit 1
+  ok    and that claim IS named -- the filter keeps true positives
+  ok    with its files: column beside it as before
+  ok    and the landed-work line does not fire while a suspect is live
+  ok    --wait does not poll a leg whose findings cannot be attributed -> exit 1
+  ok    so an unattributable break is never waited out
+
+the shell legs are SCOPED to the finishing row's own files (TOOL-11,
+D23). A owns only Rust and must not pay for them; SH owns a script and
+must not be able to complete without them
+  ok    done on a row owning a clean script -> exit 0
+  ok    the shellcheck leg ran for a row that owns a script
+  ok    the selftest leg ran for a row that owns a script
+  ok    the row's own script is checked alongside the suite
+  ok    done refuses when the row's own script is unclean -> exit 1
+  ok    the refusal identifies the shellcheck leg
+  ok    an unclean script writes no completion marker
+  ok    done refuses when the coordination suite is red -> exit 1
+  ok    the refusal identifies the selftest leg
+  ok    done refuses when a declared script is not on disk -> exit 1
+  ok    the refusal says which half is wrong
+  ok    a missing input is REFUSED, never skipped (TOOL-4's failure)
+  skip  shellcheck installed: cannot prove the missing-tool refusal here (CI does)
+
+the web leg is scoped the same way, and its prerequisites REFUSE
+rather than skip: this sandbox has no node_modules, which is exactly
+the state an agent machine is in until it has paid for one
+  ok    done refuses a row owning a .ts file when the web toolchain is not ready -> exit 1
+  ok    the refusal says WHY this row pays for the leg
+  ok    the refusal names an install route
+  ok    a missing web prerequisite is REFUSED, never skipped
+  ok    an unmet web prerequisite writes no completion marker
+  ok    an unmet web prerequisite keeps the claim
+  ok    a Rust-only row completes regardless of the shell toolchain -> exit 0
+
+--force: an escape hatch that cannot be used quietly
+  ok    --force without a reason -> exit 2
+  ok    --force without a reason writes no marker
+  ok    done with an unexpected argument -> exit 2
+  ok    --force with a reason completes -> exit 0
+  ok    forced completion is announced loudly
+  ok    forced completion writes a marker
+  ok    a forced completion says the total is missing
+  ok    and invents no number to fill the gap
+  ok    marker records that it was forced
+  ok    marker records the reason
+  ok    marker records which leg failed
+  ok    status --full flags a forced completion
+  ok    the collapsed view withholds the done row itself
+  ok    but names the forced id in the summary line
+
+recurring tasks are never done (a marker is permanent, so one done
+would silently retire the row for good)
+  ok    done on a RECUR- task -> exit 2
+  ok    RECUR- task gets no completion marker
+  ok    RECUR- claim survives the refusal
+  ok    refusal points at release instead
+  ok    --force cannot override a RECUR- task -> exit 2
+  ok    forced RECUR- attempt still writes no marker
+
+the shell-leg green cache (TOOL-102): a second identical gate
+SKIPS the two shell legs, a changed input re-runs them, and a red
+run is never recorded. The cache home is the sandbox rewrite above.
+  ok    first gate: green, both legs in full -> exit 0
+  ok    shellcheck ran
+  ok    selftest ran
+  ok    nothing could have been skipped
+  ok    and it recorded one entry per shell leg
+  ok    the repeat gate: green again -> exit 0
+  ok    both legs skipped on a cached green
+  ok    the selftest leg did NOT re-run
+  ok    nor did shellcheck (a run's line ENDS with its script list; a skip's does not)
+  ok    and a hit writes nothing new
+  ok    the gate after an input changed: still green -> exit 0
+  ok    changed input re-runs the selftest leg
+  ok    and nothing answered from the cache
+  ok    the changed input recorded under its OWN key, beside the old one
+  ok    a red selftest refuses -> exit 1
+  ok    naming the red leg
+  ok    the red gate's GREEN half (shellcheck) recorded; its red half did not
+  ok    and the SAME red, run again, refuses again -> exit 1
+  ok    its red key was never written, so the red selftest leg re-RAN
+  ok    and still nothing new: a red writes no entry, ever
+  ok    green under CI=true -> exit 0
+  ok    CI pays for both legs even with warm entries on disk
+  ok    green with the cache disabled -> exit 0
+  ok    AURORA_GATE_CACHE_DISABLE=1 forces full legs
+  ok    green over a corrupt cache -> exit 0
+  ok    a corrupt entry means run the suite, never an error
+[selftest] chunk 5 of 14: lint: waiver ACCOUNTING -- listed == declared == counted, so a lint (sequential, --jobs 1)
+
+lint: waiver ACCOUNTING -- listed == declared == counted, so a lint
+that silently waived everything cannot pass
+  ok    a board whose every overlap is waived passes -> exit 0
+  ok    and reports OK
+  ok    with no unwaived finding
+  ok    lint --waivers on it -> exit 0
+  ok    the waiver list is printed on request
+  ok    each waiver names the line that granted it
+  ok    the graph-lint header carries the closure input size (TOOL-400)
+  ok    the fixture really does declare three waivers
+  ok    every waiver the file declares is named in the list, and none is invented
+  ok    and the findings suppressed are exactly those waivers -- nothing is waived unaccounted for
+
+lint: an unordered overlap must FAIL (a pass-only test would accept a
+lint that can never fail -- TOOL-2's lesson, and TOOL-1's bug class)
+  ok    two rows own one file with no dep edge -> exit 1
+  ok    the finding is tagged overlap
+  ok    the finding names both rows
+  ok    the finding names the file
+  ok    exactly one finding
+  ok    the same overlap with a direct dep edge is fine -> exit 0
+  ok    an ordered overlap is not a finding
+  ok    an overlap ordered only TRANSITIVELY is fine -> exit 0
+  ok    the dep path is computed through B
+
+lint: the overlap check reads STATE -- a pair with a DONE side cannot
+put two agents in one file, so it is not a finding (TOOL-96)
+  ok    an unordered overlap whose SECOND row is done -> exit 0
+  ok    is not reported
+  ok    and raises nothing at all
+  ok    the same pair with the FIRST row done -> exit 0
+  ok    is equally silent -- the skip is symmetric
+  ok    two NOT-DONE rows over one file are still a finding -> exit 1
+  ok    the rule that matters is untouched
+  ok    and it still names both rows
+  ok    a waiver written for a done-side overlap -> exit 1
+  ok    is reported as stale, so it gets deleted rather than kept
+  ok    a done row with an unknown dependency -> exit 1
+  ok    is still a dep finding -- only overlap reads state
+
+lint: directory containment counts as an overlap in either direction
+(the hand-run snippet compared exact strings and could not see this)
+  ok    a directory and a file inside it, unordered -> exit 1
+  ok    containment is reported as such
+  ok    containment is symmetric: file first, directory second -> exit 1
+  ok    an ordered containment is fine -> exit 0
+  ok    a shared path PREFIX is not containment -> exit 0
+
+lint: a PLAN.md-ONLY overlap is exempt (TOOL-328) -- every edit the
+coordination flow makes to PLAN.md is append-only (a new D-entry, a new
+phase row, a new task heading), .gitattributes gives it merge=union, and
+the land replay re-gates the combined tree; without the exemption every
+D-entry row mints a phantom dep on every other (measured: TOOL-300->288
+idled two rows behind a decision row that was itself available)
+  ok    two rows sharing ONLY PLAN.md, unordered -> exit 0
+  ok    is not a finding
+  ok    PLAN.md the only shared file among several -> exit 0
+  ok    stays silent
+  ok    a real second overlap is still a finding -> exit 1
+  ok    PLAN.md-only is the whole exemption
+  ok    and it names the real file
+
+lint: waivers are explicit, reasoned, and go stale
+  ok    a waived overlap passes -> exit 0
+  ok    the waiver is counted, not hidden
+  ok    a waived finding is not also printed
+  ok    a waiver with no reason is refused -> exit 1
+  ok    the malformed waiver is itself a finding
+  ok    a waiver naming an unknown check is refused -> exit 1
+  ok    the typo is named rather than silently waiving nothing
+  ok    and the overlap it failed to waive is still reported
+  ok    a waiver that matches nothing is stale -> exit 1
+  ok    a stale waiver is reported so it can be deleted
+
+lint --waivers: WHICH findings are suppressed, not how many. The real
+board is asserted against this above; here is the content, against
+fixtures, so nothing in it can rot when someone waives a fifth overlap
+  ok    a waived overlap passes with the flag off -> exit 0
+  ok    and the list is silent unless it is asked for
+  ok    the same graph with --waivers -> exit 0
+  ok    the waiver is named by its normalised key
+  ok    with the reason that granted it
+  ok    and the line it was granted on
+  ok    a graph with no waiver at all -> exit 0
+  ok    says so, rather than printing an empty heading
+  ok    a stale waiver is still a finding with the flag on -> exit 1
+  ok    and a waiver suppressing nothing is not listed as in force
+  ok    an unknown lint option is a usage error, not a silently ignored flag -> exit 2
+  ok    and says what the option should have been
+
+lint: rows themselves -- fields, ids, deps, cycles
+  ok    a row with the wrong field count -> exit 1
+  ok    the field-count finding says what it wanted
+  ok    and names why: derived since TOOL-340, never stored
+  ok    a duplicate id -> exit 1
+  ok    the duplicate is named with both fragments
+  ok    and the row/filename mismatch is its own finding (D69)
+  ok    which names the row the file misdeclares
+  ok    a dep naming a row that does not exist -> exit 1
+  ok    the missing dep is named
+  ok    a row still carrying a stored wave column -> exit 1
+  ok    the wave column's last job: no stored column exists
+  ok    a dependency cycle -> exit 1
+  ok    the cycle is reported
+  ok    a self-dependency -> exit 1
+  ok    a self-dep is a cycle
+
+lint: a coherent graph with no overlaps at all is silent
+  ok    a coherent graph -> exit 0
+  ok    and it says so numerically
+
+lint: the redundant-edge advisory (TOOL-160) -- LISTED, never a
+finding, never waived, never red. The pin is a KEPT-but-implied edge
+(the board's steady state), so a future tightening to a finding is a
+deliberate, reviewed change
+  ok    a kept-but-implied edge is NOT a finding -> exit 0
+  ok    and the graph lints clean around it
+  ok    it is LISTED, as information
+  ok    naming the row and the redundant edge
+  ok    with the other direct dep that reaches it
+  ok    the advisory is not counted among findings
+  ok    and no FINDING line carries its name
+  ok    it interacts with no waiver
+  ok    exactly one edge listed, matching the heading's count
+  ok    a done row's implied edge is not a finding -> exit 0
+  ok    and it is not listed either -- done deps are history
+  ok    an edge onto a done dep is still not a finding -> exit 0
+  ok    but it IS listed -- the row holding the edge is live
+  ok    through the live path
+  ok    a two-path redundancy is not a finding -> exit 0
+  ok    the edge is listed
+  ok    and listed ONCE, with one witness, not once per path
+
+board order: a chain-opener outranks a leaf, done rows sink, and the
+id tiebreak is natural (D70) -- the file order the old board hand-kept
+is computed now, so it cannot rot
+  ok    status on the ordering fixture -> exit 0
+  ok    unblock count first (A=2, B=1), then DERIVED wave among the leaves (the 1.x pair=0, W=0, C=2), then NATURAL id (1.7 before 1.11 before W)
+  ok    next on the same fixture -> exit 0
+  ok    next keeps the derived order over the available subset (waves annotated since TOOL-329, derived-only since TOOL-340)
+  ok    a DONE row sinks to the bottom, and B inherits the top on its own dependent count
+  ok    and the plain view is that same order with the done tail truncated
+
+board order: pins are the USER's override -- a pinned row leads in the
+pins file's order, and a stale pin is a lint finding (D70)
+  ok    pinned rows lead in the pins file's own order, ahead of every derived rank
+  ok    next's top pick follows the pin
+  ok    a pin on a live row is not a finding -> exit 0
+  ok    a stale, an unknown and a duplicate pin are findings -> exit 1
+  ok    tagged pin
+  ok    the unknown id is quoted
+  ok    the done row's pin is called stale
+  ok    and the duplicate is reported
+
+board order: at equal dependent count and wave a PRODUCT row leads a
+coordination-only one (TOOL-342) -- a filing day must not read
+board-maintenance first; pins still outrank the classification
+  ok    status on the kind-classification fixture -> exit 0
+  ok    C leads on dependent count; at count 0 the product rows (1.9, W) lead the coordination leaf 1.8 despite the id tiebreak, and D sinks on its derived wave
+  ok    next on the same fixture -> exit 0
+  ok    next holds the same kind ordering over the available subset (D is blocked)
+  ok    a pinned coordination row still leads -- the kind key never overrides the user's pins
+  ok    status on a pure-coordination board -> exit 0
+  ok    a pure-coordination board is unchanged in order -- same key everywhere, id decides
+
+graph scale: a wired ~500-row chain+fan board orders by the
+documented rule, derived not pinned, and fast (TOOL-396)
+  ok    status on the 501-row wired board -> exit 0
+  ok    the board order matches an independent derivation of the documented sort rule (direct dependents, wave, id)
+  ok    lint on the 501-row wired board -> exit 0
+  ok    and clean -- scale alone finds nothing
+  FAIL  the whole scale chapter (build + derive + status + lint) ran in 536s, under the 60s coarse bound -- healthy is seconds (wanted: under)
+        chunk 5 of 14 -- section "graph scale: a wired ~500-row chain+fan board orders by the"
+        ---- last output (exit 0) ----
+        
+        ---- end ----
+
+graph scale: a poisoned cycle STOPS at the pass cap -- the witness
+fires and the command returns, it never hangs (TOOL-396)
+  ok    status survives the cycle (the wave cap bottoms the rows out) -> exit 0
+  ok    lint reports the cycle -> exit 1
+  ok    tagged as the cycle it is
+  ok    and the poisoned chapter returned in 29s -- a wedged closure would burn the harness timeout instead
+
+the printed wave is DERIVED on read (TOOL-340): there is no stored
+numeral to print -- the 'wave 36' premise that steered an evaluation
+(TOOL-287) cannot exist as a bare fact because the numeral is computed
+  ok    status on the deep-chain fixture -> exit 0
+  ok    a row one deep prints 1
+  ok    the TOOL-287 shape prints its true depth, derived on read
+  ok    and the chain's end prints three
+  ok    and a root prints 0
+  ok    show prints the same derived numeral -- the audit view has one source
+  ok    next annotates the derived wave on its pick lines
+  ok    a done ancestor still counts toward the derived depth
+  ok    status survives a dependency cycle without hanging -> exit 0
+  ok    a cycle row bottoms out at depth 0 rather than recursing forever
+  ok    and the root beside the cycle still prints -- the sort's own derivation is cycle-safe too (TOOL-340)
+
+task.sh roadmap: ONE read-only dataset, derived from the same walk
+status prints (TOOL-386) -- the show-roadmap skill renders this and
+never re-derives it, so the pin asserts the exact emission a fixture
+graph yields: counts, critical path, unblock closures, row states
+  ok    roadmap on the diamond/chain fixture -> exit 0
+  ok    counts: the header names the closure input size (TOOL-400)
+  ok    counts: the one done row
+  ok    counts: only A is available
+  ok    counts: B, C, D, E are blocked
+  ok    counts: G is claimed
+  ok    the critical path walks the diamond's longest chain, deepest first (B wins the 2/2 tie by dep order in D)
+  ok    the unblock block: the one available row frees the whole diamond plus tail, transitively
+  ok    rows: A at derived wave 1 (through done F) frees 4
+  ok    rows: D is blocked at wave 3 and frees only E
+  ok    rows: the chain tail E is blocked at wave 4 and frees nothing
+  ok    rows: the done row emits no dependents (history, not a roadmap item)
+  ok    rows: a claimed row reports its state and frees nothing
+  ok    roadmap wrote no done marker -- the dataset is read-only
+  ok    roadmap on a two-row fixture -> exit 0
+  ok    the critical path starts at the deepest row even when that row is blocked
+  ok    the lone available row's closure is its one dependent
+
+lint: an id GAP must FAIL -- the load-bearing check, because it is the
+only trace the IDEA-24 append/rewrite race leaves behind
+  ok    a hole in the IDEA-<n> sequence -> exit 1
+  ok    the gap is tagged idea-gap
+  ok    the missing id is named
+  ok    and the race it points to is cited, so it does not read as a numbering nit
+  ok    the surviving rows are still counted
+  ok    a contiguous sequence passes -> exit 0
+  ok    the ideas section runs at all
+  ok    a gapless file is silent
+  ok    and the queue block is printed unconditionally (D18)
+  ok    the topmost open row is named (oldest open id since D69)
+  ok    and it is the FIRST open row, not the first row
+  ok    decide rows are surfaced
+  ok    a decide row prints its QUESTION, not just its id (D18)
+  ok    and points at the duty it is the backstop for
+
+lint: the rest of the idea row checks, each shown FAILING (a
+pass-only suite would accept a checker that was never wired up -- every
+one of these passes against the real file today whether or not it exists)
+  ok    an ideas row with the wrong field count -> exit 1
+  ok    the field-count finding is tagged idea-fields
+  ok    and says what it wanted
+  ok    a duplicate idea id -> exit 1
+  ok    the duplicate is named with both fragments
+  ok    and the row/filename mismatch is its own finding (D69)
+  ok    an id outside the IDEA-<n> form -> exit 1
+  ok    a malformed id is tagged idea-id
+  ok    and says why the form matters
+  ok    a status outside the five-word vocabulary -> exit 1
+  ok    the typo is tagged idea-status
+  ok    the vocabulary is spelled out
+  ok    an open row whose outcome is not '-' -> exit 1
+  ok    tagged idea-outcome
+  ok    a rejected row with an empty outcome -> exit 1
+  ok    the reasonless rejection is a finding
+  ok    a promoted row naming a task id that is not in the graph -> exit 1
+  ok    tagged idea-promoted
+  ok    the bad token is quoted
+  ok    a promoted row naming a real task passes -> exit 0
+  ok    a settled row citing a D<n> that is not in PLAN.md's log -> exit 1
+  ok    tagged idea-settled
+  ok    and names the failure mode: an answer recorded only in a TSV column
+  ok    a settled row citing a real decision passes -> exit 0
+  ok    a settled row with no PLAN.md to check it against -> exit 1
+  ok    the missing decision log refuses rather than skipping
+
+lint: the queue report is unconditional (D18), and TOOL-7's waiver
+syntax is reused rather than a second dialect being invented (D12)
+  ok    a decide row is not itself a finding -> exit 0
+  ok    it is counted
+  ok    and its question is printed in full, not its id alone
+  ok    decide rows print even with the open count far below 15
+  ok    and the 15-row nudge stays quiet below the threshold
+  ok    the top open row is the oldest open id (D69)
+  ok    fifteen open rows is not a finding -> exit 0
+  ok    but it does trigger the RECUR-IDEAS nudge AGENTS.md asks for
+  ok    an ideas finding can be waived with TOOL-7's existing syntax -> exit 0
+  ok    the waiver is counted in the ideas summary, not hidden
+  ok    and the waived finding is not also printed
+  ok    an ideas waiver that matches nothing is stale -> exit 1
+  ok    so a licence nobody remembers granting cannot accumulate here either
+  ok    and the stale waiver names its own file, not just a line number
+  ok    an ideas waiver naming an unknown check is refused -> exit 1
+  ok    the typo is named rather than silently waiving nothing
+  ok    and the gap it failed to waive is still reported
+
+lint: the two sections are independent -- a broken graph must not
+suppress the ideas report, and vice versa
+  ok    a graph finding alone still fails the run -> exit 1
+  ok    the graph finding is reported
+  ok    and the clean ideas file is reported clean in its own summary
+
+lint: D34 lets an OPEN row carry a correction, and nothing else
+(before TOOL-25 the rule was 'outcome must be -', so a pass that found a
+premise spent had to EJECT the row to say so -- which is why every later
+pass re-measured the same rot. Each case is shown in the direction that
+must FAIL as well as the one that must pass)
+  ok    an open row carrying one well-formed correction -> exit 0
+  ok    an open row carrying two corrections joined by ' || ' -> exit 0
+  ok    an open row whose outcome is a bare VERDICT is still a finding -> exit 1
+  ok    tagged idea-outcome
+  ok    and says which of the two forms it wanted
+  ok    a correction with no ISO date -> exit 1
+  ok    the finding names the missing part
+  ok    a correction that says nothing after the colon -> exit 1
+  ok    a second segment that is not a correction -> exit 1
+  ok    the finding names WHICH segment is malformed
+  ok    a promoted row whose verdict leads and whose correction trails -> exit 0
+  ok    a promoted row whose correction LEADS, hiding the task id -> exit 1
+  ok    the finding says why the order matters
+
+show surfaces what OTHER sections say about a task (TOOL-9): an
+instruction addressed to one id lives inside another id's section, and
+until now nothing pointed at it
+  ok    show with cross-references present -> exit 0
+  ok    only the sections that are not the task's own are counted
+  ok    and mentions are counted, not lines
+  ok    a section is one line with a count, not one line per mention
+  ok    another task's section that mentions this one is reported
+
+...and the suppressions, each of which would be a wrong answer rather
+than a noisy one
+  ok    the task's own section IS printed, as its notes block (D42)
+  ok    with its body text
+  ok    and a nested heading's body -- ownership is inherited into the block
+  ok    but the own section is not COUNTED as a cross-reference
+  ok    nor is a NESTED heading inside it -- inherited ownership suppresses it from the list
+  ok    a fenced example whose first line starts with # does not become a section
+  ok    0.4b is not 0.4: ids are not prefix-free, and a substring match reports four other tasks
+
+idea rows, including the rejected ones -- three deliberate
+corrections are parked inside rejected rows today, where nothing reads them
+  ok    an open row naming the id is reported
+  ok    and a REJECTED row naming it is too
+  ok    open rows come first, and filing order (id order, D69) is kept inside each group
+
+idea rows naming one of the task's FILES and no id at all
+(IDEA-55) -- the majority case, because an agent who cannot find an owner
+writes down the file it could not place
+  ok    a row naming the file by a path suffix is found
+  ok    and by a bare basename, when exactly one declared path has it
+  ok    a shared basename still matches once it carries a parent component
+  ok    but bare, a basename TWO declared paths share matches neither: it identifies no row
+  ok    a declared DIRECTORY matches a path beneath it (containment)
+  ok    but not a sibling sharing its prefix -- the same rule lint's overlaps() applies
+  ok    and the id half still works for a task whose id is another's prefix
+
+silence is the right answer when there is nothing to say -- some tasks
+have no id-prefixed PLAN.md section at all and that is not a defect
+  ok    show on a task nothing mentions -> exit 0
+  ok    no PLAN.md block
+  ok    no ideas block
+  ok    and the closing pointer is still printed
+  ok    claim a task in the xref fixture -> exit 0
+  ok    claim surfaces the cross-references too
+
+the PLAN.d brief is the task's OWN notes (D71): printed whole, never
+a cross-reference to itself -- while another id's brief naming the
+task IS one, and the README is neither
+  ok    show with briefs present -> exit 0
+  ok    the own brief is printed as the notes block
+  ok    with its body
+  ok    another id's brief naming the task is a cross-reference
+  ok    named by file, with a mention count
+  ok    the own brief is not COUNTED as a cross-reference
+  ok    and the README is neither a brief nor a cross-reference
+  ok    the PLAN.md own-section block still prints beside the brief
+
+the awk local-list guard (TOOL-389): a function whose loop index is
+absent from its parameter local-list is NAMED -- the measured 2026-08-17
+wedge was one such omission (iskind's i) resetting the caller's loop counter
+  ok    the guard functions extract from the script under test, parse and load
+  ok    an undeclared loop index fails the guard -> exit 1
+  ok    the finding is tagged
+  ok    the finding names the function
+  ok    and the variable the local-list omitted
+  ok    a function declaring every assigned variable passes -> exit 0
+  ok    and names nothing
+  ok    a split-target omission is the same bug class -> exit 1
+  ok    and is caught at the loop half too
+  ok    the guard passes scripts/task.sh itself -> exit 0
+  ok    no live function trips it (natkey/iskind keep the discipline)
+
+the awk local-list LEG (TOOL-398): the guard runs over BOTH
+coordination scripts, in the PRELUDE -- and the awk this file is
+deliberately broken in DECLARES itself rather than being skipped
+  ok    the RAW guard over this file is red -- its fixture awk is undeclared on purpose -> exit 1
+  ok    and it names exactly as many functions as this file marks as fixtures
+  ok    every '# awk-locals: fixture' marker names one of them
+  ok    the LEG over this file is clean once the marked fixtures are subtracted
+  ok    and clean over the script under test, which marks nothing
+  ok    the plant is one line: natkey's local list, minus its loop index
+  ok    an undeclared loop index planted in THIS file refuses the suite
+  ok    the refusal names the function
+  ok    and the variable its local list dropped
+  ok    with the escape hatch for deliberate awk spelled out
+  ok    and it refused BEFORE the suite ran anything
+[selftest] chunk 6 of 14: mint: usage errors refuse before touching anything (sequential, --jobs 1)
+
+mint: usage errors refuse before touching anything
+  ok    mint with no kind -> exit 2
+  ok    and says what it wanted
+  ok    mint with an unknown kind -> exit 2
+  ok    the bad kind is named
+  ok    a refused mint creates no local record directory
+  ok    and reserves nothing on the board
+
+mint allocates ABOVE every source an id survives in: rows, prior
+mints, completion markers, PLAN.md prose (TOOL-51's only trace)
+  ok    the first mint clears the highest task row, and stdout is the bare id
+  ok    the mint is recorded on the board (refs/aurora/ids/TOOL-8)
+  ok    and no local .aurora/ids/ is created (D73: the board is the record)
+  ok    the record names the minter
+  ok    a second mint advances although NO row was filed: a burned number is never reissued
+  ok    a completion marker with no surviving row still raises the floor (D41 removed six such rows)
+  ok    a PLAN.md prose mention raises it too -- TOOL-51 must never be reissued (and 'tool' aliases 'task')
+
+mint: the two families are independent -- a TOOL mention must not
+advance the IDEA floor, nor the reverse
+  ok    the frozen archive is a floor (D42), and TOOL-52/51 in the sources moved nothing
+  ok    and IDEA rows move no TOOL number
+
+mint: an unresolvable caller is recorded as 'unknown' and noted, never
+refused -- filing is claimless by design, unlike claim (D53)
+  ok    mint with no who, no AURORA_AGENT and no session recorded -> exit 0
+  ok    the id is still allocated
+  ok    and the attribution loss is said out loud
+  ok    the record holds 'unknown' rather than an empty field
+
+mint: CONCURRENT mints cannot share a number, whatever the
+interleaving -- the ref-CAS create is the arbiter (D67), and each
+loser advances, so four racers take exactly four contiguous ids
+  ok    four concurrent mints from a floor of IDEA-5: four distinct contiguous ids
+  ok    each winner's record exists on the board: IDEA-6
+  ok    each winner's record exists on the board: IDEA-7
+  ok    each winner's record exists on the board: IDEA-8
+  ok    each winner's record exists on the board: IDEA-9
+
+lint + mint (TOOL-52's brief): a SAME-DAY reservation counts as
+filling its slot -- the mint-to-append window must not read as a gap
+-- and is listed in the queue block instead of found against
+  ok    the slower filer's mint
+  ok    the neighbour's mint, one above it
+  ok    a higher id filed over a same-day reservation: NOT a finding -> exit 0
+  ok    no finding of any kind
+  ok    but the open window is listed in the queue block
+  ok    naming the id and its minter
+  ok    a TOOL mint in the same tree (floor: the PLAN.md prose mention)
+  ok    a same-day TOOL reservation is not a finding either -> exit 0
+  ok    and is listed beside the IDEA one
+
+lint + mint: an ABANDONED reservation -- older than today, no row
+anywhere -- is reported, not silently forgiven (TOOL-51's case, made
+visible): idea-gap under the filed ceiling, mint-stale everywhere the
+gap check cannot see (any TOOL-<n>, an IDEA-<n> beyond the ceiling)
+  ok    four aged reservations: red -> exit 1
+  ok    under the filed ceiling it is the gap check that says it
+  ok    naming the hole
+  ok    attributed to the minter the record names
+  ok    and read as an abandoned reservation, not a lost row
+  ok    beyond the gap check's sight the new check fires
+  ok    separators are stripped on the way in, so one bad record cannot corrupt the rest
+  ok    an IDEA beyond the filed ceiling is mint-stale, not a gap
+  ok    and TOOL-3 is not landed by TOOL-30's marker: the landed-grep is token-bounded
+  ok    an aged record is no longer 'pending'
+  ok    a record deleted after landing nowhere is simply gone
+  ok    the documented remedy -- waive lines -- clears all four -> exit 0
+  ok    a LANDED row silences its record at any age, untouched -> exit 0
+  ok    fully silent: a landed mint is history, not a report
+
+lint + mint: the landed filter survives sources past the pipe buffer
+(TOOL-54): grep -q exits at its first match and closes the pipe, so
+with printf-into-grep the writer died of SIGPIPE past 64 KB and
+pipefail read a FILED id as an unfiled reservation (measured rc=141
+on the real board: TOOL-53, filed two minutes after its mint)
+  ok    a landed id stays landed past the pipe buffer -> exit 0
+  ok    no mint-stale accusation against a filed row
+  ok    and no pending listing either
+
+lint + mint (TOOL-60): PROSE lands nothing. A row is a filing and a
+marker is a completion; a brief that merely NAMES an id is neither, so
+it can neither silence a live reservation nor forgive a burned number
+  ok    a fresh same-day reservation, one above the filed ceiling
+  ok    a same-day reservation named only in prose is not a finding -> exit 0
+  ok    it is still PENDING: prose did not land it
+  ok    and the listing still names the id and its minter
+  ok    the same record, aged: prose does not forgive a burn either -> exit 1
+  ok    the abandoned reservation is reported
+  ok    by id and minter, so it can be waived or filed
+  ok    filing the ROW lands it -- the one thing prose was standing in for -> exit 0
+  ok    and the record goes quiet at any age, exactly as before
+  ok    an aged TOOL reservation a session log discusses is still stale -> exit 1
+  ok    prose in the decision log lands no task id either
+  ok    its completion MARKER lands it, with no row anywhere -> exit 0
+  ok    a finished task is not an abandoned reservation
+  ok    a fourth aged reservation, unwaived -> exit 1
+  ok    reported first, so the waiver below has something to clear
+  ok    the waiver clears it -> exit 0
+  ok    and does not eat itself by reading as the filing it waives
+
+mint burn (TOOL-80): a reservation that will never be filed is
+RECORDED as burned, on the day it burns -- which is the day a
+lint-waive line could not do it, a waiver matching no finding being
+itself stale-waiver red (measured 2026-08-11: TOOL-70/71/72)
+  ok    mint burn with no id -> exit 2
+  ok    and says what it wanted
+  ok    mint burn with no '--' and no reason -> exit 2
+  ok    the separator it wanted is named
+  ok    mint burn with an EMPTY reason -> exit 2
+  ok    refused: the record is the only trace a burned number leaves
+  ok    mint burn of an id the board never reserved -> exit 2
+  ok    named, with nothing invented about it
+  ok    and every refusal so far recorded nothing
+  ok    mint burn of an id a coordination file names -> exit 2
+  ok    refused
+  ok    and the FILE that names it is named
+  ok    an aged, unburned reservation is mint-stale exactly as before -> exit 1
+  ok    the finding is unchanged
+  ok    and now names the command that answers it
+  ok    the burn is recorded -> exit 0
+  ok    and says so
+  ok    the record on the board names the burner
+  ok    and carries the reason whole
+  ok    the RESERVATION is untouched: a burn is a record about it, never its removal
+  ok    and lint is green the SAME DAY -- no waiver owed, and none possible -> exit 0
+  ok    no finding of any kind
+  ok    the burn is a NOTE in the queue block, never silence
+  ok    naming the id and the burner
+  ok    and the reason, which is the number's only explanation
+  ok    a burned number is never reissued: the next mint still walks past it (TOOL-52)
+  ok    the aged hole is an idea-gap finding while nothing accounts for it -> exit 1
+  ok    reported by the gap check, as before
+  ok    which now names the command too
+  ok    burning the hole -> exit 0
+  ok    clears the gap check as well as the mint-records check -> exit 0
+  ok    one record, both readings
+  ok    the hole is accounted for, not reported
+  ok    and listed in the same burned block
+  ok    a fresh same-day reservation above the ceiling (IDEA-6)
+  ok    still green -> exit 0
+  ok    the unburned same-day mint lists as pending, unchanged
+  ok    by id and minter
+  ok    beside the burned one, which is a different fact
+  ok    burning a reservation minted TODAY is allowed -> exit 0
+  ok    and lint stays green -> exit 0
+  ok    it is no longer 'mid-flight or about to burn': the record says which it was
+  ok    it moved to the burned block
+  ok    a pre-existing waiver for a now-burned id keeps lint green -> exit 0
+  ok    and is NOT flipped to stale-waiver red by the burn record
+  ok    the queue note says the line can go, and leaves it alone
+  ok    a double burn is benign, like a double release -> exit 0
+  ok    and reports the record that stands
+  ok    the first record is not overwritten -- create-only, so there is no lost update
+
+file: usage errors refuse before touching anything
+  ok    file with no kind -> exit 2
+  ok    and says what it wanted
+  ok    file with an unknown kind -> exit 2
+  ok    the bad kind is still shown the shape
+  ok    a task with no --files -> exit 2
+  ok    refused rather than guessed (the field that can collide)
+  ok    an idea naming --files -> exit 2
+  ok    an idea is shaped by a triage pass, not filed with files
+  ok    a task with an empty title -> exit 2
+  ok    named
+  ok    every refusal above minted and reserved NOTHING
+
+file task: a clean filing -- mint, row, brief stub, lint, all in one
+  ok    the clean filing succeeds -> exit 0
+  ok    a minted id is printed
+  ok    as FILED <id>
+  ok    and the row's path
+  ok    and the brief stub's path
+  ok    the row is FOUR tab-separated fields -- no wave column since TOOL-340
+  ok    the brief opens with the D71 heading
+  ok    lint ran inside the call and is clean
+  ok    and the written-is-not-committed note fires, the row still uncommitted
+  ok    the D18 queue block is NOT this command's to print (it belongs to finish/lint)
+  ok    the reservation on the board names the filer
+
+file task: the at-filing frozen-citation hook (TOOL-299) fires at
+FILL time -- the stub is compliant, but a filled brief carrying a
+line-number citation is caught in the FILING session, not the next
+  ok    a filing whose stub is clean still succeeds -> exit 0
+  ok    minted
+  ok    and prints the fill-time re-run hint
+  ok    the stub passes the scoped frozen gate
+  ok    a filled line-number citation is refused by the scoped gate
+  ok    the scoped gate stays red on the line number, unbothered by the anchor
+
+file idea: mint, the row, lint -- and NO brief (an idea has none)
+  ok    the idea filing succeeds -> exit 0
+  ok    a minted id is printed
+  ok    the row is open/raised-by/text/outcome
+  ok    no PLAN.d brief is named for an idea
+  ok    and none was written for the idea
+
+file: a finding is reported WITH THE ROW STILL WRITTEN, never rolled
+back (brief point 3): a filer fixing a dep edge edits a file that
+exists, and the minted id is not silently un-minted
+  ok    the overlap is a finding, so the call exits 1 -> exit 1
+  ok    the finding is printed
+  ok    naming both rows
+  ok    and says the row is NOT rolled back
+  ok    the row IS still on disk, ready to be edited
+  ok    and its brief stub too
+  ok    the reservation stands -- discharged by the row, not un-minted
+
+file task: the filing-time overlap advisory (TOOL-350) -- the owner
+list the wave derivation computed, named in the session that can fix
+it cheapest. Advisory, never a refusal, and a DECLARED dep silences it
+  ok    an undeclared overlap is advised at filing time
+  ok    naming the live owner row and the shared path
+  ok    and it says it never refuses
+  ok    the filing itself proceeds
+  ok    a declared dep silences the advisory for that pair
+  ok    and the filing still proceeds
+  ok    a clean filing prints no advisory
+  ok    filed
+
+file: a refusal BEFORE the write burns the mint in the same call
+(brief point 4) -- no path leaves a reservation nothing will file
+  ok    a dep naming no row refuses -> exit 2
+  ok    the missing dep is named
+  ok    and the burn is said out loud
+  ok    the burned id is named
+  ok    no row was written
+  ok    the burn record names the burner
+  ok    the RESERVATION is untouched beside it (a burn is a record about it)
+  ok    and lint sees the unfixed overlap from the case above -> exit 1
+  ok    but nothing about the burned id is a finding
+
+file: the idea text's own hygiene -- what breaks the line, and the
+queue's scannable surface (idea-capture), each burning its mint
+  ok    a tab in the idea text -> exit 2
+  ok    refused: the row is five tab-separated fields
+  ok    and the mint burned rather than reserved
+  ok    a 501-character idea text -> exit 2
+  ok    refused: the queue's only scannable surface
+  ok    and burned again
+
+task.sh selftest (TOOL-80's rider): the repo's prose has always
+spelled the suite's invocation this way, and until now it printed
+usage and exited 2 (2026-08-11 orchestration evaluation, F4)
+  ok    task.sh selftest exits with the SUITE's code, not one of its own -> exit 7
+  ok    the sibling script is what ran
+  ok    and its argument passed straight through
+  ok    a suite that cannot be run is a usage error, not a shell error -> exit 2
+  ok    and the file it wanted is named
+
+mint decision (D72): D-numbers join the mint families. The floor scan
+matches D<n> as a whole WORD -- ID37 must not read as D37 -- and only
+the decision-log ROW lands a reservation (TOOL-60's rule, third family)
+  ok    the floor is the highest D-word in the sources: prose D7 raises it, ID37 does not
+  ok    the mint is recorded like any other
+  ok    a same-day decision reservation is not a finding -> exit 0
+  ok    and is listed in the queue block
+  ok    aged and only named in prose: an abandoned reservation -> exit 1
+  ok    reported exactly like a queue id
+  ok    the decision-log ROW lands it (D72) -> exit 0
+  ok    and the record goes quiet at any age
+  ok    the next decision mint clears the landed row
+
+board init (D63/D73): bootstraps the bare sibling, adopts legacy
+scratch, and is idempotent -- the one door from the pre-D73 world
+  ok    before init, a board reader refuses (no remote configured) -> exit 1
+  ok    and names the bootstrap
+  ok    board init on a bare-metal clone -> exit 0
+  ok    creates the default sibling bare repo
+  ok    at ../aurora.git relative to the root (D63)
+  ok    adopts the legacy ids scratch
+  ok    and the legacy claim locks
+  ok    the ids directory is gone after adoption
+  ok    the claims directory is gone after adoption
+  ok    the reservation is on the board
+  ok    the claim is on the board with its owner preserved
+  ok    and the board readers work -> exit 0
+  ok    a seeded claim carries no epoch, so it reads stale -- prompting a human
+  ok    board init again is idempotent -> exit 0
+  ok    and says so instead of re-creating
+  ok    board url prints the configured remote -> exit 0
+  ok    naming the path
+
+no board, softly (D73/D74): session still mints (identity is local),
+lint still lints -- and BOTH say what they could not check
+  ok    session works with no board at all -> exit 0
+  ok    the id is minted
+  ok    and the degradation is said
+  ok    in so many words
+  ok    lint runs with no board (CI's shape: fresh clone, no remote) -> exit 0
+  ok    and the unchecked block is named, not silent
+
+ids are matched as STRINGS: 3.1 must not answer for 3.10 (awk compares
+two strnum operands numerically, which made one row impersonate another)
+  ok    show 3.10 -> exit 0
+  ok    prints its own file
+  ok    and NOT 3.1's -- the interleaving that told an agent it owned another row's file
+  ok    nor 3.1's title
+  ok    show 3.1 -> exit 0
+  ok    prints its own file
+  ok    and not 3.10's, in the other direction
+  ok    show 2.10, which is not a row although 2.1 is -> unknown task -> exit 2
+  ok    existence is a string question too
+  ok    claim 3.10 -> exit 0
+  ok    the claim names its own file
+  ok    and never the neighbour's -- this is the pathspec commit builds from
+  ok    3.10 depending on 3.1 is not a self-dependency: the cycle check compares as strings too
+
+log: the session log is per-session fragments, rendered newest-first
+with SESSIONS.md as frozen history (D68)
+  ok    log path with no resolvable session refuses -> exit 2
+  ok    and points at task.sh session
+  ok    an owner naming nobody is refused (D53) -- a filename attributes like a lock -> exit 2
+  ok    an explicit session id mints a path -> exit 0
+  ok    under SESSIONS.d
+  ok    with the session id IN the filename
+  ok    log renders the fragments -> exit 0
+  ok    the newer entry is shown
+  ok    and the older one
+  ok    and the frozen file is pointed at as older history
+  ok    README.md is not an entry (the glob is [0-9]*.md)
+  ok    log 1 renders only the newest -> exit 0
+  ok    which is the newest by UTC stamp
+  ok    and not the older -- reverse-lexicographic IS newest-first
+  ok    a non-numeric count is a usage error -> exit 2
+[selftest] chunk 7 of 14: stats: one telemetry row per session, derived from the opencode (sequential, --jobs 1)
+
+stats: one telemetry row per session, derived from the opencode
+database (D76) -- refusals, exact arithmetic, subagent fold, backfill
+  ok    stats with no session id is a usage error -> exit 2
+  ok    and names the tool that provides the id
+  ok    an id without the ses_ prefix is refused as usage -> exit 2
+  ok    an id the database does not hold is a refusal -> exit 1
+  ok    naming the database it looked in
+  ok    a missing database is exit 3 -- CI's expected degrade -> exit 3
+  ok    and says which path it wanted
+  ok    a top-level session cuts a row -> exit 0
+  ok    and prints the report block
+  ok    the row lands under .aurora/stats.d/
+  ok    wall_s: time_updated - time_created
+  ok    tool_s: call windows 5.1 s bash + 1.1 s question + 0.2 s read, floored
+  ok    tool_question_s breaks out the user's thinking
+  ok    stall_s: the one >=30 s gap no call window covers
+  ok    stall_n counts it once
+  ok    llm_active_s = span 60 - tool 6.4 - stall 34.9, floored
+  ok    idle_s = wall 100 - span 60
+  ok    peak_context = input + cache read + cache write
+  ok    session-aggregate tokens come from the session row
+  ok    one assistant message
+  ok    three tool calls
+  ok    one of them failed
+  ok    one patch part
+  ok    the child session is counted
+  ok    and its tokens fold into sub_* fields
+  ok    compactions read session_context_epoch
+  ok    model unwraps the JSON id
+  ok    variant rides along
+  ok    no claim, no task attribution
+  ok    session_kind: claimless with no marker is user-order (the honest default, never a guess)
+  ok    done_refusals: claimless is '-' (no gate ran), never a guessed 0
+  ok    a session in today's part shape cuts a row -> exit 0
+  ok    three calls, two of them dispatched in parallel
+  ok    tool_s reads the part row's own window, not state.time (which sums to 0.009 s here)
+  ok    and unions the parallel pair rather than billing their overlap twice
+  ok    a 29 s call finishing inside a 40 s one opens no gap: the running max covers it
+  ok    llm_active_s = span 100 - tool 50 - stall 0: execution is no longer billed as generation
+  ok    idle_s = wall 120 - span 100, untouched by any of it
+  ok    an unreadable part shape still cuts a row -> exit 0
+  ok    the calls are counted -- they happened
+  ok    but tool_s is '-' (absent evidence), never 0
+  ok    and so is the question breakout
+  ok    and stall_s, which reads the same windows: an unreadable window is not evidence of waiting
+  ok    and its count
+  ok    and llm_active_s stops subtracting a number that is not there
+  ok    what the session row measures is unaffected
+  ok    so is idle_s = wall 100 - span 60
+  ok    the cut says why it degraded
+  ok    and the pasted summary block shows the sentinel, not 0m00s
+  ok    a fast-provider session (measured median 20 ms) cuts a row -> exit 0
+  ok    twelve calls, five typed and seven generated
+  ok    tool_s reads the tiny-but-real windows (14000+3000+3000+100+200+124 ms), floored -- never '-' above the floor
+  ok    the 200 ms question window floors to 0 s, present and readable
+  ok    stall_s: the 30 s gap between the 14 s call and the rest
+  ok    counted once
+  ok    llm_active_s = span 60 - tool 20.4 - stall 30, floored
+  ok    idle_s = wall 100 - span 60
+  ok    and the pasted summary block shows numbers, not the sentinel
+  ok    a database without session_context_epoch still cuts a row -> exit 0
+  ok    and its compactions field is '-' (absent evidence), never 0
+  ok    the pasted summary block shows the sentinel too
+  ok    every other field is unaffected by the missing table
+  ok    stats with a session id and a caller -> exit 0
+  ok    the aurora id is recorded
+  ok    the caller's stem finds its live claim (D33: stem, not tag)
+  ok    with the claim's start time
+  ok    and records that the live cut is where it came from
+  ok    session_kind: a live claim is task, the strongest evidence
+  ok    stats re-cut with the done events aboard -> exit 0
+  ok    done_refusals: red+green by this stem in-window is 1 -- the green is the finish, the neighbour stem is out
+  ok    done_refusals: the green alone is 0 -- gate-pass-first-try, measured not guessed
+  ok    session_kind: the run-mode trigger in the session's own parts is menu
+  ok    session_kind: the harness's evaluate agent field is eval, read from the record not a text match
+  ok    --update over a row a live cut wrote -> exit 0
+  ok    a rewrite preserves the live cut's claim
+  ok    and keeps it marked live, not re-derived
+  ok    and the time it was claimed
+  ok    and the agent that ran it
+  ok    and the working-tree diff only a live cut can see
+  ok    done_refusals: --update re-derives the same count from the events (idempotent)
+  ok    --update with an unreachable board -> exit 0
+  ok    done_refusals: a rewrite that cannot reach the events preserves the live cut's count, never blanks it to '-' or 0
+  ok    an unreachable board still cuts the row (garnish, not gate) -> exit 0
+  ok    but says the claim metadata is missing
+  ok    and the row omits rather than guesses (D73)
+  ok    done_refusals: no claim metadata AND no events is the sentinel, honestly
+  ok    cleanup: release the garnish claim -> exit 0
+  ok    a subagent session is refused a row of its own -> exit 1
+  ok    because its burn is already in the parent's sub_* fields
+  ok    backfill over the fixture database -> exit 0
+  ok    writes the seven top-level sessions of THIS project
+  ok    the full session's row
+  ok    the empty session's row
+  ok    no row for the subagent
+  ok    no row for another project's session
+  ok    backfilled rows claim no working-tree diff
+  ok    backfill attributes the rows it wrote
+  ok    a backfilled row recovers its task from the session's own claim receipts
+  ok    and names that source
+  ok    and the agent id the receipt named, which the database does not hold
+  ok    a session that claimed nothing stays unattributed, honestly
+  ok    a second backfill rewrites nothing
+  ok    --update rewrites them
+  ok    and re-derives the same attribution: --update over an attributed corpus is idempotent
+  ok    session_kind re-derives to task once the attribution recovers a claim
+  ok    and a kind that attached at collect time survives the rewrite
+  ok    as does the agent-field kind
+  ok    done_refusals re-derives over a backfilled corpus once the attribution recovers the claim
+  ok    and a session that claimed nothing keeps the sentinel, honestly
+  ok    the report renders -> exit 0
+  ok    and totals the rows (subagents folded in)
+  ok    and names the rows it excluded from the llm total rather than counting them as zero
+  ok    the time block leads with llm (effort) and trails with wall (elapsed)
+  ok    and the totals line names one effort and the other elapsed
+  ok    and the legend names peak-ctx a proxy, not window occupancy
+  ok    backfill over a database that holds a session still running -> exit 0
+  ok    a session updated inside the quiet period is skipped -- it cuts its own row at its finish, and this path landing first is an add/add conflict on its rebase
+  ok    one whose quiet period has passed is written: the test is quiet, not age
+  ok    and the skipped count rides the same line that reports what was written
+  ok    a running session can still cut its OWN row -- the skip is backfill's alone -> exit 0
+  ok    which is the path the backfill declined to mint
+  ok    --update over a corpus that already tracks a running session -> exit 0
+  ok    an existing row for a running session is still refreshed by --update
+  ok    and nothing is skipped once the row exists
+
+stats attribution: the marker/window join (TOOL-77) -- no database,
+so ambiguity is the interesting case and '-' is a real answer
+  ok    the attribution pass runs with no database at all -> exit 0
+  ok    three markers land on exactly one session each
+  ok    a marker whose mint AND finish fall inside one window attributes that session
+  ok    and says which source spoke
+  ok    and recovers the agent id from the marker's owner
+  ok    finished-by credits the session that ran the gate, not the one that abandoned it
+  ok    so the abandoning session claims nothing
+  ok    two overlapping windows both containing a marker attribute NEITHER (degrade, never guess)
+  ok    the same from the other side
+  ok    a row that already names a different agent is not a candidate, which resolves the pair
+  ok    and that named row keeps its '-'
+  ok    a second pass over an attributed corpus -> exit 0
+  ok    attributes nothing further
+  ok    and leaves every row byte-identical
+  ok    a marker outside every window attributes nobody
+  ok    and no session is credited with it
+  ok    a claim, for the receipt contract -> exit 0
+  ok    claim's receipt still matches the pattern the collector greps for
+  ok    cleanup: release it -> exit 0
+[selftest] chunk 8 of 14: commit: usage errors refuse before touching the repository (sequential, --jobs 1)
+
+commit: usage errors refuse before touching the repository
+  ok    commit with no id -> exit 2
+  ok    and says what it wanted
+  ok    commit of an unknown id -> exit 2
+  ok    commit with no message -> exit 2
+  ok    the missing message is named
+  ok    an unknown flag is a usage error, never a caller -> exit 2
+  ok    a second bare word is refused (the caller slot is single) -> exit 2
+
+commit: the green path is the WHOLE TREE (D75) -- a session's tree
+holds nothing but its own work, so there is no pathspec to build,
+and the marker rides with everything else
+  ok    the finishing commit lands -> exit 0
+  ok    and says so
+  ok    the claim's own file is committed
+  ok    the write-up rides along
+  ok    the marker is committed with everything else
+  ok    a stray file lands too -- the tree is committed WHOLE
+  ok    and the report says to read the list, because of exactly that
+  ok    an unchanged file is not in the commit
+  ok    unchanged coordination files are not in it either
+  ok    the id prefixes the subject (the convention, applied not remembered)
+  ok    a second commit, message already carrying the id -> exit 0
+  ok    the prefix is not doubled
+
+commit: the PRIMARY guard -- a dirty path a live foreign claim owns
+is the fe095c8 configuration (two sessions' work in one tree), and a
+whole-tree commit REFUSES rather than publish it (D75's one survivor)
+  ok    a neighbour claims E, which owns B's file -> exit 0
+  ok    the commit refuses whole -- nothing lands -> exit 1
+  ok    loudly
+  ok    naming the path
+  ok    and the claim that holds it
+  ok    and the owner mid-flight
+  ok    HEAD did not move: refusal means refusal, not a partial land
+  ok    the edit is not lost -- it stays in the working tree
+  ok    the neighbour's claim is released -> exit 0
+  ok    with no live claim on the path, the same commit lands -> exit 0
+  ok    and the file is at HEAD
+  ok    with its marker
+
+commit: finished-by -- the marker credits the LOCK's owner, so a
+takeover appends who actually finished (IDEA-157, unchanged by D75)
+  ok    the takeover commit lands -> exit 0
+  ok    the takeover is reported
+  ok    the marker still credits the lock's owner
+  ok    and now names the finisher too
+
+commit: a dead PLAN.md anchor written in the WRITE-UP is caught here,
+after the commit lands -- done's leg ran before the section existed
+  ok    the commit LANDS -- a refusal here would strand the write-up -> exit 0
+  ok    and the broken anchor is reported
+  ok    quoting the checker's own finding
+  ok    the section is committed, which is why the author must see this now
+  ok    with the anchors clean the commit is silent about citations -> exit 0
+  ok    no red block
+
+commit: a PLAN.d brief triggers the citations rider exactly as
+PLAN.md does (D71) -- anchors live in briefs too
+  ok    the brief-only commit lands -> exit 0
+  ok    the brief is at HEAD
+  ok    a brief in the commit re-runs the citations leg, with PLAN.md untouched
+
+commit: nothing to commit is refused HERE, not left to git's own
+message
+  ok    a clean tree has nothing to commit -> exit 1
+  ok    said in this script's own words
+  ok    git's advice never reaches the reader
+
+commit: WITHOUT a completion marker it commits work in progress,
+and says that is what happened
+  ok    the WIP commit lands -> exit 0
+  ok    having said it is not a finishing commit
+  ok    and the work is at HEAD
+[selftest] chunk 9 of 14: workspace: created detached at the board tip, its build cache its (sequential, --jobs 1)
+
+workspace: created detached at the board tip, its build cache its
+own, idempotent on re-run (D75)
+  ok    workspace create -> exit 0
+  ok    the path is ../aurora-work/<id> beside the primary
+  ok    and it is a real checkout
+  ok    no cache-sharing config is written
+  ok    detached exactly at the board's branch tip
+  ok    which init/seeding fast-forwarded to the primary's tip
+  ok    a second create is an attach, not an error -> exit 0
+  ok    and says so
+  ok    printing the same path
+
+workspace: ISOLATION -- an edit there is invisible here, which is
+the whole stage (D75): git status in one tree shows one session's work
+  ok    the primary's git status does not see the workspace's edit
+  ok    and the primary's file is untouched
+  ok    a second workspace does not see it either
+
+workspace + land: the full finish -- done IN the workspace (real
+gate), whole-tree commit, land fast-forwards the board, and the claim
+is released AT LAND, when the marker is actually on the line (D75)
+  ok    the task is claimed -> exit 0
+  ok    done runs green inside the workspace (real cargo, shared cache) -> exit 0
+  ok    and completes
+  ok    saying the claim survives until land
+  ok    and it does
+  ok    the marker is in the WORKSPACE tree
+  ok    not in the primary's
+  ok    the whole-tree commit lands in the workspace -> exit 0
+  ok    carrying the edit
+  ok    and the marker
+  ok    but never the machine-local cache wiring (ignored)
+  ok    land succeeds -> exit 0
+  ok    and says so
+  ok    the board branch is fast-forwarded to the workspace HEAD
+  ok    the claim is released AT land
+  ok    the board tip moved at land
+
+claim: a LANDED task refuses to be re-claimed from a checkout that
+has not synced it -- the marker is on the line even though it is not
+in this tree (the done UNION, D75)
+  ok    claiming the landed task refuses -> exit 1
+  ok    naming the reason
+  ok    and the recovery
+  ok    DIR is claimed ahead of its finish -> exit 0
+
+sync: the primary fast-forwards to the landed line, a claim left on
+a landed task is cleared as residue, and the workspace that claim was
+holding is swept in the same pass (TOOL-66)
+  ok    sync fast-forwards the primary -> exit 0
+  ok    and says so
+  ok    the primary HEAD is at the board tip
+  ok    the landed marker is now IN the primary tree
+  ok    the residue claim on the landed task is cleared
+  ok    and really gone
+  ok    the workspace that claim was holding is reclaimed in the same run
+  ok    N's workspace directory is gone
+  ok    while the workspace under a LIVE claim is kept
+  ok    DIR's workspace directory survives
+  ok    sync again is a no-op -> exit 0
+  ok    and says so
+
+sync: LOCAL ahead of an EXISTING board branch pushes it up -- the
+case the first ensure_board_branch skipped while claiming otherwise
+(measured: S5's own finishing sync printed the fast-forward line and
+moved nothing)
+  ok    sync with the local branch ahead -> exit 0
+  ok    says the direction
+  ok    and the board tip REALLY moved -- ls-remote equality, not a printed claim
+
+sync: refused on a dirty tree -- a fast-forward rewrites working
+files, and doing that under local edits mangles them
+  ok    a second workspace commits its work -> exit 0
+  ok    and lands it -> exit 0
+  ok    sync refuses while the primary is dirty -> exit 1
+  ok    naming the reason
+  ok    clean again, sync fast-forwards -> exit 0
+  ok    and sweeps the finished task's workspace (TOOL-66)
+
+telemetry (D77), what THIS chapter earned: the events the full
+finish above wrote read back here -- 'events', and the guard half of
+its clear refusal. The other four outcomes are earned and asserted by
+the landing chapter below; the summary lines by the soak's ten
+  ok    events prints the board's telemetry -> exit 0
+  ok    with its header
+  ok    done N recorded exactly one green gate run
+  ok    N's finishing land carries marker=yes
+  ok    clear without --yes refuses -> exit 2
+  ok    and names the confirmation it wants
+  ok    the refused clear deleted nothing
+[selftest] chunk 10 of 14: land: the RACE -- the loser rebases onto the winner, re-runs the (sequential, --jobs 1)
+
+land: the RACE -- the loser rebases onto the winner, re-runs the
+gate on the result, and lands second (D64/D65 in one case)
+  ok    the first lander lands clean -> exit 0
+  ok    with no rebase -- its base was the tip
+  ok    the second lander lands too -> exit 0
+  ok    after rebasing across the first's land
+  ok    and re-gating the combination (D65)
+  ok    its claim is released
+  ok    the first land's file is at the tip
+  ok    and so is the second's -- nothing was lost
+  ok    history is linear: the first land is an ancestor of the second
+
+land: --continue and --abort are usage errors when NO replay is
+stopped, and an unknown flag never falls through into the caller slot
+  ok    --continue with nothing in progress -> exit 2
+  ok    says so
+  ok    --abort with nothing in progress -> exit 2
+  ok    says so
+  ok    an unknown flag is a usage error -> exit 2
+  ok    named as one
+
+land: a CONFLICT STOPS IN THE TREE (TOOL-67) -- the conflicted files
+are left for the agent to edit, the board does not move, and the way
+out is two task.sh commands, never the git rebase agents are denied
+  ok    the first side lands (WIP land: no marker, claim stays) -> exit 0
+  ok    saying it landed work in progress
+  ok    so the claim stays live
+  ok    the conflicting land refuses -> exit 1
+  ok    naming the conflict
+  ok    and the file that is the agent's to resolve
+  ok    pointing at the flow that finishes it
+  ok    and at the one that undoes it
+  ok    saying why git rebase is not the answer
+  ok    the board did not move
+  ok    the replay is STOPPED, with the file unmerged in the index
+  ok    and both sides are in the working file, where Edit can reach them
+
+mid-replay, the commands that would make it worse REFUSE and name
+the two ways out: commit would fold the resolution into git's own
+rebase, done would gate a half-applied merge, land would publish it
+  ok    commit refuses mid-replay -> exit 1
+  ok    naming the state
+  ok    and the way out
+  ok    done refuses mid-replay, before spending the gate -> exit 1
+  ok    naming the state
+  ok    a plain land re-run refuses mid-replay -> exit 1
+  ok    naming the state
+  ok    and still listing what is left to resolve
+  ok    --continue refuses while conflict markers remain -> exit 1
+  ok    naming exactly that
+  ok    in the file that still holds them
+
+land --abort: the tree goes back where the old abort-on-conflict
+left it -- HEAD untouched, nothing half-rebased, nothing landed
+  ok    the abort succeeds -> exit 0
+  ok    and says so
+  ok    the workspace HEAD is back where it was
+  ok    and the board still did not move
+  ok    no half-rebased state is left in the tree
+
+land --continue: a conflict RESOLVED IN PLACE is staged, replayed,
+RE-GATED (D65) and pushed -- the whole point of TOOL-67, end to end
+  ok    the first side lands -> exit 0
+  ok    the second side stops on the conflict -> exit 1
+  ok    naming the file
+  ok    the continue lands -> exit 0
+  ok    having staged the resolution itself (git add is all it needs)
+  ok    and re-gated the result (D65)
+  ok    before pushing
+  ok    the report says which flow this was
+  ok    the board is at the resolved commit
+  ok    the first side's line survived
+  ok    and so did the second's -- the resolution is what landed
+  ok    the workspace is clean again: no replay is left in progress
+  ok    the board tip moved at the continue
+  ok    a land with nothing to do afterwards -> exit 0
+  ok    no regate debt is left behind
+
+the union-merge half (.gitattributes): two sessions APPENDING to one
+PLAN.d brief do not conflict at all -- which is the shape that
+stranded the finish TOOL-67 was filed for
+  ok    the first appender lands -> exit 0
+  ok    the second appender lands too -- no conflict, no human -> exit 0
+  ok    it did rebase across the first
+  ok    but the union driver resolved the brief
+  ok    the first block is at the tip
+  ok    and the second -- both, in order
+
+done: a RED gate is an own-break refusal, and it records its event
+here, where this chapter's own telemetry assertions can count it
+(TOOL-110)
+  ok    the citations-red done refuses as an own break -> exit 1
+
+telemetry (D77), what THIS chapter earned: the four outcomes the
+cases above produced, read back where they were written -- the old
+single section's remaining assertions, in its order (TOOL-110)
+  ok    the red gate on F recorded exactly one red run
+  ok    naming the failing leg and the own-break verdict
+  ok    the race loser's land carries rebases=1 (the deterministic rebase above)
+  ok    and a measured regate duration, not a dash
+  ok    the work-in-progress land carries marker=no
+  ok    the aborted rebase recorded a conflict event
+  ok    the kind filter runs -> exit 0
+  ok    and drops every done row
+  ok    while keeping the land rows
+[selftest] chunk 11 of 14: file writes in the claim's tree (TOOL-255): a claimed filer in the (sequential, --jobs 1)
+
+file writes in the claim's tree (TOOL-255): a claimed filer in the
+primary is refused BEFORE the mint and pointed at the workspace
+resolved from the board -- the strand made loud at write time
+  ok    NG is claimed, so the filer's stem holds a live claim -> exit 0
+  ok    and its workspace exists to be pointed at -> exit 0
+  ok    the claimed-shell-in-the-primary filing refuses -> exit 1
+  ok    naming the claim it keyed on
+  ok    and the tree it should have written in
+  ok    resolved from the board, not guessed from cwd
+  ok    and says the refusal preceded the mint
+  ok    no reservation was taken: a refusal before the mint burns nothing
+  ok    no task row was written in the primary -- the refusal is total
+  ok    and none in the workspace either
+
+file: the same caller IN the workspace files there -- the guard
+compares trees, not intentions, so the right tree passes
+  ok    the workspace filing minted an id (the guard passed it)
+  ok    as FILED <id>
+  ok    the row is in the WORKSPACE tree, where the claim's done and commit see it
+  ok    and NOT in the primary -- the claim's tree is one tree
+
+file: claimless is untouched -- an ideas pass in the primary still
+files where it stands, which is the whole of the --land route's base
+  ok    a claimless idea filing in the primary minted an id
+  ok    as FILED <id>
+  ok    the claimless row is in THIS tree -- no workspace is invented for it
+
+file --land: a filer HOLDING a live claim is refused at the land leg
+(the claimed route exists; TOOL-423 keeps this refusal)
+  ok    the row was written before the land leg refused
+  ok    --land refuses the claim HOLDER by name and points at the finishing commit
+  ok    the refusal is the LAND's, not the filing's -- the row stays on disk
+
+file --land: lands under a BUSY board (TOOL-423) -- corona's claim is
+live, the quiet-board leg is gone, and the filing's own artifacts do
+not trip the dirty-tree leg (the self-refusal found mid-TOOL-423)
+  ok    the filing minted an id with a live claim on the board
+  ok    the artifacts were committed -- the filing's own row is not 'dirty tree'
+  ok    and LANDED on the integration line, the live claim notwithstanding
+  ok    the box HEAD advanced by exactly the filing's commit
+Already up to date.
+[selftest] chunk 12 of 14: workspace remove: refuses dirty trees and unlanded commits, removes (sequential, --jobs 1)
+
+workspace remove: refuses dirty trees and unlanded commits, removes
+a landed clean one -- and workspace list tells the states apart
+  ok    workspace list runs -> exit 0
+  ok    the conflicted workspace shows as unlanded
+  ok    remove refuses a dirty workspace -> exit 1
+  ok    naming the reason
+  ok    remove refuses unlanded commits -> exit 1
+  ok    naming the reason
+  ok    a landed, clean, unclaimed workspace is removed -> exit 0
+  ok    and says so
+  ok    the workspace directory is gone
+
+workspace remove: refuses while a LIVE claim holds the id -- a WIP
+land leaves exactly this state, and its tree is a session's base
+(TOOL-66)
+  ok    remove refuses the live-claim workspace (clean AND landed) -> exit 1
+  ok    naming the reason
+  ok    and the recovery
+  ok    the live-claim workspace survives
+
+done: --wait is REFUSED in a workspace -- there is no neighbour in
+this tree to wait out (D75)
+  ok    --wait in a workspace is a usage error -> exit 2
+  ok    with the reason
+
+workspace sweep: one pass reclaims every landed, clean, unclaimed
+tree, keeps every other one NAMING WHY, and skips the tree it runs
+from (TOOL-66, promotes IDEA-188)
+  ok    sweep fixture workspace one -> exit 0
+  ok    sweep fixture workspace two -> exit 0
+  ok    sweep runs from inside a workspace -> exit 0
+  ok    reclaiming the landed, clean, unclaimed tree
+  ok    keeping its own tree, saying so
+  ok    keeping the live-claim tree, saying why
+  ok    keeping the unlanded tree, saying why
+  ok    keeping the dirty tree, saying why
+  ok    and printing the disk it returned
+  ok    SW2's directory is gone
+  ok    every kept tree still exists
+  ok    sweep runs from the primary -> exit 0
+  ok    reclaiming the tree that was the runner's own a moment ago
+  ok    SW1's directory is gone
+  ok    an empty sweep still exits 0 -> exit 0
+  ok    and says nothing was reclaimable
+  ok    workspace list runs -> exit 0
+  ok    and shows claim liveness -- the sweep's dry run (TOOL-66)
+
+sync: auto-sweeps after clearing landed claims, so reclamation is
+the default under fleet use, not a per-id chore (TOOL-66)
+  ok    sync runs -> exit 0
+  ok    and reclaims the workspace that just became clean
+  ok    DH's directory is gone after sync
+[selftest] chunk 13 of 14: workspace: TWENTY at once (the Stage B acceptance count) -- each (sequential, --jobs 1)
+
+workspace: TWENTY at once (the Stage B acceptance count) -- each
+created in well under a second, each isolated by construction
+  ok    20 workspaces created
+  ok    workspace list over 20 -> exit 0
+  ok    all twenty are listed
+  ok    and all twenty remove cleanly (nothing was dirty, nothing unlanded) -> exit 0
+
+land: TEN agents finish and land CONCURRENTLY (the Stage D soak,
+measured through D77's own telemetry) -- every land converges inside
+the retry bound, nothing is lost, and the events are the report
+  ok    events clear --yes empties the namespace -> exit 0
+  ok    and says how many refs went
+  ok    leaving the reader empty
+  ok    the primary fast-forwards to the landed line first -> exit 0
+  ok    the soak base (rows committed) reaches the board -> exit 0
+  ok    all ten agents finished their ritual (273s wall for the ten)
+  ok    all ten completion markers are on the integration line
+  ok    and all ten payload files -- nothing was lost to any race
+  ok    history is linear: exactly ten commits, no merges, no duplicates
+  ok    every claim was released at its land
+  ok    the soak's telemetry reads back -> exit 0
+  ok    ten green gate runs
+  ok    ten landed events
+  ok    the summary agrees
+  ok    at least nine landers rebased (ten agents based on one tip): 28 rebases
+        soak  done: 10 gate runs -- 10 green, 0 red, 0 forced
+        soak  land: 11 -- 10 landed, 1 max-attempts; races 19, rebases 28, regate 103s, max attempts 5, mean land 55.7s
+[selftest] chunk 14 of 14: start/finish (TOOL-76): the fixture rows, committed and landed so a (sequential, --jobs 1)
+
+start/finish (TOOL-76): the fixture rows, committed and landed so a
+workspace's own checkout can see them
+  ok    the primary fast-forwards to the soak's landed line first -> exit 0
+  ok    and the rows reach the board, where workspaces base -> exit 0
+
+start: ONE call mints the session, claims, prints the brief and
+builds the workspace -- and a BARE stem is a request to MINT, so the
+board records the full id, never the stem (D37)
+  ok    start with a bare stem -> exit 0
+  ok    the minted id is printed prominently, on its own line
+  ok    the claim happened
+  ok    and the brief was printed, exactly as claim prints it
+  ok    the closing block names the task
+  ok    without telling the reader to do the step it just did
+  ok    the claim is on the board
+  ok    and the workspace is a real checkout
+  ok    the OWNER recorded is the minted id, not the bare stem
+  ok    and the mint was recorded locally too
+
+start: a CONTESTED claim loses cleanly -- claim runs first, so the
+loser leaves no workspace behind
+  ok    a neighbour claims FT2 first -> exit 0
+  ok    start refuses -> exit 1
+  ok    with claim's own message
+  ok    a full session id is passed through, never re-minted
+  ok    and NO workspace was created
+  ok    the holder's claim is untouched
+
+start: every warning claim prints is still printed -- a fusion that
+swallowed one would be worse than the round-trips it saves
+  ok    a third start, on a stem that already holds FT1 -> exit 0
+  ok    claim's duplicate-stem warning survives the fusion
+  ok    naming the task that stem is already on
+  ok    and so does the D74 runmate warning
+  ok    the workspace is built all the same
+
+finish: the commit guard REFUSES and nothing is landed -- the
+sequence stops at its first refusal, with that step's own message
+  ok    finish on a clean tree stops at commit -> exit 1
+  ok    with commit's own words
+  ok    and never reached the land
+  ok    nor the queue block, which is the step after that
+  ok    the board did not move
+  ok    and the claim is still live
+
+finish: WITHOUT a completion marker it commits and lands work in
+progress, saying so twice -- commit's warning and land's note, both
+unchanged by the fusion
+  ok    the work-in-progress finish succeeds -> exit 0
+  ok    commit says the marker is missing
+  ok    and land says the claim therefore stays
+  ok    which it does
+  ok    and the D18 block is printed anyway (it is owed either way)
+
+finish: the GREEN path -- commit, land, claim released, and the D18
+queue block printed where the report is being written
+  ok    done runs green in the workspace first (the gate is NEVER fused) -> exit 0
+  ok    the finish succeeds -> exit 0
+  ok    it committed
+  ok    it landed
+  ok    and printed the D18 block, labelled
+  ok    with lint's own queue line inside it
+  ok    the claim is released at the land, as ever
+  ok    the work is on the integration line
+  ok    with its completion marker
+
+TOOL-97: FILING and the workspace. A row filed in the primary is
+carried into the workspace the claim gets, a row filed INSIDE that
+workspace rides its finishing commit, and a row that reached neither
+tree is refused with the tree it looked in NAMED (IDEA-192, hit twice)
+  ok    start on a row that exists only as an UNTRACKED file here -> exit 0
+  ok    the carry is reported, not silent
+  ok    and says the untracked row was moved, not copied
+  ok    the row is IN the workspace
+  ok    with its brief beside it
+  ok    and NOT left behind here, where it would block the primary's sync
+  ok    the brief likewise
+  ok    an unrelated untracked row stays put -- the carry is the CLAIMED id's own
+  ok    and never reaches the workspace
+  ok    the workspace's own show finds the carried row (this exited 2) -> exit 0
+  ok    and prints the brief that came with it
+  ok    a row filed in the workspace is visible to that workspace -> exit 0
+  ok    brief included
+
+TOOL-97: the refusal NAMES the tree -- a bare 'unknown task' for an
+id the agent can see on screen is what sent two sessions hunting
+  ok    a row that reached only the primary is still unknown in the workspace -> exit 2
+  ok    the id, as ever
+  ok    but now the tree it looked in
+  ok    the tree that HAS it
+  ok    and the move that fixes it
+  ok    spelling out why a copy is the wrong recovery
+  ok    and from the primary the same row is perfectly findable -> exit 0
+
+TOOL-97: the finishing commit carries what was filed in this tree,
+and WARNS about coordination files stranded in the primary
+  ok    done runs green for a row that was never committed anywhere -> exit 0
+  ok    and completes
+  ok    the finishing commit succeeds -- the stranding is a WARNING -> exit 0
+  ok    which it prints
+  ok    naming the stranded row
+  ok    and the other one
+  ok    the row filed INSIDE the workspace rides the commit
+  ok    with its brief
+  ok    as does the carried row itself
+  ok    beside the completion marker
+  ok    and it lands -> exit 0
+  ok    so the filed row is on the integration line
+  ok    with the claim released at the land, as ever
+
+progress indication (TOOL-392): the TTY gate -- a PIPED run emits
+none of the new lines (the property the whole row exists under),
+and AURORA_PROGRESS=1 is the seam that forces them
+  ok    a forced-on done runs green -> exit 0
+  ok    the cargo binary counter printed to stderr (1 line(s))
+  ok    and nothing of it on stdout, where 'DONE A' and the totals live
+  ok    the piped green done also completes -> exit 0
+  ok    and emits not one [aurora] progress byte into the piped capture
+  ok    piped cargo-test is byte-identical to cargo itself (volatile timing lines filtered)
+  ok    and the stream really is the cargo run (the result lines were filtered above as volatile)
+  ok    and a piped cargo-test adds nothing -- the counter is TTY-only
+  ok    chunk_label reads the suite's OWN manifest (chunk 1's first section header)
+  ok    chunk 2's label tracks its own first section (mine / release / done accept a claim made by ANOTHER SESSION of the)
+  ok    and every label is one line (a two-line section header yields its first line)
+  ok    a start event prints the chunk's number against the manifest count
+  ok    a done event names the finished chunk
+  ok    with the snapshot counting only the events the file holds (1 done, 2 started)
+  ok    and which chunk is still in flight
+  ok    one sequential emission point after every @chunk marker
+  ok    plus the chunk-1 entry point at @body-start
+
+selftest: a red check names the CHUNK it lives in (TOOL-393)
+so a red full-suite log yields the next command without reading
+the chunk-boundary machinery
+  ok    the FAIL line itself is unchanged (every existing grep for it still matches)
+  ok    and a locator line under it names the chunk, against the manifest count
+  ok    and the section the check sits under
+  ok    with the output dump still following, in its old shape
+  ok    a sequential red derives its chunk from the section anchor (mine / release / done accept a claim made by ANOTHER SESSION of the)
+  ok    an unresolvable anchor says so instead of naming a wrong chunk
+  ok    and prints no chunk number at all there
+  ok    a prelude red still reports
+  ok    and adds no locator line it cannot compute
+  ok    and four forced reds moved this run's check count by nothing
+  ok    nor its failure count -- the green suite is untouched
+  ok    the failing-chunk summary names each red chunk with its label
+  ok    for every number it is given
+  ok    and an unresolved 0 contributes no entry
+  ok    the re-run hint is the command an agent should type next
+  ok    naming exactly one chunk, because a recipe with two is not a command
+
+commit: outside a git repository it refuses instead of reporting a
+success nobody can find
+  skip  the main sandbox is inside a git repository on this machine
+
+-----------------------------------------------------------
+chunks: 1:1202s 2:679s 3:1092s 4:1802s 5:1739s 6:1160s 7:1023s 8:258s 9:461s 10:1048s 11:250s 12:613s 13:993s 14:685s
+task.sh selftest: 1 of 1525 checks FAILED (2 skipped)
+failing chunk(s): 5 (lint: waiver ACCOUNTING -- listed == declared == counted, so a lint)
+debug ONE chunk first (seconds, not the whole suite):
+  SELFTEST_CHUNK=5 SELFTEST_COUNTS=/tmp/selftest.counts bash /work/probes/A1/tree/scripts/task_selftest.sh
+real 1812.58
+user 135.55
+sys 233.58
+## exit 1
+## end 2026-12-02T21:57:58Z

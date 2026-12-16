@@ -1,0 +1,96 @@
+section	metric	value	evidence
+definition	check	one call of pass() or fail()	scripts/task_selftest.sh:851 pass() and :903 fail() each do CHECKS=$((CHECKS + 1))
+definition	skip	skip() increments SKIPPED, not CHECKS	scripts/task_selftest.sh:913
+definition	summary_line	'task.sh selftest: %d checks passed, %d skipped' prints CHECKS	scripts/task_selftest.sh:1896 (green), :1899 (red)
+definition	parallel_total	dispatcher sums each chunk's CHECKS; a chunk that dies adds 1 check + 1 failure	scripts/task_selftest.sh:1876, :1885
+definition	expect_helpers_end_in_pass_or_fail	14 of 14	expect_claim, expect_eq, expect_file, expect_in_tip, expect_ne, expect_no_claim, expect_no_file, expect_no_out, expect_no_out_re, expect_not_in_tip, expect_out, expect_out_before, expect_out_re, expect_status
+static	file_lines	8515	scripts/task_selftest.sh at e0324546
+static	heredoc_body_lines_excluded	338	fixture scripts written by the suite
+static	call_sites_expect_claim	15	outside every function body (top-level suite code)
+static	call_sites_expect_eq	233	outside every function body (top-level suite code)
+static	call_sites_expect_file	25	outside every function body (top-level suite code)
+static	call_sites_expect_in_tip	9	outside every function body (top-level suite code)
+static	call_sites_expect_ne	15	outside every function body (top-level suite code)
+static	call_sites_expect_no_claim	14	outside every function body (top-level suite code)
+static	call_sites_expect_no_file	29	outside every function body (top-level suite code)
+static	call_sites_expect_no_out	108	outside every function body (top-level suite code)
+static	call_sites_expect_no_out_re	24	outside every function body (top-level suite code)
+static	call_sites_expect_not_in_tip	2	outside every function body (top-level suite code)
+static	call_sites_expect_out	554	outside every function body (top-level suite code)
+static	call_sites_expect_out_before	3	outside every function body (top-level suite code)
+static	call_sites_expect_out_re	41	outside every function body (top-level suite code)
+static	call_sites_expect_status	409	outside every function body (top-level suite code)
+static	call_sites_fail	43	outside every function body (top-level suite code)
+static	call_sites_pass	39	outside every function body (top-level suite code)
+static	call_sites_skip	11	outside every function body (top-level suite code)
+static	call_sites_in_wrappers	0	inside non-helper functions: none
+static	wrapper_call_sites	0	top-level calls of those functions: none
+static	green_run_call_sites	1520	expect_* + direct pass call sites at top level (a GREEN run executes each once; a direct fail is a red branch)
+static	green_run_static_estimate	1538	green_run_call_sites + wrapper calls expanded + literal for-loops multiplied
+static	checks_in_loops_unknown_iterations	0	call sites inside loops over computed lists, counted once
+static	extra_from_literal_loops	18	added by for-loops over literal words
+static	skip_call_sites	11	environment-dependent groups (3048, 3200, 3551, 3571, 3772, 6271, 6774, 6875, 6911, 7463, 8487)
+static	direct_fail_call_sites	43	red branches, not counted in a green run
+static	unclosed_loops_at_eof	0	parser sanity: should be 0
+reported-vs-static	2026-08-10T15:46Z (10 Aug 17:46 CEST)	662	reported in SESSIONS.d/20260810-154620Z-fjord.20260810-153122-d59.md:11; static estimate at the commit that added it (d5216ab9, committed 2026-08-10T17:46:43+02:00) = 673; reported - static = -11
+reported-vs-static	2026-08-10T16:36Z (10 Aug 18:36 CEST)	681	reported in SESSIONS.d/20260810-163658Z-skerry.20260810-155701-49b.md:10; static estimate at the commit that added it (ebad4fdd, committed 2026-08-10T18:37:27+02:00) = 692; reported - static = -11
+reported-vs-static	2026-08-10T19:54Z (10 Aug 21:54 CEST)	681	reported in SESSIONS.d/20260810-195425Z-drift.20260810-191214-ac4.md:15; static estimate at the commit that added it (ce2830d0, committed 2026-08-10T21:54:45+02:00) = 692; reported - static = -11
+reported-vs-static	2026-08-10T20:30Z (10 Aug 22:30 CEST)	708	reported in SESSIONS.d/20260810-203010Z-floe.20260810-195808-e31.md:18; static estimate at the commit that added it (1d92c0c1, committed 2026-08-10T22:32:18+02:00) = 719; reported - static = -11
+reported-vs-static	2026-08-10T21:27Z (10 Aug 23:27 CEST)	755	reported in SESSIONS.d/20260810-212744Z-sundog.20260810-204113-06f.md:16; static estimate at the commit that added it (9e2b3012, committed 2026-08-10T23:28:44+02:00) = 768; reported - static = -13
+reported-vs-static	2026-08-11T05:04Z (11 Aug 07:04 CEST)	781	reported in SESSIONS.d/20260811-050400Z-cirrus.20260810-222408-5d4.md:22; static estimate at the commit that added it (822252b2, committed 2026-08-11T07:04:23+02:00) = 791; reported - static = -10
+reported-vs-static	2026-08-11T05:53Z (11 Aug 07:53 CEST)	831	reported in SESSIONS.d/20260811-055354Z-penumbra.20260811-054826-958.md:17; static estimate at the commit that added it (368674ed, committed 2026-08-11T07:54:15+02:00) = 844; reported - static = -13
+reported-vs-static	2026-08-11T06:32Z (11 Aug 08:32 CEST)	865	reported in SESSIONS.d/20260811-063229Z-parhelion.20260811-061541-c0d.md:20; static estimate at the commit that added it (1d036bbb, committed 2026-08-11T08:33:25+02:00) = 878; reported - static = -13
+reported-vs-static	2026-08-11T07:24Z (11 Aug 09:24 CEST)	896	reported in SESSIONS.d/20260811-072437Z-halo.20260811-065544-d52.md:15; static estimate at the commit that added it (6fe81ab1, committed 2026-08-11T09:25:06+02:00) = 909; reported - static = -13
+reported-vs-static	2026-08-11T07:49Z (11 Aug 09:49 CEST)	923	reported in SESSIONS.d/20260811-074954Z-corona.20260811-073231-62f.md:20; static estimate at the commit that added it (068a43e9, committed 2026-08-11T09:51:24+02:00) = 936; reported - static = -13
+reported-vs-static	2026-08-11T08:32Z (11 Aug 10:32 CEST)	969	reported in SESSIONS.d/20260811-083239Z-nacreous.20260811-080627-64b.md:21; static estimate at the commit that added it (7f09d65a, committed 2026-08-11T10:33:12+02:00) = 982; reported - static = -13
+reported-vs-static	2026-08-11T10:10Z (11 Aug 12:10 CEST)	1001	reported in SESSIONS.d/20260811-101014Z-sundog.20260811-094754-4e8.md:18; static estimate at the commit that added it (e0ca6eaf, committed 2026-08-11T12:10:55+02:00) = 1014; reported - static = -13
+reported-vs-static	2026-08-11T10:28Z (11 Aug 12:28 CEST)	1005	reported in SESSIONS.d/20260811-102831Z-chorus.20260811-101529-1f2.md:19; static estimate at the commit that added it (d5fe50cb, committed 2026-08-11T12:29:27+02:00) = 1018; reported - static = -13
+reported-vs-static	2026-08-11T10:53Z (11 Aug 12:53 CEST)	1062	reported in SESSIONS.d/20260811-105352Z-sferic.20260811-103527-c25.md:20; static estimate at the commit that added it (950ff6ac, committed 2026-08-11T12:57:29+02:00) = 1075; reported - static = -13
+reported-vs-static	2026-08-11T11:32Z (11 Aug 13:32 CEST)	1062	reported in SESSIONS.d/20260811-113203Z-moonbow.20260811-112639-a7e.md:6; static estimate at the commit that added it (0ac7ac93, committed 2026-08-11T13:32:26+02:00) = 1075; reported - static = -13
+reported-vs-static	2026-08-11T12:08Z (11 Aug 14:08 CEST)	1091	reported in SESSIONS.d/20260811-120829Z-riometer.20260811-113949-825.md:25; static estimate at the commit that added it (3842c32a, committed 2026-08-11T14:13:47+02:00) = 1107; reported - static = -16
+reported-vs-static	2026-08-11T12:37Z (11 Aug 14:37 CEST)	1148	reported in SESSIONS.d/20260811-123717Z-keogram.20260811-121604-e8f.md:19; static estimate at the commit that added it (06a27874, committed 2026-08-11T14:39:51+02:00) = 1161; reported - static = -13
+reported-vs-static	2026-08-11T13:32Z (11 Aug 15:32 CEST)	1155	reported in SESSIONS.d/20260811-133238Z-steve.20260811-131125-d7e.md:21; static estimate at the commit that added it (5c04c105, committed 2026-08-11T15:35:53+02:00) = 1168; reported - static = -13
+reported-vs-static	2026-08-11T14:19Z (11 Aug 16:19 CEST)	1174	reported in SESSIONS.d/20260811-141931Z-moonbow.20260811-134348-1df.md:24; static estimate at the commit that added it (cadc4129, committed 2026-08-11T16:22:06+02:00) = 1187; reported - static = -13
+reported-vs-static	2026-08-11T15:18Z (11 Aug 17:18 CEST)	1183	reported in SESSIONS.d/20260811-151822Z-streamer.20260811-150205-96b.md:20; static estimate at the commit that added it (62db1946, committed 2026-08-11T17:19:21+02:00) = 1196; reported - static = -13
+reported-vs-static	2026-08-11T18:45Z (11 Aug 20:45 CEST)	1183	reported in SESSIONS.d/20260811-184504Z-protonarc.20260811-181312-e79.md:32; static estimate at the commit that added it (5395b619, committed 2026-08-11T20:46:00+02:00) = 1196; reported - static = -13
+reported-vs-static	2026-08-12T16:05Z (12 Aug 18:05 CEST)	1183	reported in SESSIONS.d/20260812-160531Z-halation.20260812-155449-446.md:7; static estimate at the commit that added it (9d703b6d, committed 2026-08-12T18:06:12+02:00) = 1199; reported - static = -16
+reported-vs-static	2026-08-12T16:05Z (12 Aug 18:05 CEST)	1186	reported in SESSIONS.d/20260812-160531Z-halation.20260812-155449-446.md:60; static estimate at the commit that added it (9d703b6d, committed 2026-08-12T18:06:12+02:00) = 1199; reported - static = -13
+reported-vs-static	2026-08-12T16:32Z (12 Aug 18:32 CEST)	1186	reported in SESSIONS.d/20260812-163221Z-vellum.20260812-162113-d09.md:25; static estimate at the commit that added it (b7b211d4, committed 2026-08-12T18:33:00+02:00) = 1199; reported - static = -13
+reported-vs-static	2026-08-12T17:00Z (12 Aug 19:00 CEST)	1198	reported in SESSIONS.d/20260812-170030Z-skerry.20260812-164339-20a.md:23; static estimate at the commit that added it (e5b54834, committed 2026-08-12T19:03:02+02:00) = 1211; reported - static = -13
+reported-vs-static	2026-08-12T17:52Z (12 Aug 19:52 CEST)	1200	reported in SESSIONS.d/20260812-175205Z-polaris.20260812-173045-600.md:3; static estimate at the commit that added it (cb60d0b3, committed 2026-08-12T19:53:16+02:00) = 1213; reported - static = -13
+reported-vs-static	2026-08-12T18:25Z (12 Aug 20:25 CEST)	1200	reported in SESSIONS.d/20260812-182540Z-auroral.20260812-175646-337.md:3; static estimate at the commit that added it (9f4540e9, committed 2026-08-12T20:28:49+02:00) = 1213; reported - static = -13
+reported-vs-static	2026-08-12T19:44Z (12 Aug 21:44 CEST)	1233	reported in SESSIONS.d/20260812-194433Z-zenithal.20260812-192639-e20.md:20; static estimate at the commit that added it (e8fb382e, committed 2026-08-12T21:45:08+02:00) = 1246; reported - static = -13
+reported-vs-static	2026-08-13T23:06Z (14 Aug 01:06 CEST)	1308	reported in SESSIONS.d/20260813-230633Z-flicker.20260813-225819-e59.md:15; static estimate at the commit that added it (a0c8b004, committed 2026-08-14T01:07:21+02:00) = 1323; reported - static = -15
+reported-vs-static	2026-08-13T23:18Z (14 Aug 01:18 CEST)	1308	reported in SESSIONS.d/20260813-231810Z-zenith.20260813-225849-835.md:21; static estimate at the commit that added it (18e4a238, committed 2026-08-14T01:19:42+02:00) = 1323; reported - static = -15
+reported-vs-static	2026-08-14T06:02Z (14 Aug 08:02 CEST)	1308	reported in SESSIONS.d/20260814-060202Z-skyhook.20260814-055653-6f5.md:13; static estimate at the commit that added it (9b604b74, committed 2026-08-14T08:02:26+02:00) = 1323; reported - static = -15
+reported-vs-static	2026-08-14T06:29Z (14 Aug 08:29 CEST)	1306	reported in SESSIONS.d/20260814-062953Z-moonbow.20260814-055742-392.md:5; static estimate at the commit that added it (8d7d8188, committed 2026-08-14T08:31:02+02:00) = 1321; reported - static = -15
+reported-vs-static	2026-08-14T08:53Z (14 Aug 10:53 CEST)	1306	reported in SESSIONS.d/20260814-085348Z-sundog.20260814-071701-3e3.md:17; static estimate at the commit that added it (93d685fb, committed 2026-08-14T10:57:09+02:00) = 1338; reported - static = -32
+reported-vs-static	2026-08-14T09:22Z (14 Aug 11:22 CEST)	1332	reported in SESSIONS.d/20260814-092246Z-skyglow.20260814-090129-20f.md:15; static estimate at the commit that added it (534316d7, committed 2026-08-14T11:23:45+02:00) = 1347; reported - static = -15
+reported-vs-static	2026-08-14T10:33Z (14 Aug 12:33 CEST)	1339	reported in SESSIONS.d/20260814-103330Z-parhelion.20260814-101505-f55.md:20; static estimate at the commit that added it (7dd47c16, committed 2026-08-14T12:34:32+02:00) = 1354; reported - static = -15
+reported-vs-static	2026-08-14T10:55Z (14 Aug 12:55 CEST)	1349	reported in SESSIONS.d/20260814-105520Z-bowshock.20260814-103727-d12.md:23; static estimate at the commit that added it (afda53d4, committed 2026-08-14T12:56:28+02:00) = 1364; reported - static = -15
+reported-vs-static	2026-08-14T12:12Z (14 Aug 14:12 CEST)	1352	reported in SESSIONS.d/20260814-121214Z-zodiacal.20260814-112452-1e6.md:21; static estimate at the commit that added it (cb530c84, committed 2026-08-14T14:13:02+02:00) = 1367; reported - static = -15
+reported-vs-static	2026-08-15T06:09Z (15 Aug 08:09 CEST)	1354	reported in SESSIONS.d/20260815-060935Z-kimik3.20260815-051246-2c2.md:32; static estimate at the commit that added it (399dcfec, committed 2026-08-15T12:23:13+02:00) = 1367; reported - static = -13
+reported-vs-static	2026-08-15T10:48Z (15 Aug 12:48 CEST)	1356	reported in SESSIONS.d/20260815-104844Z-twilight.20260815-103406-2a2.md:16; static estimate at the commit that added it (d02beb86, committed 2026-08-15T12:49:27+02:00) = 1369; reported - static = -13
+reported-vs-static	2026-08-15T11:01Z (15 Aug 13:01 CEST)	1371	reported in SESSIONS.d/20260815-110149Z-umbra.20260815-102955-0f2.md:25; static estimate at the commit that added it (ca5775f6, committed 2026-08-15T13:03:34+02:00) = 1386; reported - static = -15
+reported-vs-static	2026-08-15T11:32Z (15 Aug 13:32 CEST)	1391	reported in SESSIONS.d/20260815-113243Z-pulsars.20260815-110753-cf8.md:14; static estimate at the commit that added it (44cc27b8, committed 2026-08-15T13:33:27+02:00) = 1395; reported - static = -4
+reported-vs-static	2026-08-16T15:30Z (16 Aug 17:30 CEST)	1388	reported in SESSIONS.d/20260816-153003Z-verify.20260816-151359-014.md:24; static estimate at the commit that added it (1e788011, committed 2026-08-16T17:30:23+02:00) = 1401; reported - static = -13
+reported-vs-static	2026-08-16T15:35Z (16 Aug 17:35 CEST)	1395	reported in SESSIONS.d/20260816-153529Z-noctilucent.20260816-153159-dba.md:13; static estimate at the commit that added it (2b59d1dd, committed 2026-08-16T17:36:04+02:00) = 1408; reported - static = -13
+reported-vs-static	2026-08-16T19:30Z (16 Aug 21:30 CEST)	1395	reported in SESSIONS.d/20260816-193015Z-borealis.20260816-191950-ed2.md:16; static estimate at the commit that added it (a3e74697, committed 2026-08-16T21:34:34+02:00) = 1408; reported - static = -13
+reported-vs-static	2026-08-16T19:52Z (16 Aug 21:52 CEST)	1404	reported in SESSIONS.d/20260816-195234Z-twilight.20260816-191015-691.md:12; static estimate at the commit that added it (c98edbed, committed 2026-08-16T21:55:13+02:00) = 1417; reported - static = -13
+reported-vs-static	2026-08-17T08:57Z (17 Aug 10:57 CEST)	1404	reported in SESSIONS.d/20260817-085711Z-corona.20260817-083849-f99.md:30; static estimate at the commit that added it (44570896, committed 2026-08-17T11:16:54+02:00) = 1417; reported - static = -13
+reported-vs-static	2026-08-17T10:13Z (17 Aug 12:13 CEST)	1407	reported in SESSIONS.d/20260817-101350Z-keogram.20260817-092014-f2e.md:15; static estimate at the commit that added it (610bcf89, committed 2026-08-17T12:16:28+02:00) = 1420; reported - static = -13
+reported-vs-static	2026-08-17T10:48Z (17 Aug 12:48 CEST)	1414	reported in SESSIONS.d/20260817-104835Z-lodestar.20260817-101943-8b5.md:21; static estimate at the commit that added it (ff351964, committed 2026-08-17T12:49:04+02:00) = 1427; reported - static = -13
+reported-vs-static	2026-08-17T11:35Z (17 Aug 13:35 CEST)	1414	reported in SESSIONS.d/20260817-113516Z-keogram.20260817-111148-aa7.md:19; static estimate at the commit that added it (ce4d6116, committed 2026-08-17T13:36:28+02:00) = 1427; reported - static = -13
+reported-vs-static	2026-08-17T11:57Z (17 Aug 13:57 CEST)	1422	reported in SESSIONS.d/20260817-115726Z-zephyr.20260817-113936-5b4.md:13; static estimate at the commit that added it (723d4630, committed 2026-08-17T14:05:14+02:00) = 1435; reported - static = -13
+reported-vs-static	2026-08-17T12:57Z (17 Aug 14:57 CEST)	1446	reported in SESSIONS.d/20260817-125701Z-lumen.20260817-123124-1ac.md:26; static estimate at the commit that added it (6f64b053, committed 2026-08-17T15:08:30+02:00) = 1459; reported - static = -13
+reported-vs-static	2026-08-17T13:46Z (17 Aug 15:46 CEST)	1446	reported in SESSIONS.d/20260817-134642Z-menu.20260817-133412-064.md:23; static estimate at the commit that added it (9654a7f4, committed 2026-08-17T15:47:43+02:00) = 1459; reported - static = -13
+reported-vs-static	2026-08-17T14:16Z (17 Aug 16:16 CEST)	1455	reported in SESSIONS.d/20260817-141645Z-menu.20260817-134818-ca3.md:13; static estimate at the commit that added it (9d68aa5d, committed 2026-08-17T16:17:10+02:00) = 1468; reported - static = -13
+reported-vs-static	2026-08-17T14:39Z (17 Aug 16:39 CEST)	1457	reported in SESSIONS.d/20260817-143950Z-kimik3.20260817-142006-454.md:19; static estimate at the commit that added it (2f384e9c, committed 2026-08-17T16:40:32+02:00) = 1470; reported - static = -13
+reported-vs-static	2026-08-17T15:41Z (17 Aug 17:41 CEST)	1485	reported in SESSIONS.d/20260817-154157Z-keogram.20260817-145922-305.md:26; static estimate at the commit that added it (22c93be1, committed 2026-08-17T17:44:30+02:00) = 1498; reported - static = -13
+reported-vs-static	2026-08-17T18:47Z (17 Aug 20:47 CEST)	1501	reported in SESSIONS.d/20260817-184714Z-keogram.20260817-180141-cf7.md:39; static estimate at the commit that added it (6098e9e1, committed 2026-08-17T20:52:54+02:00) = 1514; reported - static = -13
+reported-vs-static	2026-08-17T19:17Z (17 Aug 21:17 CEST)	1513	reported in SESSIONS.d/20260817-191740Z-lapland.20260817-185845-940.md:31; static estimate at the commit that added it (7757d1a7, committed 2026-08-17T21:21:44+02:00) = 1526; reported - static = -13
+calibration	reported_minus_static_median	-13	over 57 reports; min -32 (SESSIONS.d/20260814-085348Z-sundog.20260814-071701-3e3.md:17), max -4 (SESSIONS.d/20260815-113243Z-pulsars.20260815-110753-cf8.md:14); 39 of 57 exactly at the median
+calibration	calibrated_estimate_at_rev	1525	green_run_static_estimate at e0324546 (1538) + median offset (-13); an estimate of what a green run at rev would print, not a measured run
+calibration	last_reported_total_before_rev	1513	SESSIONS.d/20260817-191740Z-lapland.20260817-185845-940.md:31 (2026-08-17T19:17Z)
+draft-figures	selftest_831	831	stated at MIGRATION.md:37, PLAN.md:404, SESSIONS.d/20260811-055354Z-penumbra.20260811-054826-958.md (2026-08-11T05:53Z)
+draft-figures	selftest_865	865	stated at MIGRATION.md:38, SESSIONS.d/20260811-063229Z-parhelion.20260811-061541-c0d.md (2026-08-11T06:32Z)

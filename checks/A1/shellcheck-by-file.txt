@@ -1,0 +1,2 @@
+   1 scripts/agent_report.sh: note
+   1 scripts/agent_report.sh: warning

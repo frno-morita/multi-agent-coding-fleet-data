@@ -1,0 +1,11 @@
+[package]
+name = "a5-oracle-probe"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+aurora-kernel = { path = "/work/study-end/crate" }
+glam = "0.30"
+
+[workspace]

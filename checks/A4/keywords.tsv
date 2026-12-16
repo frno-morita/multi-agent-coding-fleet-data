@@ -1,0 +1,28 @@
+file	call	keyword	resolved
+crate/src/command/tools/circle.rs	keyword	Diameter	const
+crate/src/command/tools/circle.rs	keyword	Radius	const
+crate/src/command/tools/circle.rs	keyword	ThreePoint	const
+crate/src/command/tools/cplane.rs	keyword	World	const
+crate/src/command/tools/cplane.rs	keyword	ThreePoint	const
+crate/src/command/tools/cplane.rs	keyword	Object	const
+crate/src/command/tools/cplane.rs	keyword	Elevation	const
+crate/src/command/tools/cplane.rs	keyword	Named	const
+crate/src/command/tools/cplane.rs	keyword	Save	const
+crate/src/command/tools/level.rs	keyword	Rename	const
+crate/src/command/tools/level.rs	keyword	Elevate	const
+crate/src/command/tools/level.rs	keyword	Delete	const
+crate/src/command/tools/polyline.rs	keyword	Undo	const
+crate/src/command/tools/polyline.rs	keyword	Close	const
+crate/src/command/tools/rectangle.rs	keyword	ThreePoint	const
+crate/src/command/tools/rectangle.rs	keyword	Center	const
+crate/src/command/tools/trim.rs	keyword	Crossing	literal
+crate/src/command/tools/trim.rs	default_to	Crossing	literal
+crate/src/command/tools/wall.rs	keyword	Left	const
+crate/src/command/tools/wall.rs	keyword	Center	const
+crate/src/command/tools/wall.rs	keyword	Right	const
+crate/src/command/tools/wall.rs	keyword	Undo	const
+crate/src/command/tools/wall.rs	keyword	keyword	UNRESOLVED
+
+# command_registry(): 22 register::<T> calls, 15 performed specs
+# tools: Line,Polyline,Rectangle,Circle,BoxTool,ExtrudeCrv,MoveTool,CopyTool,RotateTool,CPlaneTool,Offset,Drape,ContourLabelTool,WallTool,Door,Window,LevelTool,Distance,Trim,Extend,SetPropertyTool,RecipeEditTool
+# performed: ZoomExtents,Delete,Hide,Show,SelAll,SelNone,Undo,Redo,Units,Level,SiteLocation,ImportTerrain,Contour,Section,Commands

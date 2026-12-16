@@ -1,0 +1,1 @@
+{"schema":1,"outcome":"refused","format":"ifc","summary":null,"lineage":null,"georeference":null,"quantities":null,"refusal":{"code":"format-not-readable","message":"this build writes ifc and does not read it: there is no importer for it yet"},"findings":[],"findingCount":0}

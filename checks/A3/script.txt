@@ -1,0 +1,11 @@
+# A3 probe script, replayed by `aurora-service run` over the committed v6 fixture.
+# Points are in the fixture's display unit (mm); Wall's Width/Height options are
+# always metres (crate/src/command/tools/wall.rs:58-63, 248-283).
+# Expected solids added: one 4 x 3 x 3 m box (36 m3) and four walls 0.3 m wide,
+# 2.8 m tall on an 8 x 4 m centreline rectangle (2 x 6.72 + 2 x 3.36 m3, corners
+# overlap/gap because walls are per-segment boxes).
+Box 20000,0,0 24000,3000,0 3000
+Wall Width=0.3 Height=2.8 30000,0 38000,0 38000,4000 30000,4000 30000,0 ""
+Circle 50000,0 2000
+Polyline 0,10000 5000,10000 5000,15000 ""
+Box Level=Lev 60000,0,0 64000,3000,0 3000

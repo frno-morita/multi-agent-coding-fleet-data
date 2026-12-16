@@ -1,0 +1,96 @@
+# Table A: solids -- closed form vs kernel vs exported STL (authors' checker)
+case	closed_V	kernel_V	stl_V	kernel_relerr	stl_abserr	f32_bound	closed_A	stl_A	validate.rs	nonmanifold	misoriented	comps	genus(closed)	genus(stl)	bad_normals	verdict
+box_4x3x2.5	30	30	30	0.0e+00	0.0e+00	4.9e-05	59	59	0	0	0	1	0	0.0	0	PASS
+lplan_prism	54	54	54	0.0e+00	0.0e+00	5.5e-04	102	102	0	0	0	1	0	0.0	0	PASS
+ngon32_prism	14.0465032	14.0465031852	14.0464987	6.1e-15	4.5e-06	2.8e-04	32.8657941	32.8657866	0	0	0	1	0	0.0	0	PASS
+star7_prism	10.326433	10.326432991	10.3264374	2.1e-14	4.4e-06	5.2e-04	40.2702805	40.2702732	0	0	0	1	0	0.0	0	PASS
+far_box_at_5km	1	1	1	0.0e+00	1.1e-16	6.2e-03	6	6	0	0	0	1	0	0.0	0	PASS
+wall_plain	5.4	5.4	5.39998627	9.4e-15	1.4e-05	3.4e-04	41.4	41.3999863	0	0	0	1	0	0.0	0	PASS
+wall_door	4.8	4.8	4.79998779	2.4e-15	1.2e-05	1.6e-04	38.6	38.5999832	0	0	0	1	0	0.0	0	PASS
+wall_multi	5.142	5.142	5.14201962	3.8e-15	2.0e-05	3.7e-04	59.22	59.2200297	0	0	0	1	2	2.0	0	PASS
+xf_wall_rot	5.52	5.52	5.51987037	1.9e-13	1.3e-04	9.5e-03	62.16	62.1601218	0	0	0	1	2	2.0	0	PASS
+neg_overlap_wall	5.04	5.04	5.03999664	8.8e-16	3.4e-06	2.5e-03	40.32	40.3199833	0	0	0	1	1	1.0	0	PASS
+xf_rotate37_translate	30	30	29.9999654	1.4e-15	3.5e-05	1.1e-03	59	58.9999651	0	0	0	1	0	0.0	0	PASS
+xf_scale_2_0.5_3	90	90	90	0.0e+00	0.0e+00	7.2e-03	166.5	166.5	0	0	0	1	0	0.0	0	PASS
+terrain_plane	350	350	350	0.0e+00	3.6e-07	7.1e-04	nan	342.469508	0	0	0	1	0	0.0	0	PASS
+terrain_hypar	225	225.416666667	225.416667	1.9e-03	4.2e-01	6.2e-04	nan	297.942658	0	0	0	1	0	0.0	0	FAIL
+terrain_parab	133.5	133.520833333	133.520833	1.6e-04	2.1e-02	5.5e-04	nan	268.098049	0	0	0	1	0	0.0	0	FAIL
+
+# Table B: terrain volume -- which integral does the kernel compute?
+case	analytic	bilinear_exact	tri_SW-NE	tri_SE-NW	kernel	stl_mesh	kernel_matches
+terrain_plane	350.000000000	350.000000000	350.000000000	350.000000000	350.000000000	350.000000	analytic,bilinear,tri_sw_ne,tri_se_nw
+terrain_hypar	225.000000000	225.000000000	225.416666667	224.583333333	225.416666667	225.416667	tri_sw_ne
+terrain_parab	133.333333333	133.500000000	133.520833333	133.479166667	133.520833333	133.520833	tri_sw_ne
+
+# Table C: wall quantities (quantities.rs, exported to IFC Qto_WallBaseQuantities) vs IFC4 definitions
+case	GrossSideArea closed	kernel	err%	NetSideArea closed	kernel	err%	NetFootprintArea kernel	plan_shadow	base_contact
+wall_plain	18.0000	20.7000	+15.0	18.0000	20.7000	+15.0	1.8000	1.8000	1.8000
+wall_door	18.0000	19.3000	+7.2	16.0000	17.3000	+8.1	1.8000	1.8000	1.5000
+wall_multi	30.0000	29.6100	-1.3	25.7100	25.3200	-1.5	2.4800	2.0000	1.8200
+xf_wall_rot	30.0000	31.0800	+3.6	27.6000	28.6800	+3.9	2.4800	2.0000	2.0000
+neg_overlap_wall	18.0000	20.1600	+12.0	16.8000	18.9600	+12.9	2.1600	1.8000	1.8000
+
+# Table D: section_plane loops -- shoelace of the kernel's loops vs closed form
+case	closed_area	sum_signed	sum_abs	loops(closed)	loops(kernel)	verdict
+section_box_z1.25	12.000000	12.000000	12.000000	1	1	PASS
+section_box_x2	7.500000	7.500000	7.500000	1	1	PASS
+section_wall_door_z1.0	1.500000	1.500000	1.500000	2	2	PASS
+section_wall_door_z2.5	1.800000	1.800000	1.800000	1	1	PASS
+section_wall_multi_z1.5	1.340000	1.340000	1.340000	4	4	PASS
+section_wall_multi_elev	25.710000	25.710000	30.510000	None	3	PASS
+section_box_z0_on_face	(plane on a face)	Err(Grazing { edge: EdgeId(EntityId { index: 0, generation: 0 }), face: FaceId(EntityId { index: 3, generation: 0 }), distance: 0.0 })
+
+# Table E: contours -- every corner evaluated on the bilinear interpolant and on the analytic surface
+case	chains	corners	max|bilinear-level|	max|analytic-level|	max|z-level|
+contour_plane	12	132	1.00e-07	1.00e-07	1.00e-07
+contour_hypar	10	110	1.00e-07	1.00e-07	1.00e-07
+contour_parab	7	76	1.00e-07	1.25e-03	1.00e-07
+
+# Table F: OBJ (second exporter) per-object volume vs STL volume
+object	obj_V	stl_V	nonmanifold	misoriented
+box_4x3x2.5	30	30	0	0
+wall_door	4.80000019	4.79998779	0	0
+wall_multi	5.14200001	5.14201962	0	0
+xf_wall_rot	5.51999703	5.51987037	0	0
+
+# Table G: negative set -- refused with a typed error, or built?
+xf_mirror_x	outcome	Err(Mirrored { determinant: -1.0 })
+xf_flatten_z	outcome	Err(Singular { flatness: 0.0 })
+neg_bowtie	outcome	Err(DegenerateRing { ring: 0 })
+neg_bowtie_asym	outcome	Err(SelfIntersectingRing { ring: 0, first: 3, second: 1 })
+neg_zero_height	outcome	Err(DegenerateSweep)
+neg_sweep_in_plane	outcome	Err(SweepInProfilePlane { depth: 0.0 })
+neg_collinear_ring	outcome	Err(DegenerateRing { ring: 0 })
+neg_repeated_corner	outcome	Err(CoincidentCorners { first: 1, second: 3, distance: 0.0 })
+neg_nonplanar_ring	outcome	Err(NonPlanarProfile { ring: 0, deviation: 0.14673479641335554 })
+neg_two_point_ring	outcome	Err(RingTooShort { ring: 0, edges: 2 })
+neg_nan_corner	outcome	Err(DegenerateProfileEdge { ring: 0, edge: 0 })
+neg_hole_outside	outcome	Err(HoleOutsideBoundary { ring: 1, corner: 7 })
+neg_crossing_holes	outcome	Err(CrossingRings { ring: 1, other: 2, first: 6, second: 11 })
+neg_arc_profile_edge	outcome	Err(CurvedProfileEdge { ring: 0, edge: 0 })
+neg_opening_larger_than_wall	outcome	Err(HostConsumed)
+neg_opening_through_wall_top	outcome	Err(HostCut { edge: EdgeId(EntityId { index: 1, generation: 0 }), face: FaceId(EntityId { index: 7, generation: 0 }) })
+neg_opening_flush_faces	outcome	Err(CoplanarFaces { host: FaceId(EntityId { index: 0, generation: 0 }), tool: FaceId(EntityId { index: 6, generation: 0 }), distance: 0.0 })
+neg_opening_disjoint	outcome	Err(Disjoint)
+neg_opening_blind_pocket	outcome	Ok((Some(5.25), 0))
+pos_opening_internal_void	outcome	Ok((Some(5.3), 0))
+neg_overlapping_openings	first	Ok
+neg_overlapping_openings	second	Err(Subtract(CoplanarFaces { host: FaceId(EntityId { index: 364, generation: 0 }), tool: FaceId(EntityId { index: 345, generation: 1 }), distance: 0.0 }))
+neg_terrain_base_above	outcome	Err(BaseAboveTerrain { highest: 2.2 })
+neg_terrain_coarse_boundary_parab	outcome	Err(ChordOffSurface { corner: 0, deviation: 0.5 })
+
+# Table H: the wall quantities as written into the exported IFC file
+#127=IFCQUANTITYAREA('GrossSideArea',$,$,IFCAREAMEASURE(20.13514026641021),$);
+#128=IFCQUANTITYAREA('NetSideArea',$,$,IFCAREAMEASURE(20.13514026641021),$);
+#169=IFCQUANTITYAREA('GrossSideArea',$,$,IFCAREAMEASURE(19.30000000000001),$);
+#170=IFCQUANTITYAREA('NetSideArea',$,$,IFCAREAMEASURE(17.30000000000001),$);
+#219=IFCQUANTITYAREA('GrossSideArea',$,$,IFCAREAMEASURE(29.609999999999992),$);
+#220=IFCQUANTITYAREA('NetSideArea',$,$,IFCAREAMEASURE(25.319999999999993),$);
+#293=IFCQUANTITYAREA('GrossSideArea',$,$,IFCAREAMEASURE(20.699999999999974),$);
+#294=IFCQUANTITYAREA('NetSideArea',$,$,IFCAREAMEASURE(20.699999999999974),$);
+#357=IFCQUANTITYAREA('GrossSideArea',$,$,IFCAREAMEASURE(31.0800000000003),$);
+#358=IFCQUANTITYAREA('NetSideArea',$,$,IFCAREAMEASURE(28.680000000000323),$);
+#607=IFCQUANTITYAREA('GrossSideArea',$,$,IFCAREAMEASURE(20.160000000000004),$);
+#608=IFCQUANTITYAREA('NetSideArea',$,$,IFCAREAMEASURE(18.960000000000015),$);
+
+FAILS (tables A and D): 2

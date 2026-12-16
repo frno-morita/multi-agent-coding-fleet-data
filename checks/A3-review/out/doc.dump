@@ -1,0 +1,68 @@
+aurora dump — 10929 byte(s)
+
+container
+  magic           AURORA\0
+  version         1
+  chunks          4 framed
+    HEAD   at 9                86 byte(s)  critical   crc 0x828c0888 ok
+    DOC    at 111            1290 byte(s)  critical   crc 0x93b41d72 ok
+    TOPO   at 1417           9476 byte(s)  critical   crc 0xb0e7524e ok
+    END    at 10909             4 byte(s)  critical   crc 0xa43535e8 ok
+  structure       HEAD first, END last, every id once
+  file crc        0xed88dba0 ok
+
+head
+  schema          6
+  writer          0.1.0
+  document id     67e55044-10b1-426f-9a47-249bc5f95324
+  revision        4
+  parent          5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a
+  next feature    11
+  created         1775000000000 ms
+  modified        1775000999999 ms
+
+document
+  tolerance       linear 1e-7  angular 1e-9  join 2e-5
+  display unit    mm
+  georef          EPSG:25832  E 512345.678  N 6179876.543  H 42.5  axis (3.0, 4.0)  scale 0.9996
+  levels          2
+    L0:0  "Ground Floor"  elevation 0.0
+    L1:0  "Level 2"  elevation 3.2
+  elements        5
+    E0:0  Wall  "Party wall"  level L0:0  solid S0:0  authored  visible  colour #2e9f4aff  at (1.5, -2.25, 0.75)  psets 2
+    E1:0  Opening  ""  level none  solid S1:0  authored  visible
+    E2:0  Slab  level L1:0  solid none  authored  visible
+    E3:0  Generic  level L1:0  solid S2:0  authored  visible  at (0.0, 0.0, -3.2)
+    E4:0  Generic  level L1:0  solid S3:0  authored  visible  at (0.0, 0.0, -3.2)
+  curves          2
+    C0:0  polyline  3 point(s)  open
+    C1:0  polyline  4 point(s)  closed
+  relations       1
+    Voids  E0:0 -> E1:0
+  sections        0
+  stored frames   0
+
+topology
+  vertices        32
+  edges           48
+  loops           24
+  faces           24
+  shells          4
+  solids          4
+    S0:0  outer shell 0:0  void(s) 0  face(s) 6  volume 3.24 m³
+    S1:0  outer shell 1:0  void(s) 0  face(s) 6  volume 0.5670000000000001 m³
+    S2:0  outer shell 2:0  void(s) 0  face(s) 6  volume 36.0 m³
+    S3:0  outer shell 3:0  void(s) 0  face(s) 6  volume 36.0 m³
+  topo feature    10
+
+checks
+  feature counter next 11 is past 10
+  document        valid
+  topology        every solid valid
+
+view
+  view            none saved
+
+verdict
+  decode          opens
+

@@ -1,0 +1,16 @@
+[package]
+name = "a5-fuzz-probe"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+aurora-kernel = { path = "/work/study-end/crate" }
+
+# dev profile keeps overflow-checks + debug-assertions ON (the tag's release
+# profile turns overflow checks off; TOOL-586 turned them on after the study).
+# opt-level 2 only for speed; the checks stay.
+[profile.dev]
+opt-level = 2
+
+[workspace]

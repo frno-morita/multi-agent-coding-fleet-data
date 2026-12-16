@@ -1,0 +1,15 @@
+[package]
+name = "a2-geometry-oracle-driver"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# Drives the study-end kernel (git tag study-end-2026-08-19, extracted read-only)
+# and dumps (a) the kernel's own numbers and (b) exported STL/OBJ files.
+# It contains NO expected values: the closed forms live in check_mesh.py,
+# written by the authors in a different language.
+[dependencies]
+aurora-kernel = { path = "/work/study-end/crate" }
+glam = "0.30"
+
+[workspace]

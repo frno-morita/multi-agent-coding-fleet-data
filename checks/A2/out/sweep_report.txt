@@ -1,0 +1,11 @@
+cases: 300
+GrossSideArea == L*H (IFC def.)	0
+NetSideArea == L*H - sum(openings)	0
+STL closed 2-manifold, oriented, genus == #windows	300
+STL volume+area == closed form (within f32 bound)	300
+built	300
+kernel volume == closed form	300
+validate.rs: zero defects	300
+max kernel volume rel. error	3.0e-14
+GrossSideArea error %: min -27.0 median +0.6 max +22.3
+NetSideArea   error %: min -46.2 median +0.8 max +26.3

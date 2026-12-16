@@ -1,0 +1,18 @@
+alias L (upper case)	exit=0		
+alias rec	exit=0		
+Wall Height=3.2	exit=0		
+Wall h=3 (abbreviated option)	exit=0		
+Box h=3 (no Height option on Box)	exit=5	"code":"unknown-option"	"message":"line 1: `h=3`: this command has no `h` option"
+CPlane World	exit=0		
+CPlane 3Point (README spelling)	exit=5	"code":"unparseable"	"message":"line 1: `3Point`: expected a number for distance, found `3Point`"
+CPlane ThreePoint (code spelling)	exit=0		
+CPlane Elevation 3	exit=0		
+CPlane Named (none saved)	exit=5	"code":"command-refused"	"message":"line 1: `Named`: which CPlane? type Name=<name>; this document has no named CPlanes"
+Circle Diameter	exit=0		
+Rectangle Center	exit=0		
+Polyline Close	exit=0		
+Wall Justify=Left	exit=0		
+typed polar entry @5<30	exit=5	"code":"unparseable"	"message":"line 1: `@5<30`: `@` is reserved and has no agreed meaning yet"
+typed relative r3,4	exit=0		
+mm suffix length	exit=0		
+Distance	exit=0		

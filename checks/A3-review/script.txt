@@ -1,0 +1,5 @@
+# Reviewer probe: the UI-like case the scout only inferred.
+# (a) a box picked at z = 3200 mm with no Level= option (level resolved from the picks, if the tool does that)
+Box 70000,0,3200 74000,3000,3200 3000
+# (b) the same with an explicit Level= override
+Box Level=Lev 80000,0,3200 84000,3000,3200 3000

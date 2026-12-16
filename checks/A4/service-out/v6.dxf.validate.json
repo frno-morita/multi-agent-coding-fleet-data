@@ -1,0 +1,1 @@
+{"schema":1,"outcome":"refused","format":"dxf","summary":null,"lineage":null,"georeference":null,"quantities":null,"refusal":{"code":"tolerance-required","message":"reading dxf needs an explicit tolerance: a foreign drawing carries none of its own, and one that is guessed at is a modelling decision made by a server"},"findings":[],"findingCount":0}

@@ -1,0 +1,7 @@
+build 35 s
+target=dxf seed=0x5eed0f4c9abcdef1 secs=60 iterations=26999249 accepted=4747402 refused=22251847 panicking_inputs=0 unique_panic_sites=0
+exit 0 (dxf)
+target=dem seed=0x5eed0f4c9abcdef1 secs=60 iterations=5308075 accepted=736272 refused=4571803 panicking_inputs=0 unique_panic_sites=0
+exit 0 (dem)
+target=aurora seed=0x5eed0f4c9abcdef1 secs=60 iterations=9973525 accepted=2009 refused=9971516 panicking_inputs=0 unique_panic_sites=0
+exit 0 (aurora)

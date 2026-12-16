@@ -1,0 +1,575 @@
+commit	authored_utc	phase	task	declared_as_of	declared_entries	files_changed	outside_rust	outside_web	outside_scripts	outside_aurora	outside_plan	outside_other	changed_shell	selects_shell	changed_web	selects_web	outside_application_examples
+321491f8	2026-08-08T14:19:41Z	loose running	GATE-1	rev	5	8	1	0	0	2	0	0	0	0	1	1	crate/tests/purity.rs
+88e07e2e	2026-08-08T14:19:54Z	loose running	2.2	rev	2	3	0	0	0	1	0	0	0	0	0	0	
+520d61e1	2026-08-08T14:20:38Z	loose running	TOOL-29	rev	1	2	0	0	0	0	2	0	0	0	0	0	
+c869ca9a	2026-08-08T14:25:20Z	loose running	TOOL-11	rev	2	6	0	0	0	2	2	0	1	1	0	0	
+4f1f8cd6	2026-08-08T14:38:06Z	loose running	0.7a	rev	7	10	0	0	0	2	1	0	0	0	0	0	
+5fc25ca6	2026-08-08T14:39:37Z	loose running	3.1	rev	2	5	0	0	0	1	2	0	0	0	0	0	
+c4a9c24a	2026-08-08T14:40:33Z	loose running	0.4i	rev	2	4	0	0	0	2	0	0	0	0	0	0	
+247fbaa9	2026-08-08T14:41:26Z	loose running	0.8b	rev	2	5	0	0	0	2	1	0	0	0	0	0	
+f138a305	2026-08-08T15:10:24Z	loose running	2.1a	rev	5	9	0	0	0	2	2	0	0	0	1	1	
+02ac244e	2026-08-08T15:10:53Z	loose running	0.5c	rev	1	2	0	0	0	1	0	0	0	0	0	0	
+2c43be7d	2026-08-08T15:12:24Z	loose running	0.2b	rev	2	6	0	0	0	2	1	0	0	0	0	0	
+ccf9f5a2	2026-08-08T15:25:58Z	loose running	0.4j	rev	2	5	0	0	0	1	2	0	0	0	0	0	
+ada2cc44	2026-08-08T15:39:50Z	loose running	1.3	rev	5	9	0	0	0	2	2	0	0	0	1	1	
+42b13e19	2026-08-08T15:40:37Z	loose running	3.2	rev	2	7	0	0	0	1	1	0	0	0	0	0	
+c7dec627	2026-08-08T16:03:09Z	loose running	0.8c	rev	2	3	0	0	0	1	0	0	0	0	0	0	
+f0c605e4	2026-08-08T16:04:22Z	loose running	0.4k	rev	1	5	0	0	0	2	2	0	0	0	0	0	
+67b85a4a	2026-08-08T16:05:00Z	loose running	F0	rev	2	9	0	0	0	1	0	0	0	0	0	0	
+c6759a86	2026-08-08T16:05:51Z	loose running	F0a	rev	1	2	0	0	0	1	0	0	0	0	0	0	
+eb27425a	2026-08-08T16:05:52Z	loose running	3.3	rev	1	7	0	0	0	1	0	0	0	0	0	0	
+523dc5f4	2026-08-08T16:06:02Z	loose running	3.4	rev	8	11	0	0	0	2	1	0	0	0	1	1	
+51fd1efa	2026-08-08T16:15:59Z	loose running	0.2c	rev	3	7	0	0	0	1	2	0	0	0	0	0	
+12665c46	2026-08-08T16:36:28Z	loose running	F1a	rev	1	2	0	0	0	1	0	0	0	0	0	0	
+2f7f822f	2026-08-08T16:37:07Z	loose running	TOOL-24	rev	4	7	0	0	0	1	2	0	0	0	0	0	
+6ae8d76d	2026-08-08T16:43:04Z	loose running	3.6	rev	1	12	0	0	0	3	2	0	0	0	0	0	
+54b19d81	2026-08-08T16:43:43Z	loose running	3.7	rev	3	4	0	0	0	1	0	0	0	0	1	1	
+a2e8ce69	2026-08-08T16:44:44Z	loose running	TOOL-28	rev	3	4	0	0	0	1	0	0	1	1	0	0	
+c67bb54e	2026-08-08T16:44:51Z	loose running	3.7	rev	3	1	0	0	0	0	1	0	0	0	0	1	
+71c0f7e2	2026-08-08T16:51:48Z	loose running	TOOL-33	rev	1	5	0	0	0	2	2	0	0	0	0	0	
+8d08bbd1	2026-08-08T17:15:30Z	loose running	2.3	rev	4	8	0	0	0	3	1	0	0	0	0	0	
+d3fd4f46	2026-08-08T19:20:37Z	loose running	F1	rev	6	19	1	0	0	2	2	0	0	0	0	0	crate/src/cplane.rs
+6ae5a878	2026-08-08T19:44:08Z	loose running	1.5	rev	3	8	0	0	0	3	2	0	0	0	1	1	
+4ace24e0	2026-08-08T19:45:21Z	loose running	TOOL-31	rev	2	2	0	0	0	0	0	0	1	1	0	0	
+9aa7ecd2	2026-08-08T19:45:33Z	loose running	TOOL-31	rev	2	1	0	0	0	1	0	0	0	1	0	0	
+76d0dd00	2026-08-08T19:47:47Z	loose running	TOOL-30	rev	1	4	0	0	0	1	2	0	1	1	0	0	
+648f71cd	2026-08-08T19:59:04Z	loose running	2.3a	rev	1	4	0	0	0	1	2	0	0	0	0	0	
+f33f42e6	2026-08-08T19:59:59Z	loose running	2.3a	rev	1	1	0	0	0	1	0	0	0	0	0	0	
+1519fb5c	2026-08-08T20:10:34Z	loose running	TOOL-32	rev	1	1	0	0	0	0	0	0	0	0	0	0	
+adee0bb3	2026-08-08T20:12:25Z	loose running	0.4l	rev	1	5	0	0	0	2	2	0	0	0	0	0	
+de7e5b87	2026-08-08T20:13:31Z	loose running	TOOL-40	rev	2	3	0	0	0	1	0	0	1	1	0	0	
+3fbe770b	2026-08-08T20:13:53Z	loose running	3.5	rev	4	14	0	0	0	1	1	0	0	0	0	0	
+ddd3f4c8	2026-08-08T20:24:48Z	loose running	1.5a	rev	1	4	0	0	0	1	2	0	0	0	0	0	
+6b8cfb19	2026-08-08T20:25:34Z	loose running	TOOL-46	rev	1	2	0	0	0	1	0	0	0	0	0	0	
+3d3c2bdb	2026-08-08T20:26:35Z	loose running	F4	rev	1	10	0	0	0	3	0	0	0	0	0	0	
+9d005e3a	2026-08-08T20:34:34Z	loose running	0.4m	rev	1	4	0	0	0	1	2	0	0	0	0	0	
+18329b64	2026-08-08T20:35:28Z	loose running	TOOL-48	rev	1	3	0	0	0	1	1	0	0	0	0	0	
+9ef6d938	2026-08-08T20:38:48Z	loose running	TOOL-47	rev	2	4	0	0	0	1	1	0	1	1	0	0	
+fe095c81	2026-08-08T20:39:37Z	loose running	F2	rev	6	10	0	0	0	2	2	0	0	0	1	1	
+3b39cc77	2026-08-08T20:45:20Z	loose running	F1b	rev	6	10	0	0	0	2	2	0	0	0	0	0	
+23fa4f77	2026-08-08T20:46:06Z	loose running	1.4	rev	2	2	0	0	0	0	0	0	0	0	1	1	
+1a42630c	2026-08-08T20:48:00Z	loose running	3.8	rev	1	3	0	0	0	1	1	0	0	0	0	0	
+4573fc30	2026-08-08T20:51:54Z	loose running	TOOL-45	rev	2	5	0	0	0	1	2	0	0	0	0	0	
+92192207	2026-08-08T21:03:58Z	loose running	TOOL-49	rev	2	3	0	0	0	0	1	0	1	1	0	0	
+6efb4646	2026-08-08T21:16:44Z	loose running	TOOL-50	rev	1	3	0	0	0	1	1	0	0	0	0	0	
+60e24c42	2026-08-08T21:21:03Z	loose running	F4b	rev	3	7	0	0	0	2	2	0	0	0	1	1	
+05faa020	2026-08-08T21:37:11Z	loose running	F5	rev	1	9	0	0	0	3	2	0	0	0	0	0	
+73f6973f	2026-08-09T00:10:27Z	loose running	F3	rev	4	8	0	0	0	2	2	0	0	0	1	1	
+72c07158	2026-08-09T00:10:44Z	loose running	TOOL-52	rev	4	5	0	0	0	1	0	0	1	1	0	0	
+4b03745d	2026-08-09T06:11:15Z	loose running	4.1	rev	4	7	0	0	0	2	2	0	0	0	0	0	
+0963ed5f	2026-08-09T08:45:12Z	loose running	F4c	rev	1	6	0	0	0	2	2	1	0	0	0	0	
+b89580c6	2026-08-09T09:25:25Z	loose running	TOOL-54	rev	2	7	0	0	0	3	2	0	1	1	0	0	
+033820ae	2026-08-09T10:20:44Z	loose running	2.5	rev	1	6	0	0	0	3	2	0	0	0	0	0	
+e932eed2	2026-08-09T11:15:38Z	loose running	1.6	rev	5	9	0	0	0	3	2	0	0	0	1	1	
+ee2663dc	2026-08-09T11:33:51Z	loose running	3.10	rev	1	5	0	0	0	2	2	0	0	0	1	1	
+cd62e325	2026-08-09T11:34:49Z	loose running	F3a	rev	3	5	0	0	0	2	0	0	0	0	1	1	
+870be270	2026-08-09T11:37:41Z	loose running	TOOL-53	rev	1	4	0	0	0	1	2	0	0	0	0	0	
+06b49a72	2026-08-09T11:59:24Z	loose running	TOOL-55	rev	3	8	0	0	0	3	2	0	1	1	0	0	
+d053f389	2026-08-09T11:59:52Z	loose running	F6	rev	1	5	0	0	0	1	0	0	0	0	0	0	
+713959d0	2026-08-09T16:10:36Z	loose running	TOOL-59	rev	3	8	0	0	0	3	2	0	0	0	0	0	
+5c4f635d	2026-08-09T17:20:42Z	loose running	2.5a	rev	1	4	0	0	0	1	2	0	0	0	1	1	
+ba9f8d56	2026-08-09T17:29:56Z	loose running	TOOL-60	rev	2	5	0	0	0	1	2	0	1	1	0	0	
+5f9fdf1f	2026-08-09T17:32:23Z	loose running	F3b	rev	2	3	0	0	0	1	0	0	0	0	1	1	
+1bd9036b	2026-08-09T17:45:04Z	loose running	3.9	rev	4	8	0	0	0	2	2	0	0	0	1	1	
+9f2afdb5	2026-08-09T17:45:27Z	loose running	3.9	rev	4	1	0	0	0	0	1	0	0	0	0	1	
+edfdc4c5	2026-08-09T17:54:12Z	loose running	TOOL-58	rev	3	6	0	0	0	1	2	0	1	1	0	0	
+6514805f	2026-08-09T18:34:42Z	loose running	2.4	rev	3	6	0	0	0	1	2	0	0	0	0	0	
+68fd045f	2026-08-09T18:37:12Z	loose running	4.2	rev	2	5	0	0	0	1	2	0	0	0	1	1	
+d8d34166	2026-08-09T18:44:51Z	loose running	4.4	rev	2	6	0	0	0	2	2	0	0	0	0	0	
+ba2439c8	2026-08-09T18:46:45Z	loose running	F7	rev	1	4	0	0	0	2	2	0	0	0	0	0	
+6bc201f7	2026-08-09T18:59:50Z	loose running	TOOL-61	rev	2	6	0	0	0	2	2	0	0	0	1	1	
+1989c805	2026-08-09T19:01:56Z	loose running	F4a	rev	1	5	0	0	0	2	2	0	0	0	0	0	
+8cefcd4e	2026-08-09T19:03:17Z	loose running	F5b	rev	3	7	0	0	0	2	2	0	0	0	1	1	
+7982902b	2026-08-09T19:10:10Z	loose running	F7	rev	1	3	0	0	0	0	0	0	0	0	0	0	
+9c0e78f3	2026-08-09T19:32:40Z	loose running	TOOL-63	rev	2	5	0	0	0	1	2	0	1	1	0	0	
+c481fc0d	2026-08-09T20:13:18Z	loose running	4.3	rev	3	8	0	0	0	3	2	0	0	0	0	0	
+fcfc9599	2026-08-09T22:01:39Z	loose running	2.6	rev	3	7	0	0	0	2	2	0	0	0	1	1	
+e9e49443	2026-08-10T04:36:55Z	hardening	2.7	rev	3	7	0	0	0	3	2	0	0	0	1	1	
+34116576	2026-08-10T04:37:04Z	hardening	2.7	rev	3	1	0	0	0	0	1	0	0	0	0	1	
+6fe81ab1	2026-08-11T07:25:06Z	hardening	TOOL-66	commit	2	13	0	0	0	5	4	2	1	1	0	0	
+9e61746f	2026-08-11T07:37:08Z	hardening	TOOL-62	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+958cb93b	2026-08-11T07:45:02Z	hardening	0.4n	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+6ea542e0	2026-08-11T07:46:05Z	hardening	1.7	commit	3	9	0	0	0	2	4	0	0	0	0	0	
+3072860c	2026-08-11T07:48:31Z	hardening	F1c	commit	2	9	0	0	0	2	2	0	0	0	0	0	
+068a43e9	2026-08-11T07:51:21Z	hardening	TOOL-65	commit	2	7	0	0	0	3	2	0	1	1	0	0	
+ef547548	2026-08-11T07:47:08Z	hardening	1.11	commit	1	6	0	0	0	2	3	0	0	0	1	1	
+20cf8daa	2026-08-11T07:50:09Z	hardening	1.11	commit	1	5	0	0	0	1	3	0	0	0	1	1	
+ac90bcce	2026-08-11T07:50:55Z	hardening	1.11	commit	1	1	0	0	0	0	1	0	0	0	0	1	
+10879a7d	2026-08-11T07:53:21Z	hardening	1.11	commit	1	1	0	0	0	0	1	0	0	0	0	1	
+9971e918	2026-08-11T08:04:54Z	hardening	TOOL-67	commit	4	5	0	0	0	3	2	0	0	1	0	0	
+beadeffb	2026-08-11T08:15:53Z	hardening	TOOL-64	commit	3	91	1	0	0	24	53	0	0	0	0	0	crate/src/wasm_api.rs
+ddc382ca	2026-08-11T08:28:11Z	hardening	TOOL-69	commit	1	7	0	0	0	4	2	0	0	0	0	0	
+7f09d65a	2026-08-11T08:33:09Z	hardening	TOOL-67	commit	4	9	0	0	0	2	3	0	1	1	0	0	
+73ececc1	2026-08-11T08:47:47Z	hardening	TOOL-68	commit	1	32	0	0	0	3	21	0	0	0	0	0	
+dca1bbb1	2026-08-11T08:50:16Z	hardening	1.8	commit	3	10	0	0	0	4	3	0	0	0	1	1	
+70f3ba91	2026-08-11T09:04:48Z	hardening	TOOL-73	commit	2	15	0	0	0	8	7	0	0	1	0	0	
+49bf38fa	2026-08-11T09:51:23Z	hardening	4.7	commit	2	7	0	0	0	2	3	0	0	0	0	0	
+32dcbb86	2026-08-11T09:53:41Z	hardening	TOOL-75	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+34aaabe8	2026-08-11T09:54:57Z	hardening	F6b	commit	3	8	0	0	0	3	2	0	0	0	1	1	
+e0ca6eaf	2026-08-11T10:10:52Z	hardening	TOOL-73	commit	2	7	0	0	0	2	3	0	1	1	0	0	
+bc3d3be7	2026-08-11T10:15:04Z	hardening	0.7d	commit	3	10	0	0	0	3	5	0	0	0	0	1	
+f17e26e4	2026-08-11T10:15:18Z	hardening	0.7d	commit	3	1	0	0	0	0	1	0	0	0	0	1	
+de1f66a8	2026-08-11T10:16:38Z	hardening	0.7d	commit	3	1	0	0	0	0	1	0	0	0	0	1	
+3996e6d9	2026-08-11T10:17:08Z	hardening	F7a	commit	5	14	0	0	0	6	3	0	0	0	1	1	
+d5fe50cb	2026-08-11T10:29:23Z	hardening	TOOL-74	commit	2	6	0	0	0	2	2	0	1	1	0	0	
+2b4f938d	2026-08-11T10:46:06Z	hardening	4.5	commit	2	7	0	0	0	3	4	0	0	0	0	1	
+ae2a97ef	2026-08-11T10:49:19Z	hardening	TOOL-79	commit	2	8	2	0	0	2	2	0	0	0	0	0	crate/src/persist/import/mod.rs; crate/src/persist/mod.rs
+02b71924	2026-08-11T10:49:52Z	hardening	1.9	commit	3	11	0	0	0	3	5	0	0	0	1	1	
+bf01f04c	2026-08-11T10:50:47Z	hardening	TOOL-79	commit	2	1	0	0	0	1	0	0	0	0	0	0	
+950ff6ac	2026-08-11T10:57:29Z	hardening	TOOL-76	commit	4	8	0	0	0	2	2	0	1	1	0	0	
+3842c32a	2026-08-11T12:13:47Z	hardening	TOOL-77	commit	2	205	0	0	0	200	3	0	1	1	0	0	
+06a27874	2026-08-11T12:39:51Z	hardening	TOOL-80	commit	2	8	0	0	0	3	3	0	1	1	0	0	
+75592710	2026-08-11T12:45:55Z	hardening	TOOL-82	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+710fc11b	2026-08-11T12:48:37Z	hardening	TOOL-81	commit	1	4	0	0	0	2	2	0	0	0	0	0	
+be73cb6d	2026-08-11T12:52:41Z	hardening	TOOL-83	commit	2	2	0	0	0	1	1	0	0	0	0	0	
+77f836a2	2026-08-11T12:54:01Z	hardening	TOOL-83	commit	2	2	0	0	0	1	1	0	0	0	0	0	
+5cfef40a	2026-08-11T13:05:23Z	hardening	TOOL-83	commit	2	7	0	0	0	3	2	0	0	0	0	0	
+ed08da1f	2026-08-11T13:13:58Z	hardening	4.8	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+3cbb2228	2026-08-11T13:20:19Z	hardening	F6c	commit	1	6	0	0	0	3	2	0	0	0	0	0	
+78f7bec7	2026-08-11T13:21:25Z	hardening	0.4o	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+cc0ca578	2026-08-11T13:22:15Z	hardening	2.8	commit	3	8	0	0	0	2	3	0	0	0	1	1	
+7082b8ae	2026-08-11T13:31:44Z	hardening	2.9	commit	5	12	0	0	0	3	4	0	0	0	0	0	
+f0a22a4a	2026-08-11T13:33:47Z	hardening	2.11	commit	3	7	0	0	0	2	2	0	0	0	1	1	
+5c04c105	2026-08-11T13:33:17Z	hardening	TOOL-78	commit	2	9	0	0	0	4	3	0	1	1	0	0	
+3fdbc624	2026-08-11T13:48:37Z	hardening	2.10	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+529f645a	2026-08-11T13:52:22Z	hardening	4.5	commit	2	8	0	0	0	3	4	0	0	0	0	1	
+11b34bb3	2026-08-11T13:52:54Z	hardening	4.5	commit	2	1	0	0	0	0	1	0	0	0	0	1	
+fbf90ebf	2026-08-11T14:01:53Z	hardening	2.13	commit	5	14	0	0	0	3	6	0	0	0	1	1	
+2f18af2e	2026-08-11T14:13:34Z	hardening	3.11	commit	4	12	0	0	0	4	4	0	0	0	0	0	
+cadc4129	2026-08-11T14:22:06Z	hardening	TOOL-84	commit	2	220	0	0	0	214	4	0	1	1	0	0	
+13164691	2026-08-11T14:56:00Z	hardening	4.6	commit	2	21	0	0	0	8	6	0	0	0	0	0	
+8b5ceef3	2026-08-11T14:56:15Z	hardening	4.6	commit	2	1	0	0	0	0	1	0	0	0	0	0	
+90378e52	2026-08-11T15:05:16Z	hardening	4.10	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+9482266a	2026-08-11T15:05:30Z	hardening	4.10	commit	1	1	0	0	0	0	1	0	0	0	0	0	
+b6a78f1e	2026-08-11T15:12:29Z	hardening	4.12	commit	1	10	0	0	0	5	4	0	0	0	1	1	
+c119499e	2026-08-11T15:12:44Z	hardening	4.11	commit	3	9	0	0	0	3	3	0	0	0	0	0	
+62db1946	2026-08-11T15:19:20Z	hardening	TOOL-86	commit	2	7	0	0	0	2	3	0	1	1	0	0	
+0cf4ad21	2026-08-11T15:31:02Z	hardening	2.12	commit	7	15	0	0	0	4	4	0	0	0	1	1	
+fae94a1f	2026-08-11T15:31:17Z	hardening	2.12	commit	7	1	0	0	0	0	1	0	0	0	0	1	
+4ca81343	2026-08-11T16:30:01Z	hardening	0.7e	commit	2	8	0	0	0	2	4	0	0	0	1	1	
+47a99d16	2026-08-11T16:37:18Z	hardening	4.9	commit	2	8	0	0	0	2	4	0	0	0	1	1	
+63a2ca0d	2026-08-11T16:37:21Z	hardening	TOOL-88	commit	1	6	0	0	0	3	2	0	0	0	0	0	
+959d574e	2026-08-11T16:44:28Z	hardening	4.13	commit	3	7	0	0	0	2	3	0	0	0	1	1	
+5a98320c	2026-08-11T17:11:29Z	hardening	TOOL-56	commit	2	20	1	0	0	3	8	0	0	0	0	0	crate/src/scene.rs
+9b17e8cb	2026-08-11T17:35:06Z	hardening	1.10	commit	3	8	0	0	0	2	3	0	0	0	0	0	
+273b8952	2026-08-11T17:49:32Z	hardening	PERF-1	commit	5	16	0	0	0	5	3	0	0	0	0	0	
+dc3af48d	2026-08-11T17:54:43Z	hardening	3.12	commit	3	8	0	0	0	3	2	0	0	0	0	0	
+a467f8da	2026-08-11T18:03:26Z	hardening	F4d	commit	3	8	0	0	0	2	3	0	0	0	0	0	
+a2eadde3	2026-08-11T18:08:56Z	hardening	2.14	commit	3	7	0	0	0	2	2	0	0	0	1	1	
+5892c26b	2026-08-11T18:10:55Z	hardening	PERF-2	commit	4	10	0	0	0	4	2	0	0	0	0	0	
+5395b619	2026-08-11T18:46:00Z	hardening	SETUP-3	commit	12	119	19	0	1	2	85	4	1	1	0	0	crate-wasm/Cargo.toml; crate-wasm/src/lib.rs; crate-wasm/src/renderer.rs
+e4e4c198	2026-08-11T19:26:09Z	hardening	TOOL-89	commit	18	24	0	0	0	3	3	0	0	0	0	0	
+2fbc70b1	2026-08-11T19:45:55Z	hardening	TOOL-90	commit	1	9	0	0	0	5	3	0	0	0	0	0	
+371f4e84	2026-08-11T19:51:32Z	hardening	TOOL-93	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+01ffc793	2026-08-11T19:50:44Z	hardening	F3c	commit	4	12	0	0	0	6	2	0	0	0	1	1	
+5d7269e7	2026-08-11T20:03:35Z	hardening	TOOL-91	commit	1	7	0	0	0	3	3	0	0	0	0	0	
+b88de166	2026-08-11T20:21:02Z	hardening	TOOL-92	commit	1	8	0	0	0	3	4	0	1	1	0	0	
+0eae3d92	2026-08-12T05:23:28Z	steady running	2.15	commit	2	11	0	0	0	6	3	0	0	0	0	0	
+91e62ce5	2026-08-12T09:29:00Z	steady running	PERF-3	commit	1	14	0	0	0	6	7	0	0	0	0	0	
+b2e4d586	2026-08-12T13:30:30Z	steady running	TOOL-99	commit	1	7	0	0	0	4	2	0	0	0	0	0	
+253a1903	2026-08-12T13:36:08Z	steady running	TOOL-100	commit	1	7	0	0	0	4	2	0	0	0	0	0	
+9d703b6d	2026-08-12T16:06:12Z	steady running	TOOL-101	commit	1	11	0	0	0	6	4	0	1	1	0	0	
+5822bfb1	2026-08-12T16:19:32Z	steady running	TOOL-104	commit	1	3	0	0	0	1	2	0	0	1	0	0	
+c1e277d0	2026-08-12T16:30:13Z	steady running	PERF-5	commit	1	6	0	0	0	2	3	0	0	0	1	1	
+b7b211d4	2026-08-12T16:32:59Z	steady running	TOOL-95	commit	3	7	0	0	0	2	2	0	1	1	0	0	
+e4216324	2026-08-12T16:36:27Z	steady running	5.2	commit	2	10	0	0	0	4	4	0	0	0	0	0	
+2b7cc43b	2026-08-12T16:37:02Z	steady running	5.2	commit	2	1	0	0	0	0	1	0	0	0	0	0	
+72791569	2026-08-12T16:39:37Z	steady running	F8a	commit	2	10	0	0	0	5	3	0	0	0	0	0	
+66adb71f	2026-08-12T16:40:10Z	steady running	F8a	commit	2	2	0	0	0	0	2	0	0	0	0	0	
+6425fe1b	2026-08-12T16:40:16Z	steady running	PERF-4	commit	2	9	0	0	0	3	4	0	0	0	0	0	
+fde3af3e	2026-08-12T16:40:38Z	steady running	6.0	commit	2	9	0	0	0	3	4	0	0	0	0	0	
+9a12908d	2026-08-12T16:41:35Z	steady running	6.0	commit	2	2	0	0	0	0	2	0	0	0	0	0	
+c24d9bb7	2026-08-12T16:41:37Z	steady running	TOOL-94	commit	1	8	0	0	0	3	4	0	0	0	0	0	
+b09590f1	2026-08-12T16:43:05Z	steady running	7.0	commit	3	13	0	0	0	5	5	0	0	0	0	0	
+6c406476	2026-08-12T16:44:22Z	steady running	7.0	commit	3	2	0	0	0	1	1	0	0	0	0	0	
+f4d7e3bf	2026-08-12T16:59:51Z	steady running	7.1	commit	1	8	0	0	0	4	3	0	0	0	0	0	
+e5b54834	2026-08-12T17:03:01Z	steady running	TOOL-96	commit	3	10	0	0	0	3	4	0	1	1	0	0	
+c26df683	2026-08-12T17:06:09Z	steady running	5.1	commit	5	9	0	0	0	2	2	0	0	0	0	0	
+ec00c8f7	2026-08-12T17:06:41Z	steady running	5.1	commit	5	1	0	0	0	0	1	0	0	0	0	0	
+4486dccc	2026-08-12T17:06:49Z	steady running	PERF-6	commit	2	9	0	0	0	3	4	0	0	0	0	0	
+d150d595	2026-08-12T17:12:29Z	steady running	7.2	commit	5	12	0	0	0	5	3	0	0	0	0	0	
+2e5210b0	2026-08-12T17:22:53Z	steady running	6.1	commit	2	11	0	0	0	4	5	0	0	0	0	0	
+cb60d0b3	2026-08-12T17:53:16Z	steady running	TOOL-107	commit	1	10	0	0	0	5	4	0	1	1	0	0	
+9f4540e9	2026-08-12T18:28:49Z	steady running	TOOL-109	commit	1	8	0	0	0	3	4	0	1	1	0	0	
+06fb7e87	2026-08-12T19:22:41Z	steady running	TOOL-115	commit	2	6	0	0	0	2	4	0	0	0	0	0	
+4ff58ef5	2026-08-12T19:24:45Z	steady running	TOOL-115	commit	2	3	0	0	0	0	3	0	0	0	0	0	
+5ac358ab	2026-08-12T19:33:00Z	steady running	TOOL-111	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+75478af8	2026-08-12T19:37:30Z	steady running	F1d	commit	2	9	0	0	0	3	4	0	0	0	0	0	
+9bdd7f4a	2026-08-12T19:37:52Z	steady running	F1d	commit	2	1	0	0	0	0	1	0	0	0	0	0	
+de61d5c9	2026-08-12T19:41:08Z	steady running	5.3	commit	3	10	0	0	0	3	4	0	0	0	0	0	
+e8fb382e	2026-08-12T19:45:07Z	steady running	TOOL-97	commit	5	12	0	0	0	3	4	0	1	1	0	0	
+112a2b86	2026-08-12T19:49:09Z	steady running	TOOL-106	commit	3	15	0	0	0	6	6	0	0	0	0	0	
+d7f15182	2026-08-12T19:50:25Z	steady running	TOOL-106	commit	3	2	0	0	0	1	1	0	0	0	0	0	
+ffdcfe4d	2026-08-12T19:51:01Z	steady running	5.4	commit	3	10	0	0	0	3	4	0	0	0	1	1	
+6f0cdf28	2026-08-12T19:52:46Z	steady running	PERF-7	commit	2	8	0	0	0	3	3	0	0	0	0	0	
+26ff2bd6	2026-08-12T19:59:56Z	steady running	TOOL-115	commit	2	19	0	0	0	2	4	1	0	0	0	0	
+1ddb8f09	2026-08-13T05:29:53Z	steady running	TOOL-108	commit	3	9	0	0	0	3	3	0	0	0	0	0	
+8455f31a	2026-08-13T05:33:23Z	steady running	TOOL-108	commit	3	1	0	0	0	1	0	0	0	0	0	0	
+f0135794	2026-08-13T07:06:25Z	steady running	TOOL-122	commit	2	7	0	0	0	3	2	0	0	0	0	0	
+9da24b02	2026-08-13T08:27:01Z	steady running	6.2	commit	2	8	0	0	0	3	3	0	0	0	0	0	
+8c489b68	2026-08-13T09:19:24Z	steady running	TOOL-123	commit	1	9	0	0	0	4	4	0	0	0	0	0	
+2054e505	2026-08-13T09:45:57Z	steady running	F1e	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+de690e6c	2026-08-13T09:51:21Z	steady running	7.3	commit	2	7	0	0	0	2	3	0	0	0	0	0	
+b156692e	2026-08-13T09:53:32Z	steady running	TOOL-117	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+002b65f1	2026-08-13T10:01:42Z	steady running	5.5	commit	1	7	1	0	0	2	3	0	0	0	0	0	crate/src/command/tools/mod.rs
+a656232b	2026-08-13T10:01:25Z	steady running	TOOL-114	commit	1	8	1	0	0	2	4	0	0	0	0	0	crate/src/model/element.rs
+b0c4f9fb	2026-08-13T11:16:56Z	steady running	TOOL-114	commit	1	2	1	0	0	0	1	0	0	0	0	0	crate/src/model/document.rs
+c0cda65b	2026-08-13T11:17:35Z	steady running	TOOL-114	commit	1	1	1	0	0	0	0	0	0	0	0	0	crate/src/model/document.rs
+3c8ccd3c	2026-08-13T11:20:28Z	steady running	F7b	commit	4	12	1	0	0	3	4	0	0	0	1	1	crate-wasm/src/wasm_api/app.rs
+13abc9ca	2026-08-13T11:21:35Z	steady running	F7b	commit	4	1	0	0	0	0	1	0	0	0	0	1	
+6b269552	2026-08-13T11:22:24Z	steady running	F7b	commit	4	1	0	0	0	0	1	0	0	0	0	1	
+a8a7a450	2026-08-13T11:22:13Z	steady running	TOOL-125	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+58496fe6	2026-08-13T11:24:41Z	steady running	TOOL-120	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+c72cfb02	2026-08-13T11:21:53Z	steady running	TOOL-112	commit	1	7	2	0	0	2	2	0	0	0	0	0	crate/examples/check.rs; crate/src/persist/error.rs
+98602d58	2026-08-13T11:25:10Z	steady running	TOOL-112	commit	1	1	0	0	0	0	1	0	0	0	0	0	
+032b71cf	2026-08-13T11:27:48Z	steady running	TOOL-121	commit	3	9	1	0	0	2	3	0	0	0	0	0	crate/tests/purity.rs
+a99b255f	2026-08-13T11:37:28Z	steady running	TOOL-98	commit	5	10	0	0	0	3	2	0	1	1	0	0	
+e8934d2d	2026-08-13T13:37:50Z	steady running	F9a	commit	5	20	3	0	0	6	7	0	0	0	0	0	crate/src/kernel/ops/extrude.rs; crate/src/kernel/ops/subtract.rs; crate/src/kernel/topo/mod.rs
+f34b3295	2026-08-13T13:48:42Z	steady running	TOOL-131	commit	2	2	0	0	0	1	1	0	0	0	0	0	
+fe19c822	2026-08-13T14:21:39Z	steady running	TOOL-113	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+31568691	2026-08-13T14:27:38Z	steady running	6.0a	commit	3	8	0	0	0	2	3	0	0	0	0	0	
+119eec27	2026-08-13T15:51:39Z	steady running	TOOL-130	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+cd9b65cc	2026-08-13T15:52:23Z	steady running	TOOL-119	commit	3	7	0	0	0	2	2	0	0	0	0	0	
+6f8ad5bf	2026-08-13T15:53:23Z	steady running	F8	commit	4	9	0	0	0	2	3	0	0	0	1	1	
+5d2496f2	2026-08-13T15:56:12Z	steady running	TOOL-131	commit	2	11	1	0	0	2	3	0	0	0	0	0	crate/Cargo.toml
+97c0f9aa	2026-08-13T16:00:28Z	steady running	F9b	commit	2	7	1	0	0	2	2	0	0	0	0	0	crate/src/persist/mod.rs
+fb2d2848	2026-08-13T16:14:31Z	steady running	TOOL-124	commit	3	7	1	0	0	2	2	0	0	0	0	0	crate/src/pick.rs
+2d111c05	2026-08-13T16:24:02Z	steady running	TOOL-127	commit	4	9	0	0	0	3	2	0	0	0	0	0	
+47cd6740	2026-08-13T16:25:09Z	steady running	TOOL-133	commit	2	14	1	0	0	2	3	0	0	0	0	0	crate/Cargo.toml
+906670a3	2026-08-13T16:35:53Z	steady running	TOOL-128	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+03a1cf33	2026-08-13T16:37:04Z	steady running	TOOL-132	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+524f78ae	2026-08-13T17:00:05Z	steady running	TOOL-129	commit	2	6	0	0	0	2	3	0	0	0	0	0	
+d568755b	2026-08-13T17:03:46Z	steady running	F9c	commit	2	18	9	0	0	4	3	0	0	0	0	0	crate/src/command/tools/mint.rs; crate/src/model/mod.rs; crate/src/persist/doc.rs
+c25ecdfe	2026-08-13T16:57:36Z	steady running	TOOL-102	commit	2	7	0	0	0	4	1	0	1	1	0	0	
+f899c0a9	2026-08-13T17:03:49Z	steady running	TOOL-102	commit	2	1	0	0	0	0	1	0	0	1	0	0	
+fb98681f	2026-08-13T17:42:09Z	steady running	TOOL-136	commit	2	11	0	0	0	2	7	0	0	0	0	0	
+79faa67b	2026-08-13T23:01:11Z	steady running	TOOL-138	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+a88d07f1	2026-08-13T23:06:18Z	steady running	TOOL-135	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+a0c8b004	2026-08-13T23:07:20Z	steady running	TOOL-103	commit	1	5	0	0	0	2	2	0	1	1	0	0	
+885c5f57	2026-08-13T23:09:26Z	steady running	TOOL-140	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+18e4a238	2026-08-13T23:19:41Z	steady running	TOOL-104	commit	1	5	0	0	0	2	2	0	1	1	0	0	
+0412f7b5	2026-08-13T23:20:30Z	steady running	TOOL-137	commit	2	7	0	0	0	3	2	0	0	0	0	0	
+88a365de	2026-08-13T23:20:38Z	steady running	TOOL-134	commit	1	20	8	3	0	3	3	2	0	0	1	0	crate-wasm/Cargo.toml; crate-wasm/src/renderer.rs; crate-wasm/src/wasm_api/app.rs
+bd3c06bc	2026-08-13T23:27:17Z	steady running	TOOL-139	commit	1	23	0	0	0	11	12	0	0	0	0	0	
+ee0b2878	2026-08-13T23:43:03Z	steady running	TOOL-110	commit	1	10	0	0	0	5	5	0	0	1	0	0	
+d9eb1dc4	2026-08-13T23:43:08Z	steady running	TOOL-110	commit	1	2	0	0	0	0	2	0	0	1	0	0	
+a4be73e6	2026-08-13T23:43:16Z	steady running	TOOL-110	commit	1	1	0	0	0	1	0	0	0	1	0	0	
+88b7eb65	2026-08-14T06:02:08Z	steady running	TOOL-159	commit	0	18	0	0	0	16	2	0	0	0	0	0	
+9b604b74	2026-08-14T06:02:26Z	steady running	TOOL-126	commit	1	5	0	0	0	2	2	0	1	1	0	0	
+85fdba28	2026-08-14T06:06:55Z	steady running	TOOL-159	commit	0	2	0	0	0	1	1	0	0	0	0	0	
+90336249	2026-08-14T06:13:19Z	steady running	F9d	commit	2	9	1	0	0	3	3	0	0	0	0	0	crate/tests/registry_reachability.rs
+8d7d8188	2026-08-14T06:31:02Z	steady running	TOOL-110	commit	1	7	0	0	0	3	3	0	1	1	0	0	
+76e59e85	2026-08-14T07:03:58Z	steady running	TOOL-168	commit	4	9	0	0	0	2	3	0	0	0	0	0	
+7f82f141	2026-08-14T07:13:36Z	steady running	TOOL-169	commit	3	8	0	0	0	3	2	0	0	0	0	0	
+8b7bae35	2026-08-14T07:21:46Z	steady running	TOOL-154	commit	3	9	0	0	0	3	2	0	0	0	0	0	
+062cb601	2026-08-14T07:33:17Z	steady running	TOOL-160	commit	1	8	0	0	1	3	3	0	1	1	0	0	
+fe1f55df	2026-08-14T07:39:19Z	steady running	TOOL-170	commit	3	7	0	0	0	2	2	0	0	0	0	0	
+5de8a625	2026-08-14T08:18:12Z	steady running	TOOL-141	commit	3	11	2	0	0	3	3	0	0	0	0	0	crate-wasm/src/wasm_api/mirrors.rs; crate/src/command/acquire.rs
+93d685fb	2026-08-14T08:57:08Z	steady running	TOOL-157	commit	2	7	0	0	0	3	3	0	1	1	0	0	
+2f996e63	2026-08-14T09:20:41Z	steady running	TOOL-144	commit	3	14	5	0	0	2	3	1	0	0	0	0	crate-wasm/src/wasm_api/commands.rs; crate/Cargo.toml; crate/examples/perf/history.rs
+534316d7	2026-08-14T09:23:44Z	steady running	TOOL-162	commit	2	314	0	0	0	310	2	0	1	1	0	0	
+60c715f5	2026-08-14T09:53:07Z	steady running	TOOL-145	commit	2	7	0	0	0	2	3	0	0	0	0	0	
+47405873	2026-08-14T10:02:00Z	steady running	TOOL-163	commit	1	7	0	0	1	3	2	0	1	1	0	0	
+0dd59cb0	2026-08-14T10:30:09Z	steady running	TOOL-143	commit	4	12	4	0	0	2	2	0	0	0	0	0	crate/src/model/mod.rs; crate/src/persist/import/mod.rs; crate/src/persist/mod.rs
+7dd47c16	2026-08-14T10:34:32Z	steady running	TOOL-164	commit	1	9	0	0	2	2	2	2	1	1	0	0	
+afda53d4	2026-08-14T10:56:28Z	steady running	TOOL-165	commit	1	6	0	0	1	2	2	0	1	1	0	0	
+c0302bfe	2026-08-14T12:09:31Z	steady running	TOOL-166	commit	1	5	0	0	1	2	2	0	1	1	0	0	
+cb530c84	2026-08-14T12:13:01Z	steady running	TOOL-172	commit	2	8	0	0	0	4	3	0	1	1	0	0	
+a6e58659	2026-08-14T12:59:14Z	steady running	TOOL-142	commit	4	17	7	0	0	3	3	0	0	0	0	0	crate-wasm/src/wasm_api/pointer.rs; crate/src/model/document.rs; crate/src/persist/doc.rs
+6e64cdf5	2026-08-14T13:03:26Z	steady running	TOOL-173	commit	1	2	0	0	0	1	1	0	0	0	0	1	
+f690ddea	2026-08-14T18:06:56Z	steady running	TOOL-187	commit	1	35	0	0	0	18	16	0	0	0	0	0	
+9d33c6a7	2026-08-14T18:09:30Z	steady running	TOOL-202	commit	3	7	0	0	0	3	1	0	0	0	0	0	
+02d1bc33	2026-08-14T18:19:30Z	steady running	TOOL-201	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+bf6a1174	2026-08-14T18:22:46Z	steady running	TOOL-191	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+cba2ccd8	2026-08-14T18:25:11Z	steady running	TOOL-167	commit	1	8	0	0	1	5	2	0	1	1	0	0	
+4101fcb2	2026-08-14T18:29:48Z	steady running	TOOL-188	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+a0c32936	2026-08-14T18:37:12Z	steady running	TOOL-146	commit	4	8	2	0	0	2	2	0	0	0	0	0	crate-wasm/src/wasm_api/app.rs; crate-wasm/src/wasm_api/perf.rs
+6267c583	2026-08-14T19:12:13Z	steady running	TOOL-173	commit	1	3	0	0	0	2	1	0	0	0	0	1	
+79837e3f	2026-08-14T19:23:38Z	steady running	TOOL-152	commit	4	20	6	0	0	4	4	0	0	0	0	0	crate-service/src/convert.rs; crate-wasm/src/wasm_api/export.rs; crate/examples/check.rs
+fee4f6ba	2026-08-14T20:15:34Z	steady running	TOOL-176	commit	3	12	3	0	1	4	2	1	1	0	0	0	crate/examples/perf/baseline.tsv; crate/examples/perf/baseline_web.tsv; crate/examples/perf/heightfield.rs
+2773b626	2026-08-14T21:34:37Z	steady running	TOOL-190	commit	1	8	0	0	0	4	3	0	0	0	0	0	
+9442ad01	2026-08-14T21:34:44Z	steady running	TOOL-229	commit	1	6	0	0	0	3	2	0	0	0	0	0	
+a0ea045a	2026-08-14T21:35:43Z	steady running	TOOL-229	commit	1	1	0	0	0	0	1	0	0	0	0	0	
+1c855955	2026-08-14T21:36:10Z	steady running	TOOL-177	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+4ee69f13	2026-08-14T21:36:47Z	steady running	TOOL-177	commit	1	1	0	0	0	0	1	0	0	0	0	0	
+a7baa9d0	2026-08-14T21:38:38Z	steady running	TOOL-177	commit	1	7	0	0	0	0	7	0	0	0	0	0	
+86b3a708	2026-08-14T21:41:32Z	steady running	TOOL-230	commit	7	13	1	0	0	3	2	0	0	0	0	0	crate/src/kernel/topo/validate.rs
+7d067ce4	2026-08-14T21:51:35Z	steady running	TOOL-147	commit	3	15	4	0	0	4	5	0	0	0	0	0	crate-wasm/src/wasm_api/draw.rs; crate/src/geometry/draw.rs; crate/src/geometry/objects.rs
+364f67cc	2026-08-14T21:52:38Z	steady running	TOOL-153	commit	5	9	0	0	0	2	2	0	0	0	0	0	
+2131ab9b	2026-08-14T21:55:30Z	steady running	TOOL-223	commit	3	11	1	0	0	3	4	0	0	0	0	0	crate-wasm/src/wasm_api/pointer.rs
+e1e42ff7	2026-08-14T21:56:30Z	steady running	TOOL-223	commit	3	2	0	0	0	0	2	0	0	0	0	0	
+a3179eca	2026-08-14T21:58:59Z	steady running	TOOL-173	commit	1	6	0	0	0	2	3	0	0	0	1	1	
+0379ae13	2026-08-14T22:08:44Z	steady running	TOOL-173	commit	1	1	0	0	0	0	0	0	0	0	1	1	
+cc339f3d	2026-08-14T22:09:23Z	steady running	TOOL-173	commit	1	2	0	0	0	1	1	0	0	0	0	1	
+0fc4b55e	2026-08-14T22:14:33Z	steady running	TOOL-234	commit	7	11	0	0	0	4	2	0	0	0	0	0	
+53c32453	2026-08-14T22:18:37Z	steady running	TOOL-148	commit	4	8	2	0	0	2	2	0	0	0	0	0	crate-wasm/src/wasm_api/app.rs; crate-wasm/src/wasm_api/perf.rs
+7f57e231	2026-08-14T22:19:52Z	steady running	TOOL-200	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+59709204	2026-08-14T22:20:32Z	steady running	TOOL-189	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+399dcfec	2026-08-15T06:10:02Z	steady running	TOOL-174	commit	2	6	0	0	1	2	2	0	1	1	0	0	
+6eb8912a	2026-08-15T06:57:53Z	steady running	TOOL-246	commit	1	6	0	0	0	3	3	0	0	1	0	0	
+9eaeff80	2026-08-15T06:59:20Z	steady running	TOOL-246	commit	1	4	0	0	0	0	4	0	0	1	0	0	
+93a51907	2026-08-15T06:59:48Z	steady running	TOOL-246	commit	1	2	0	0	0	0	2	0	0	1	0	0	
+f840c196	2026-08-15T07:09:00Z	steady running	TOOL-246	commit	1	5	0	0	0	2	2	0	1	1	0	0	
+567b4d62	2026-08-15T07:16:18Z	steady running	TOOL-247	commit	2	6	0	0	0	2	2	0	1	1	0	0	
+0e880c85	2026-08-15T07:31:32Z	steady running	TOOL-248	commit	1	5	0	0	0	2	2	0	1	1	0	0	
+c9b10ef8	2026-08-15T10:36:06Z	steady running	TOOL-257	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+151386f8	2026-08-15T10:38:55Z	steady running	TOOL-242	commit	3	9	2	0	0	2	2	0	0	0	0	0	crate/examples/perf/history.rs; crate/src/kernel/topo/topology.rs
+da853030	2026-08-15T10:41:25Z	steady running	TOOL-204	commit	2	18	9	0	0	2	5	0	0	0	0	0	crate-wasm/src/shaders/grid.wgsl; crate-wasm/src/shaders/mesh.wgsl; crate-wasm/src/shaders/overlay.wgsl
+600150de	2026-08-15T10:42:06Z	steady running	TOOL-178	commit	2	8	0	0	0	3	3	0	0	0	0	0	
+e99aeaf6	2026-08-15T10:44:06Z	steady running	TOOL-149	commit	4	9	3	0	0	2	2	0	0	0	0	0	crate-wasm/src/wasm_api/commands.rs; crate/src/persist/import/mod.rs; crate/src/persist/mod.rs
+d02beb86	2026-08-15T10:49:27Z	steady running	TOOL-258	commit	1	6	0	0	0	3	2	0	1	1	0	0	
+8eb554be	2026-08-15T10:59:21Z	steady running	TOOL-245	commit	0	7	0	1	1	2	3	0	1	0	1	0	src/lib/components/PerfPage.svelte
+b1caeec5	2026-08-15T11:02:05Z	steady running	TOOL-260	commit	1	7	0	0	0	3	3	0	0	0	1	1	
+ca5775f6	2026-08-15T11:02:15Z	steady running	TOOL-255	commit	1	9	0	0	1	2	5	0	1	1	0	0	
+87d00c49	2026-08-15T11:09:35Z	steady running	TOOL-259	commit	2	5	0	0	0	3	2	0	0	0	0	0	
+c78e87e8	2026-08-15T11:13:16Z	steady running	TOOL-243	commit	2	5	0	0	0	2	3	0	0	0	0	0	
+6c0dfa6d	2026-08-15T11:14:47Z	steady running	TOOL-179	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+5a261df4	2026-08-15T11:22:15Z	steady running	TOOL-151	commit	2	10	0	0	0	3	4	1	0	0	0	0	
+c4be990b	2026-08-15T11:27:01Z	steady running	TOOL-175	commit	2	15	2	0	0	6	5	0	0	0	0	0	crate/src/kernel/ops/contour.rs; crate/src/model/document.rs
+08d41758	2026-08-15T11:29:06Z	steady running	TOOL-198	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+5c03dc64	2026-08-15T11:27:18Z	steady running	TOOL-155	commit	4	15	2	0	0	3	6	0	0	0	1	1	crate/src/command/tools/mint.rs; crate/src/model/element.rs
+44cc27b8	2026-08-15T11:33:26Z	steady running	TOOL-256	commit	1	7	0	0	1	3	2	0	1	1	0	0	
+f475e200	2026-08-15T11:57:49Z	steady running	TOOL-180	commit	2	6	1	0	0	2	2	0	0	0	0	0	crate/src/geometry/draw.rs
+ee25aede	2026-08-15T12:05:10Z	steady running	TOOL-181	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+113dbe5f	2026-08-15T12:14:28Z	steady running	TOOL-263	commit	5	11	2	0	0	2	2	0	0	0	0	0	crate/src/persist/dump.rs; crate/src/persist/fixtures/v4.aurora
+2066a745	2026-08-15T12:20:11Z	steady running	TOOL-156	commit	4	12	0	0	0	3	3	0	0	0	1	1	
+f87c9ec7	2026-08-15T12:25:11Z	steady running	TOOL-262	commit	5	14	1	0	0	4	4	0	0	0	0	0	crate/src/geometry/draw.rs
+4daa1ebd	2026-08-15T12:29:09Z	steady running	TOOL-182	commit	2	8	2	0	0	2	2	0	0	0	0	0	crate-wasm/src/wasm_api/draw.rs; crate/src/pick.rs
+a8a1055b	2026-08-15T12:38:26Z	steady running	TOOL-193	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+17d27052	2026-08-15T12:41:23Z	steady running	TOOL-161	commit	3	9	1	0	0	2	3	0	0	0	1	1	crate/tests/registry_reachability.rs
+1687bf95	2026-08-15T12:42:17Z	steady running	TOOL-158	commit	2	8	1	0	0	2	3	0	0	0	0	0	crate/src/model/mod.rs
+c0b0ede6	2026-08-15T12:48:51Z	steady running	TOOL-186	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+0ff30b7c	2026-08-15T12:49:34Z	steady running	TOOL-264	commit	3	11	1	0	0	4	3	0	0	0	0	0	crate/src/command/tools/contour_label.rs
+4daf05a9	2026-08-15T12:58:51Z	steady running	TOOL-171	commit	1	5	0	0	0	2	2	0	0	0	1	1	
+e5ca10d5	2026-08-15T13:03:51Z	steady running	TOOL-254	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+b00592d7	2026-08-15T13:06:45Z	steady running	TOOL-183	commit	2	10	4	0	0	2	2	0	0	0	0	0	crate-wasm/src/wasm_api/app.rs; crate-wasm/src/wasm_api/perf.rs; crate/src/geometry/objects.rs
+58f921ed	2026-08-15T13:10:07Z	steady running	TOOL-209	commit	3	7	0	0	0	2	2	0	0	0	1	1	
+cb9e9284	2026-08-15T13:14:34Z	steady running	TOOL-207	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+4f707060	2026-08-15T13:17:50Z	steady running	TOOL-271	commit	1	7	0	0	0	4	2	0	0	0	0	0	
+1c33355a	2026-08-15T13:33:30Z	steady running	TOOL-239	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+82f3f795	2026-08-15T13:37:25Z	steady running	TOOL-238	commit	2	7	1	0	0	2	2	0	0	0	0	0	crate/Cargo.toml
+1d9b26ba	2026-08-15T13:39:46Z	steady running	TOOL-269	commit	1	6	1	0	0	2	2	0	0	0	0	0	crate-wasm/src/wasm_api/commands.rs
+60f9b9fd	2026-08-15T13:40:06Z	steady running	TOOL-269	commit	1	1	0	0	0	0	1	0	0	0	0	0	
+4206f6f2	2026-08-15T13:40:58Z	steady running	TOOL-184	commit	1	6	1	0	0	2	2	0	0	0	0	0	crate-wasm/src/wasm_api/draw.rs
+68d11039	2026-08-15T13:37:57Z	steady running	TOOL-210	commit	2	7	1	0	0	2	2	0	0	0	1	1	crate-wasm/src/wasm_api/export.rs
+e0240358	2026-08-15T13:42:32Z	steady running	TOOL-235	commit	2	5	0	0	0	2	2	0	0	0	0	0	
+7bdb7155	2026-08-15T13:44:30Z	steady running	TOOL-270	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+a21f46d4	2026-08-15T13:59:23Z	steady running	TOOL-195	commit	3	6	2	0	0	2	2	0	0	0	0	0	crate/Cargo.toml; crate/examples/perf/contourscale.rs
+e764581c	2026-08-15T14:09:01Z	steady running	TOOL-236	commit	2	9	2	0	0	3	2	0	0	0	0	0	crate/examples/perf_snap.rs; crate/src/model/curve.rs
+5e1ad048	2026-08-15T14:23:09Z	steady running	TOOL-219	commit	3	12	0	0	0	2	2	0	0	0	1	1	
+061e8c04	2026-08-15T14:24:30Z	steady running	TOOL-185	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+d0f677aa	2026-08-15T14:33:33Z	steady running	TOOL-192	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+fe6fb572	2026-08-15T14:33:15Z	steady running	TOOL-266	commit	2	8	0	0	0	3	3	0	0	0	0	0	
+4a75cb20	2026-08-15T14:34:54Z	steady running	TOOL-196	commit	2	12	3	0	0	3	4	0	0	0	0	0	crate-wasm/src/wasm_api/gumball.rs; crate/src/command/tools/transform.rs; crate/src/persist/doc.rs
+85300616	2026-08-15T14:35:08Z	steady running	TOOL-196	commit	2	1	0	0	0	0	1	0	0	0	0	0	
+88640b84	2026-08-15T14:38:08Z	steady running	TOOL-240	commit	3	8	0	2	0	2	2	0	0	0	1	0	src/lib/aurora/perf.ts; src/lib/components/PerfPage.svelte
+10ae7998	2026-08-15T14:39:44Z	steady running	TOOL-208	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+60a53e06	2026-08-15T14:44:03Z	steady running	TOOL-194	commit	2	5	0	0	0	2	2	0	0	0	0	0	
+ebc65ffb	2026-08-15T14:52:44Z	steady running	TOOL-197	commit	2	5	0	0	0	2	2	0	0	0	0	0	
+03c100e8	2026-08-15T14:53:02Z	steady running	TOOL-272	commit	2	9	0	0	0	3	4	0	0	0	0	0	
+1874130d	2026-08-15T14:58:15Z	steady running	TOOL-203	commit	2	13	5	0	0	4	2	0	0	0	0	0	crate/src/persist/dump.rs; crate/src/persist/error.rs; crate/src/persist/fixtures/v5.aurora
+75a50fdf	2026-08-15T15:09:00Z	steady running	TOOL-199	commit	3	7	1	0	0	2	2	0	0	0	0	0	crate/examples/perf/contourscale.rs
+d574cbd4	2026-08-15T15:18:18Z	steady running	TOOL-205	commit	3	9	0	1	0	2	3	0	0	0	1	1	src/lib/aurora/state.svelte.ts
+2a28a2e7	2026-08-15T15:18:12Z	steady running	TOOL-231	commit	2	8	2	0	0	2	2	0	0	0	0	0	crate-wasm/src/scene.rs; crate/src/geometry/draw.rs
+164c9b12	2026-08-15T15:21:13Z	steady running	TOOL-231	commit	2	2	0	0	0	2	0	0	0	0	0	0	
+8590a181	2026-08-15T15:21:20Z	steady running	TOOL-231	commit	2	1	0	0	0	1	0	0	0	0	0	0	
+89c1885e	2026-08-15T15:42:01Z	steady running	TOOL-212	commit	3	8	0	0	0	2	3	0	0	0	0	0	
+766b85ec	2026-08-15T15:56:19Z	steady running	TOOL-213	commit	4	9	2	0	0	2	2	0	0	0	0	0	crate/src/persist/import/mod.rs; crate/src/persist/mod.rs
+c1c088ce	2026-08-15T16:10:10Z	steady running	TOOL-220	commit	3	7	0	0	0	3	3	0	0	0	1	1	
+896332f8	2026-08-15T16:16:27Z	steady running	TOOL-261	commit	1	8	1	0	0	3	3	0	0	0	0	0	crate/Cargo.toml
+b2c36fbb	2026-08-15T16:18:06Z	steady running	TOOL-221	commit	2	7	0	0	0	2	3	0	0	0	1	1	
+fdc4b1ab	2026-08-15T16:19:49Z	steady running	TOOL-224	commit	2	7	0	0	0	2	3	0	0	0	1	1	
+95fb42de	2026-08-15T16:35:02Z	steady running	TOOL-226	commit	3	14	5	0	0	3	3	0	0	0	0	0	crate-wasm/src/wasm_api/draw.rs; crate-wasm/src/wasm_api/pointer.rs; crate-wasm/src/wasm_api/view.rs
+11f6e671	2026-08-15T16:37:16Z	steady running	TOOL-214	commit	3	12	0	0	0	3	4	0	0	0	1	1	
+cc9874b0	2026-08-15T16:57:34Z	steady running	TOOL-276	commit	3	5	0	0	0	2	2	0	0	0	0	0	
+33833c3e	2026-08-15T17:14:27Z	steady running	TOOL-215	commit	3	13	1	0	0	3	3	0	0	0	1	1	crate-wasm/src/wasm_api/pointer.rs
+92d078fa	2026-08-15T17:20:44Z	steady running	TOOL-225	commit	1	5	0	0	0	2	2	0	0	0	1	1	
+81b52221	2026-08-15T17:41:24Z	steady running	TOOL-216	commit	4	12	1	0	0	3	4	0	0	0	0	0	crate/src/persist/doc.rs
+bfdda962	2026-08-15T18:08:19Z	steady running	TOOL-217	commit	4	11	3	0	0	2	2	0	0	0	1	1	crate-wasm/src/wasm_api/commands.rs; crate/src/cplane.rs; crate/src/model/element.rs
+b4fc4aaf	2026-08-15T20:39:12Z	steady running	TOOL-274	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+54073eb1	2026-08-15T20:49:49Z	steady running	TOOL-218	commit	2	11	0	0	0	4	3	0	0	0	0	0	
+94d2ba85	2026-08-15T21:10:23Z	steady running	TOOL-222	commit	3	9	1	1	0	2	2	0	0	0	1	1	crate/tests/registry_reachability.rs; src/lib/aurora/state.svelte.ts
+1770f863	2026-08-15T21:29:41Z	steady running	TOOL-281	commit	1	8	1	0	0	3	3	0	0	0	0	0	crate/tests/registry_reachability.rs
+87a1fdfd	2026-08-15T21:42:56Z	steady running	TOOL-279	commit	1	6	1	0	0	2	2	0	0	0	0	0	crate/src/command/tools/opening.rs
+447ae841	2026-08-15T21:46:49Z	steady running	TOOL-227	commit	3	19	9	1	0	3	3	0	0	0	1	0	crate-service/src/convert.rs; crate-wasm/src/wasm_api/export.rs; crate/examples/check.rs
+dcd3cf90	2026-08-15T21:47:07Z	steady running	TOOL-227	commit	3	1	0	0	0	0	1	0	0	0	0	0	
+494e80b9	2026-08-16T06:21:16Z	steady running	TOOL-275	commit	2	6	1	0	0	2	2	0	0	0	0	0	crate-wasm/src/wasm_api/pointer.rs
+dd60962d	2026-08-16T06:23:19Z	steady running	TOOL-275	commit	2	1	0	0	0	0	1	0	0	0	0	0	
+5311139f	2026-08-16T06:38:01Z	steady running	TOOL-228	commit	2	5	0	0	0	2	2	0	0	0	0	0	
+2d0f0769	2026-08-16T06:50:07Z	steady running	TOOL-268	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+26f09f82	2026-08-16T07:00:10Z	steady running	TOOL-282	commit	1	6	0	0	0	3	2	0	0	0	0	0	
+8fe53d4d	2026-08-16T06:59:15Z	steady running	TOOL-277	commit	3	14	3	0	0	3	4	0	0	0	1	1	crate-wasm/src/wasm_api/pointer.rs; crate/src/command/registry.rs; crate/tests/registry_reachability.rs
+3932dc7a	2026-08-16T07:02:24Z	steady running	TOOL-277	commit	3	1	0	0	0	1	0	0	0	0	0	1	
+7caa5c66	2026-08-16T07:08:09Z	steady running	TOOL-284	commit	1	5	0	0	0	3	2	0	0	0	0	0	
+94205781	2026-08-16T07:14:14Z	steady running	TOOL-280	commit	2	8	1	0	0	2	3	0	0	0	0	0	crate/src/persist/export/ifc.rs
+316351ab	2026-08-16T07:17:53Z	steady running	TOOL-283	commit	7	15	3	0	0	4	3	0	0	0	1	1	crate-service/src/bin/aurora-service.rs; crate-service/src/lib.rs; crate/src/persist/export/ifc.rs
+de918b77	2026-08-16T07:29:07Z	steady running	TOOL-285	commit	1	8	1	0	0	3	3	0	0	0	0	0	crate/src/command/tools/mint.rs
+a6318e98	2026-08-16T07:44:49Z	steady running	TOOL-244	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+59466b7e	2026-08-16T08:44:56Z	steady running	TOOL-298	commit	10	23	0	0	0	7	6	0	0	0	0	0	
+468e97fb	2026-08-16T09:13:37Z	steady running	TOOL-303	commit	2	30	0	0	0	14	15	0	0	0	0	0	
+fa5ce557	2026-08-16T11:43:53Z	steady running	TOOL-326	commit	1	2	0	0	0	1	1	0	0	0	0	0	
+a26654b6	2026-08-16T11:44:09Z	steady running	TOOL-328	commit	1	2	0	0	0	1	1	0	0	1	0	0	
+b357d8fb	2026-08-16T11:44:17Z	steady running	TOOL-329	commit	1	2	0	0	0	1	1	0	0	1	0	0	
+9c41bac5	2026-08-16T11:44:24Z	steady running	TOOL-330	commit	2	2	0	0	0	1	1	0	0	0	0	1	
+08a6c4b5	2026-08-16T11:44:31Z	steady running	TOOL-331	commit	2	2	0	0	0	1	1	0	0	0	0	1	
+d0e6c942	2026-08-16T11:44:38Z	steady running	TOOL-332	commit	1	2	0	0	0	1	1	0	0	0	0	1	
+85646990	2026-08-16T11:44:45Z	steady running	TOOL-333	commit	2	2	0	0	0	1	1	0	0	0	0	1	
+4f008fff	2026-08-16T11:44:53Z	steady running	TOOL-334	commit	2	2	0	0	0	1	1	0	0	0	0	0	
+7514f3d2	2026-08-16T11:45:01Z	steady running	TOOL-335	commit	2	2	0	0	0	1	1	0	0	0	0	0	
+a3b68463	2026-08-16T11:45:09Z	steady running	TOOL-336	commit	1	2	0	0	0	1	1	0	0	0	0	0	
+2b18b1fc	2026-08-16T11:45:17Z	steady running	TOOL-337	commit	1	2	0	0	0	1	1	0	0	0	0	0	
+73245752	2026-08-16T11:45:24Z	steady running	TOOL-338	commit	1	2	0	0	0	1	1	0	0	1	0	0	
+dc1f17e5	2026-08-16T11:45:31Z	steady running	TOOL-339	commit	1	2	0	0	0	1	1	0	0	0	0	0	
+645b1804	2026-08-16T11:51:09Z	steady running	TOOL-288	commit	2	5	0	0	0	2	1	0	0	0	0	0	
+62f2ad3f	2026-08-16T12:09:49Z	steady running	TOOL-300	commit	60	75	0	0	0	9	6	0	0	0	0	0	
+817e50fa	2026-08-16T12:10:08Z	steady running	TOOL-343	commit	4	1	0	0	0	0	1	0	0	0	0	1	
+d717715d	2026-08-16T12:38:13Z	steady running	TOOL-332	commit	1	4	0	0	0	2	1	0	0	0	1	1	
+b08fec49	2026-08-16T12:41:23Z	steady running	TOOL-287	commit	2	6	1	0	0	1	2	0	0	0	0	0	crate/src/model/mod.rs
+8c33bc6b	2026-08-16T12:41:01Z	steady running	TOOL-330	commit	2	7	0	0	0	3	2	0	0	0	1	1	
+f866b895	2026-08-16T12:41:23Z	steady running	TOOL-330	commit	2	1	0	0	0	0	1	0	0	0	0	1	
+1b8ec3ce	2026-08-16T12:41:40Z	steady running	TOOL-287	commit	2	1	0	0	0	1	0	0	0	0	0	0	
+9774b884	2026-08-16T12:42:43Z	steady running	TOOL-287	commit	2	2	0	0	0	1	1	0	0	0	0	0	
+9f84f106	2026-08-16T14:05:23Z	steady running	TOOL-318	commit	2	24	2	0	0	5	15	0	0	0	0	0	crate/src/persist/import/mod.rs; crate/src/persist/mod.rs
+106995f2	2026-08-16T14:16:11Z	steady running	TOOL-331	commit	2	9	0	0	0	4	3	0	0	0	1	1	
+f8bfd1d3	2026-08-16T14:22:06Z	steady running	TOOL-333	commit	2	1	0	1	0	0	0	0	0	0	1	1	src/lib/aurora/state.svelte.ts
+39b0c6f1	2026-08-16T14:25:14Z	steady running	TOOL-333	commit	2	1	0	0	0	1	0	0	0	0	0	1	
+1947b2d4	2026-08-16T14:26:57Z	steady running	TOOL-287	commit	2	1	0	0	0	1	0	0	0	0	0	0	
+6e5e7b99	2026-08-16T12:41:59Z	steady running	TOOL-330	commit	2	1	0	0	0	0	1	0	0	0	0	1	
+8d6273e4	2026-08-16T14:29:03Z	steady running	TOOL-330	commit	2	1	0	0	0	1	0	0	0	0	0	1	
+84e9aeed	2026-08-16T12:39:26Z	steady running	TOOL-302	commit	2	4	0	0	0	1	1	0	0	0	0	0	
+0da46b3e	2026-08-16T14:42:04Z	steady running	TOOL-302	commit	2	1	0	0	0	1	0	0	0	0	0	0	
+4f4fb767	2026-08-16T15:12:59Z	steady running	TOOL-347	commit	1	2	0	0	0	1	1	0	0	1	0	0	
+75d4f830	2026-08-16T15:13:57Z	steady running	TOOL-347	commit	1	1	0	0	0	1	0	0	0	1	0	0	
+1e788011	2026-08-16T15:30:23Z	steady running	TOOL-299	commit	2	7	0	0	1	2	2	0	1	1	0	0	
+2b59d1dd	2026-08-16T15:36:04Z	steady running	TOOL-328	commit	1	8	0	0	1	3	3	0	1	1	0	0	
+be79460b	2026-08-16T18:03:14Z	steady running	TOOL-349	commit	3	9	0	0	0	3	3	0	0	0	0	0	
+c628c2df	2026-08-16T18:54:42Z	steady running	TOOL-306	commit	2	6	0	0	0	2	4	0	0	0	0	0	
+8fbe4c36	2026-08-16T18:59:18Z	steady running	TOOL-301	commit	1	8	0	0	0	4	4	0	0	1	0	0	
+f6685c9d	2026-08-16T19:01:27Z	steady running	TOOL-317	commit	4	9	1	0	0	2	2	0	0	0	0	0	crate/src/kernel/budget.rs
+74116739	2026-08-16T19:02:27Z	steady running	TOOL-317	commit	4	2	0	0	0	0	2	0	0	0	0	0	
+2d497658	2026-08-16T19:01:04Z	steady running	TOOL-304	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+d09e02a4	2026-08-16T19:03:30Z	steady running	TOOL-304	commit	2	1	0	0	0	0	1	0	0	0	0	0	
+31253f92	2026-08-16T19:07:45Z	steady running	TOOL-313	commit	3	10	0	0	0	3	4	0	0	0	0	0	
+c1872df7	2026-08-16T19:08:17Z	steady running	TOOL-313	commit	3	1	0	0	0	0	1	0	0	0	0	0	
+abaeaf64	2026-08-16T19:09:44Z	steady running	TOOL-316	commit	4	4	0	0	0	2	1	0	0	0	0	0	
+32c5823c	2026-08-16T19:16:28Z	steady running	TOOL-319	commit	1	4	0	0	0	2	1	0	0	0	0	0	
+45a16808	2026-08-16T19:20:35Z	steady running	TOOL-315	commit	2	5	0	0	0	2	1	0	0	0	0	0	
+7e822724	2026-08-16T19:23:27Z	steady running	TOOL-289	commit	3	9	1	0	0	3	2	0	0	0	0	0	crate/src/command/tools/mod.rs
+a3e74697	2026-08-16T19:34:33Z	steady running	TOOL-338	commit	1	5	0	0	0	2	2	0	1	1	0	0	
+45ab6fbb	2026-08-16T19:32:38Z	steady running	TOOL-305	commit	2	6	0	0	0	2	3	0	0	0	0	0	
+a11aa1fd	2026-08-16T19:36:04Z	steady running	TOOL-305	commit	2	1	0	0	0	0	1	0	0	0	0	0	
+b8da673a	2026-08-16T19:37:35Z	steady running	TOOL-344	commit	12	4	0	0	0	2	2	0	0	0	0	0	
+5ea8f3aa	2026-08-16T19:45:10Z	steady running	TOOL-362	commit	12	11	0	0	0	2	2	0	0	0	0	0	
+0e6a3b59	2026-08-16T19:45:19Z	steady running	TOOL-307	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+c98edbed	2026-08-16T19:55:12Z	steady running	TOOL-329	commit	1	6	0	0	1	2	2	0	1	1	0	0	
+65cf8c31	2026-08-16T19:59:14Z	steady running	TOOL-312	commit	2	7	0	0	0	2	3	0	0	0	0	0	
+5812511a	2026-08-16T20:08:59Z	steady running	TOOL-292	commit	1	8	0	0	0	4	3	0	0	0	0	0	
+b34273d3	2026-08-16T21:07:54Z	steady running	TOOL-365	commit	5	16	0	0	0	7	5	0	0	0	1	1	
+900227e1	2026-08-16T21:12:47Z	steady running	TOOL-365	commit	5	11	0	0	0	6	5	0	0	0	0	1	
+1488932d	2026-08-16T21:13:00Z	steady running	TOOL-365	commit	5	1	0	0	0	0	1	0	0	0	0	1	
+005a412a	2026-08-17T06:19:17Z	steady running	TOOL-309	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+52edccc0	2026-08-17T06:43:38Z	steady running	TOOL-370	commit	3	9	2	0	0	2	2	0	0	0	1	1	crate/src/command/tools/mod.rs; crate/src/command/tools/runner.rs
+e4589892	2026-08-17T06:53:55Z	steady running	TOOL-310	commit	2	12	0	0	0	4	6	0	0	0	0	0	
+3586d154	2026-08-17T06:58:52Z	steady running	TOOL-321	commit	1	8	0	0	0	4	3	0	0	0	0	0	
+49b35e44	2026-08-17T07:00:05Z	steady running	TOOL-377	commit	2	2	0	0	0	1	1	0	0	0	0	1	
+b373a47c	2026-08-17T07:00:53Z	steady running	TOOL-377	commit	2	2	0	0	0	1	1	0	0	0	0	1	
+7c5d2a0b	2026-08-17T07:13:46Z	steady running	TOOL-341	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+7d28f033	2026-08-17T07:17:15Z	steady running	TOOL-377	commit	2	6	0	0	0	2	2	0	0	0	1	1	
+b0462536	2026-08-17T07:32:45Z	steady running	TOOL-348	commit	1	5	0	0	0	2	1	1	0	0	0	0	
+cf5ef39e	2026-08-17T07:36:05Z	steady running	TOOL-351	commit	2	5	0	0	0	2	1	0	0	0	0	0	
+75745fe5	2026-08-17T07:44:40Z	steady running	TOOL-378	commit	4	17	0	0	0	3	3	0	0	0	0	0	
+8d00302c	2026-08-17T07:46:46Z	steady running	TOOL-381	commit	1	2	0	0	0	1	1	0	0	0	0	0	
+69811742	2026-08-17T07:50:57Z	steady running	TOOL-381	commit	1	4	0	0	0	2	2	0	0	0	0	0	
+65cae8ad	2026-08-17T08:21:47Z	steady running	TOOL-382	commit	1	9	0	0	0	3	5	0	0	0	0	0	
+0003c86c	2026-08-17T08:31:00Z	steady running	TOOL-383	commit	1	7	0	0	0	3	3	0	0	0	0	0	
+e7d968a8	2026-08-17T08:35:59Z	steady running	TOOL-386	commit	6	3	0	0	0	1	1	0	0	1	0	1	
+44570896	2026-08-17T09:16:54Z	steady running	TOOL-346	commit	1	9	0	0	2	3	3	0	1	1	0	0	
+bf241ffa	2026-08-17T09:18:19Z	steady running	TOOL-387	commit	1	1	0	0	0	1	0	0	0	1	0	0	
+507561a4	2026-08-17T09:18:39Z	steady running	TOOL-387	commit	1	1	0	0	0	0	1	0	0	1	0	0	
+610bcf89	2026-08-17T10:16:28Z	steady running	TOOL-340	commit	3	507	0	0	0	2	3	1	1	1	0	0	
+ff351964	2026-08-17T10:49:04Z	steady running	TOOL-342	commit	2	9	0	0	1	4	2	0	1	1	0	0	
+ce4d6116	2026-08-17T11:36:28Z	steady running	TOOL-347	commit	1	5	0	0	0	2	2	0	1	1	0	0	
+723d4630	2026-08-17T12:05:14Z	steady running	TOOL-350	commit	2	7	0	0	0	3	2	0	1	1	0	0	
+57590dc0	2026-08-17T12:15:13Z	steady running	TOOL-339	commit	1	6	0	0	1	2	2	0	1	0	0	0	
+2c3ab81b	2026-08-17T12:29:40Z	steady running	TOOL-385	commit	4	8	0	0	0	2	2	0	1	1	0	0	
+6f64b053	2026-08-17T13:08:30Z	steady running	TOOL-386	commit	6	12	0	0	0	3	3	0	1	1	1	1	
+eea7c4d2	2026-08-17T13:34:10Z	steady running	TOOL-395	commit	2	5	0	0	0	5	0	0	0	1	0	0	
+9654a7f4	2026-08-17T13:47:43Z	steady running	TOOL-395	commit	2	11	0	0	0	2	8	0	1	1	0	0	
+9d68aa5d	2026-08-17T14:17:10Z	steady running	TOOL-396	commit	1	5	0	0	0	2	2	0	1	1	0	0	
+2f384e9c	2026-08-17T14:40:32Z	steady running	TOOL-388	commit	2	5	0	0	0	2	1	0	1	1	0	0	
+5eda7bde	2026-08-17T14:55:59Z	steady running	TOOL-389	commit	2	5	0	0	0	2	1	0	1	1	0	0	
+22c93be1	2026-08-17T15:44:30Z	steady running	TOOL-392	commit	4	9	0	0	0	3	2	0	1	1	0	0	
+02b0687a	2026-08-17T15:52:14Z	steady running	TOOL-402	commit	5	10	0	0	0	4	1	0	0	0	0	0	
+6098e9e1	2026-08-17T18:52:54Z	steady running	TOOL-393	commit	2	6	0	0	0	2	2	0	1	1	0	0	
+00e431f0	2026-08-17T18:54:58Z	steady running	TOOL-403	commit	2	2	0	0	0	1	1	0	0	1	0	0	
+7757d1a7	2026-08-17T19:21:44Z	steady running	TOOL-398	commit	1	8	0	0	0	4	3	0	1	1	0	0	
+cf26ce65	2026-08-17T19:40:49Z	steady running	TOOL-371	commit	3	11	0	0	0	4	4	0	0	0	1	1	
+8c35ff0a	2026-08-17T19:45:02Z	steady running	TOOL-322	commit	6	14	0	0	0	5	3	0	0	0	0	0	
+e5ad8c3d	2026-08-17T19:47:45Z	steady running	TOOL-314	commit	3	11	0	0	0	4	4	0	0	0	0	0	
+4e4fb69b	2026-08-17T19:51:52Z	steady running	TOOL-286	commit	2	8	0	0	0	3	3	0	0	0	0	0	
+5e02699a	2026-08-17T20:00:10Z	steady running	TOOL-290	commit	2	8	0	0	0	3	3	0	0	0	0	0	
+d6e35bf0	2026-08-17T20:00:45Z	steady running	TOOL-290	commit	2	1	0	0	0	0	1	0	0	0	0	0	
+e351b85b	2026-08-17T20:21:53Z	steady running	TOOL-374	commit	2	8	0	1	0	3	2	0	0	0	1	1	src/lib/aurora/sample-site.asc
+c69969ac	2026-08-17T20:24:25Z	steady running	TOOL-368	commit	1	9	0	0	0	5	3	0	0	0	0	0	
+e0921f26	2026-08-17T20:25:25Z	steady running	TOOL-423	commit	4	3	0	0	0	2	1	0	0	1	0	0	
+d0c7e937	2026-08-17T20:28:36Z	steady running	TOOL-409	commit	5	13	0	0	0	3	3	0	0	0	0	0	
+d5fd3789	2026-08-17T20:37:03Z	steady running	TOOL-291	commit	3	7	0	0	0	3	3	0	0	0	0	0	
+9c3439a8	2026-08-17T20:46:50Z	steady running	TOOL-410	commit	6	13	3	0	0	2	2	0	0	0	0	0	crate-wasm/src/shaders/grid.wgsl; crate-wasm/src/shaders/overlay.wgsl; crate/tests/registry_reachability.rs
+b85eca55	2026-08-17T21:03:11Z	steady running	TOOL-369	commit	1	12	0	0	0	5	6	0	0	0	0	0	
+4e3bb7b5	2026-08-18T04:41:10Z	steady running	TOOL-423	commit	5	10	0	0	0	3	2	0	1	1	0	0	
+959c2c0d	2026-08-18T05:29:47Z	steady running	TOOL-293	commit	1	4	0	0	0	2	1	0	0	0	0	0	
+c5368115	2026-08-18T05:33:52Z	steady running	TOOL-429	commit	1	18	0	0	0	9	8	0	0	0	0	0	
+10f5f7e3	2026-08-18T05:34:20Z	steady running	TOOL-320	commit	2	6	0	0	0	2	2	0	0	0	0	0	
+40dd6024	2026-08-18T05:42:54Z	steady running	TOOL-325	commit	2	5	0	0	0	2	1	0	0	0	0	0	
+756adb8b	2026-08-18T05:46:03Z	steady running	TOOL-343	commit	4	6	1	0	0	2	3	0	0	0	0	1	crate/src/persist/import/mod.rs
+e7a3eae6	2026-08-18T05:48:02Z	steady running	TOOL-411	commit	4	16	0	0	0	4	3	0	0	0	0	0	
+ab09293b	2026-08-18T06:09:38Z	steady running	TOOL-295	commit	3	12	1	0	0	4	4	0	0	0	0	0	crate-service/src/run.rs
+9cd0a822	2026-08-18T06:59:39Z	steady running	TOOL-498	commit	1	142	0	0	0	79	62	0	0	0	0	0	
+c28b6e38	2026-08-18T07:15:43Z	steady running	TOOL-436	commit	1	8	0	0	0	4	4	0	0	0	0	0	
+3c587326	2026-08-18T07:17:53Z	steady running	TOOL-499	commit	1	7	0	0	0	3	2	1	0	0	0	0	
+6446a615	2026-08-18T07:26:25Z	steady running	TOOL-501	commit	2	8	0	0	0	3	2	1	0	0	0	0	
+8992fe82	2026-08-18T07:34:07Z	steady running	TOOL-336	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+cb86d4a6	2026-08-18T07:34:11Z	steady running	TOOL-352	commit	2	5	0	0	0	2	1	0	0	0	0	0	
+1b4637a3	2026-08-18T07:43:40Z	steady running	TOOL-364	commit	1	4	0	0	0	2	1	0	0	0	0	0	
+4daf1a86	2026-08-18T07:49:01Z	steady running	TOOL-375	commit	1	4	0	0	0	2	2	0	0	0	0	0	
+822c0cfc	2026-08-18T07:49:39Z	steady running	TOOL-358	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+d1f4116e	2026-08-18T07:52:27Z	steady running	TOOL-445	commit	0	5	1	0	0	2	2	0	0	0	0	0	crate/tests/subtract_band_walk.rs
+1c75e4c2	2026-08-18T07:54:02Z	steady running	TOOL-323	commit	3	7	0	0	0	2	2	0	0	0	0	0	
+70ad26a5	2026-08-18T07:56:04Z	steady running	TOOL-308	commit	1	4	0	0	0	2	1	0	0	0	0	0	
+b877409e	2026-08-18T08:02:25Z	steady running	TOOL-426	commit	1	6	0	0	0	2	3	0	0	0	0	0	
+b622bf91	2026-08-18T08:08:05Z	steady running	TOOL-407	commit	1	4	0	0	0	2	1	0	1	1	0	0	
+3c5d5d00	2026-08-18T08:08:20Z	steady running	TOOL-500	commit	1	8	0	0	0	4	3	0	0	0	0	0	
+dcc81189	2026-08-18T08:14:27Z	steady running	TOOL-406	commit	1	6	0	1	0	2	2	0	0	0	1	1	src/lib/aurora/state.svelte.ts
+6e22c7c5	2026-08-18T08:16:00Z	steady running	TOOL-401	commit	1	4	0	0	0	2	1	0	0	0	0	0	
+c1ca19f8	2026-08-18T08:23:20Z	steady running	TOOL-373	commit	1	4	0	0	0	2	1	0	0	0	0	0	
+36f794a2	2026-08-18T08:28:40Z	steady running	TOOL-400	commit	1	6	0	0	1	2	2	0	1	1	0	0	
+3366dad4	2026-08-18T11:33:54Z	steady running	TOOL-447	commit	1	10	1	0	0	4	4	0	0	0	0	0	crate/tests/replay_determinism.rs
+1f8771ae	2026-08-18T11:40:00Z	steady running	TOOL-421	commit	7	15	0	0	0	4	4	0	0	0	0	0	
+d153ba0a	2026-08-18T11:41:16Z	steady running	TOOL-326	commit	1	8	0	0	0	4	3	0	0	0	0	0	
+601ed2d8	2026-08-18T11:41:56Z	steady running	TOOL-326	commit	1	1	0	0	0	0	1	0	0	0	0	0	
+ab3da630	2026-08-18T11:42:45Z	steady running	TOOL-326	commit	1	1	0	0	0	0	1	0	0	0	0	0	
+b43e19d8	2026-08-18T11:47:45Z	steady running	TOOL-509	commit	2	2	0	0	0	1	1	0	0	1	0	0	
+383c03a7	2026-08-18T12:27:38Z	steady running	TOOL-425	commit	2	5	0	0	0	2	1	0	0	0	0	0	
+e199c16a	2026-08-18T12:57:49Z	steady running	TOOL-453	commit	2	6	0	0	0	2	2	0	0	0	1	1	
+2cd514f3	2026-08-18T13:03:02Z	steady running	TOOL-427	commit	2	7	1	0	0	2	2	0	0	0	0	0	crate/src/kernel/topo/carrier.rs
+f35e2969	2026-08-18T13:08:19Z	steady running	TOOL-439	commit	2	9	1	0	0	3	3	0	0	0	0	0	crate/src/persist/file.rs
+018b1764	2026-08-18T13:08:56Z	steady running	TOOL-439	commit	2	1	0	0	0	0	1	0	0	0	0	0	
+6f6d443a	2026-08-18T13:12:33Z	steady running	TOOL-455	commit	4	12	2	1	0	3	3	0	0	0	1	1	crate/src/command/tools/mod.rs; crate/src/command/tools/properties.rs; src/lib/aurora/state.svelte.ts
+72dfd31b	2026-08-18T13:42:17Z	steady running	TOOL-466	commit	1	6	1	0	0	2	2	0	0	0	0	0	crate/src/geometry/objects.rs
+5f6c4cc6	2026-08-18T13:50:52Z	steady running	TOOL-418	commit	1	5	0	0	0	2	2	0	0	0	0	0	
+8d39ef0f	2026-08-18T14:11:34Z	steady running	TOOL-448	commit	5	11	0	0	0	4	2	0	0	0	0	0	
+743c1c7b	2026-08-18T14:40:27Z	steady running	TOOL-412	commit	4	14	0	0	0	2	3	0	0	0	0	0	
+d306aca5	2026-08-18T14:40:56Z	steady running	TOOL-412	commit	4	1	0	0	0	0	1	0	0	0	0	0	
+c50b1fad	2026-08-18T14:46:54Z	steady running	TOOL-414	commit	3	12	0	0	0	4	5	0	0	0	0	0	
+3c6f0e1d	2026-08-18T15:04:06Z	steady running	TOOL-512	commit	1	2	0	0	0	1	1	0	0	0	0	0	
+47705e27	2026-08-18T17:40:25Z	steady running	TOOL-334	commit	2	8	1	0	0	3	3	0	0	0	0	0	crate/examples/perf/heightfield.rs
+006d525e	2026-08-18T19:33:49Z	steady running	TOOL-514	commit	1	2	0	0	0	1	1	0	0	0	0	0	
+d7b103f0	2026-08-18T19:35:45Z	steady running	TOOL-514	commit	1	2	0	0	0	1	1	0	0	0	0	0	
+d77b97ea	2026-08-19T09:29:13Z	steady running	TOOL-515	commit	3	4	0	0	0	2	1	0	0	0	0	0	
+80ba3f4a	2026-08-19T09:38:06Z	steady running	TOOL-516	commit	2	4	0	0	0	1	1	0	0	0	0	0	
+d2deb8ff	2026-08-19T09:38:30Z	steady running	TOOL-515	commit	3	1	0	0	0	1	0	0	0	0	0	0	
+cc70980f	2026-08-19T10:01:31Z	steady running	TOOL-518	commit	2	9	0	0	0	4	3	0	0	0	0	0	
+965010b8	2026-08-19T20:16:31Z	steady running	TOOL-464	commit	2	5	0	0	0	2	2	0	0	0	0	0	
+e8b06c7f	2026-08-19T21:06:21Z	steady running	TOOL-440	commit	2	10	0	0	0	4	4	0	0	0	0	0	
+2343c9bb	2026-08-19T21:09:51Z	steady running	TOOL-503	commit	2	9	3	0	0	2	2	0	0	0	0	0	crate/src/kernel/topo/store.rs; crate/src/model/document.rs; crate/src/model/store.rs
+e0324546	2026-08-19T21:11:34Z	steady running	TOOL-449	commit	7	17	0	0	0	7	3	0	0	0	0	0	

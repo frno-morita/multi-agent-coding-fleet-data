@@ -1,0 +1,1 @@
+{"schema":1,"outcome":"completed","refusal":null,"linesRun":3,"committed":0,"refused":0,"lines":[{"line":1,"input":"Distance","result":"started"},{"line":1,"input":"0,0,0","result":"answered"},{"line":1,"input":"3,4,12","result":"answered; Distance: 13 m, dx: 3 m, dy: 4 m, dz: 12 m"}]}

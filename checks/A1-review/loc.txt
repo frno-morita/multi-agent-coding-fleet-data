@@ -1,0 +1,17 @@
+## 2026-12-03T06:07:51Z bash A1-review/loc.sh
+crate/src rs:          145047
+crate-service/src:       6150
+crate-wasm/src rs:      16003
+crate-wasm wgsl:         1075
+src svelte+ts:           9787
+web test files:             0
+lib.rs
+renderer.rs
+scene.rs
+shaders
+wasm_api
+31:#[cfg(target_arch = "wasm32")]
+33:#[cfg(target_arch = "wasm32")]
+36:#[cfg(target_arch = "wasm32")]
+39:#[cfg(target_arch = "wasm32")]
+## exit 0

@@ -1,0 +1,20 @@
+<!doctype html>
+<html><body><pre id="o">pending</pre>
+<script>
+// A4 probe: does this Chrome, run headless, hand out a WebGPU adapter+device?
+(async () => {
+  const o = document.getElementById("o");
+  try {
+    if (!("gpu" in navigator)) { o.textContent = "RESULT no navigator.gpu"; return; }
+    const a = await navigator.gpu.requestAdapter();
+    if (!a) { o.textContent = "RESULT adapter null"; return; }
+    const i = a.info || {};
+    let s = "RESULT adapter ok vendor=" + i.vendor + " arch=" + i.architecture +
+            " desc=" + i.description + " fallback=" + (a.isFallbackAdapter === true) +
+            " maxTex2D=" + a.limits.maxTextureDimension2D;
+    const d = await a.requestDevice();
+    s += " device ok";
+    o.textContent = s;
+  } catch (e) { o.textContent = "RESULT error " + e; }
+})();
+</script></body></html>

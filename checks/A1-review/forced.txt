@@ -1,0 +1,9 @@
+## 2026-12-03T06:07:51Z bash A1-review/forced.sh
+markers:      529
+forced:        27
+  20 forced_failure: PLAN.md citations -- an anchor no longer resolves, or a live section has gone back to citing a line number (D24)
+   2 forced_failure: clippy (pnpm lint:core)
+   2 forced_failure: none
+   2 forced_failure: task_selftest.sh -- the coordination suite is red
+   1 forced_failure: tests (pnpm test:core)
+## exit 0

@@ -1,0 +1,16 @@
+# A4 probe: a typed session replayed headlessly through aurora-service run
+# (the same Session + ToolRunner the browser seat drives).
+# Massing box, 4 x 3 x 3 m
+Box 0,0,0 4,3,0 3
+# A wall run: 0.3 m thick, 2.8 m high, three segments, Enter ends it
+Wall Width=0.3 Height=2.8 10,0 18,0 18,6 10,6 ""
+# 2D curves
+Rectangle 0,10 5,14
+Circle 10,12 2
+Polyline 20,10 25,10 25,14 ""
+Line 0,20 10,20
+# Move the construction plane up 3 m and put a box there
+CPlane Elevation 3
+Box 0,0,0 2,2,0 1
+# A read-only query
+Distance 0,0 3,4

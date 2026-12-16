@@ -1,0 +1,23 @@
+## 2026-12-03T06:07:51Z python3 -I A2-review/membership.py A2/out 1000 300 0.005  (control: oracle shifted 5 mm)
+cases 300  points tested 288455  mismatches 424  max |V_stl-V_closed|/V 1.2e-05
+MISMATCH case 0: 1 points
+MISMATCH case 1: 3 points
+MISMATCH case 2: 1 points
+MISMATCH case 3: 1 points
+MISMATCH case 4: 5 points
+MISMATCH case 5: 1 points
+MISMATCH case 7: 2 points
+MISMATCH case 8: 2 points
+MISMATCH case 11: 1 points
+MISMATCH case 12: 4 points
+MISMATCH case 15: 1 points
+MISMATCH case 17: 3 points
+MISMATCH case 19: 2 points
+MISMATCH case 20: 3 points
+MISMATCH case 22: 2 points
+MISMATCH case 23: 1 points
+MISMATCH case 24: 3 points
+MISMATCH case 26: 1 points
+MISMATCH case 27: 2 points
+MISMATCH case 31: 3 points
+## exit 1

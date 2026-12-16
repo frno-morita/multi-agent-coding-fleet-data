@@ -1,0 +1,22 @@
+tests timed: 2183  sum of per-test exec_time s: 54.8
+suite: {'type': 'suite', 'event': 'ok', 'passed': 2183, 'failed': 0, 'ignored': 3, 'measured': 0, 'filtered_out': 0, 'exec_time': 23.347258917}
+tests >= 0.1s: 18
+tests >= 1s: 9
+tests >= 5s: 2
+tests >= 10s: 1
+top 15:
+   23.29  ok  geometry::draw::tests::the_admission_guard_refuses_only_a_grid_that_is_the_heap
+    8.14  ok  geometry::draw::tests::a_drain_never_exceeds_its_byte_quantum
+    4.33  ok  geometry::draw::tests::a_heavy_adopt_queues_and_the_drains_land_it
+    3.77  ok  geometry::draw::tests::a_restride_overlap_stays_under_the_ceiling
+    3.52  ok  geometry::draw::tests::a_held_over_stride_keeps_drawing_the_previous_mesh
+    3.33  ok  geometry::draw::tests::a_held_over_stride_does_not_refire_while_queued
+    1.69  ok  persist::dump::tests::nothing_a_dump_is_handed_can_panic_it
+    1.65  ok  persist::dump::tests::no_mutation_of_a_payload_can_panic_the_dump
+    1.11  ok  persist::tests::no_mutation_of_a_payload_can_panic_its_codec
+    0.57  ok  pick::tests::a_strided_pick_hit_is_within_the_exposed_bound
+    0.31  ok  pick::tests::a_strided_grid_pick_mesh_covers_every_kept_cell
+    0.29  ok  snap::tests::the_broad_phase_cannot_change_the_chosen_hit
+    0.28  ok  geometry::draw::tests::the_hysteresis_suppresses_oscillation_on_a_camera_ping_pong
+    0.26  ok  persist::tests::no_single_bit_of_damage_can_panic_a_decode
+    0.17  ok  snap::tests::the_remembered_box_cannot_change_the_chosen_hit

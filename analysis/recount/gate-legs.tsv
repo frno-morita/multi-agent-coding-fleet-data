@@ -1,0 +1,50 @@
+context	order	leg	command	runs_when	blocking	skip_or_cache_path	benchmark	evidence
+done-gate	1	citations	"""$citations"""	always (stops at the first red leg)	blocking	-	no	scripts/task.sh:5082-5111 (cmd :5090); AGENTS.md:488 says 'always — plus your own `PLAN.d/<id>.md` anchors'
+done-gate	2	tests	"cargo test --manifest-path ""$manifest"" --workspace"	always (stops at the first red leg)	blocking	-	no	scripts/task.sh:5112-5131 (cmd :4896); AGENTS.md:489 says 'always (`cargo test`)'
+done-gate	3	clippy	"cargo clippy --manifest-path ""$manifest"" --workspace --all-targets -- -D warnings"	always (stops at the first red leg)	blocking	-	no	scripts/task.sh:5132-5139 (cmd :5133); AGENTS.md:490 says 'always (host, `-D warnings`)'
+done-gate	4	fmt	"cargo fmt --manifest-path ""$manifest"" --all --check"	always (stops at the first red leg)	blocking	-	no	scripts/task.sh:5140-5180 (cmd :5145); AGENTS.md:491 says 'always (`cargo fmt --check`)'
+done-gate	5	wasm	"cargo clippy --manifest-path ""$manifest"" --workspace --target wasm32-unknown-unknown -- -D warnings"	always (stops at the first red leg)	blocking	prints SKIPPED and continues (does not refuse) at task.sh:5183,5185	no	scripts/task.sh:5181-5205 (cmd :5187); AGENTS.md:492 says 'always (`clippy --target wasm32-unknown-unknown`); a missing target is a hard refusal, never a skip'
+done-gate	6	shellcheck	"shellcheck ""${sc_list[@]}"""	only when the row's declared files: include a .sh (owned_shell_scripts); scripts/task_selftest.sh is then always added to the list	blocking	may pass from the green cache without running, task.sh:5251	no	scripts/task.sh:5206-5263 (cmd :5254); AGENTS.md:493 says '**when your row owns any `.sh`** — and it always includes `scripts/task_selftest.sh`, *even when your row does not declare it*'
+done-gate	7	selftest	"""$selftest"""	only when the row's declared files: include a .sh (owned_shell_scripts); same trigger as shellcheck	blocking	may pass from the green cache without running, task.sh:5285	no	scripts/task.sh:5264-5322 (cmd :5300); AGENTS.md:494 says 'same trigger: your row owns a shell script'
+done-gate	8	web	pnpm build:wasm:dev && pnpm typecheck	only when the row's declared files: include .svelte/.ts/tsconfig (row_owns_web_input)	blocking	-	no	scripts/task.sh:5323-5356 (cmd :5338); AGENTS.md:495 says 'when your row owns `.svelte` / `.ts` / `tsconfig` — builds `pkg/` first, then `svelte-check`'
+done-gate	-	(count)		8 legs; 5 unconditional (citations, tests, clippy, fmt, wasm), 3 triggered by the row's declared files		can SKIP without refusing: wasm	no benchmark leg	scripts/task.sh:5048-5356 run_verification()
+agents-md-claim	-	(count)		AGENTS.md: eight legs			no	AGENTS.md:483: **`done` runs eight legs, not four**, and the ones nobody expects are the ones
+agents-md-claim	-	tests		host cargo test ~1 s			no	AGENTS.md:400: `cargo test` running on the host in ~1s without building the GPU stack.
+agents-md-claim	-	tests		first gate cold build ~20 s, ~2 s after			no	AGENTS.md:41: the FIRST gate pays a one-time cold build (~20 s measured; ~2 s after,
+agents-md-claim	-	(count)		rows that own shell/web files take minutes			no	AGENTS.md:497: The last three are why a row that touches no Rust at all still takes minutes,
+pnpm-script	-	check:core	cargo test -q --manifest-path Cargo.toml --workspace && cargo clippy -q --manifest-path Cargo.toml --workspace --all-targets -- -D warnings && cargo fmt --manif	manual	-		no	package.json:16
+pnpm-script	-	lint:core	cargo clippy --manifest-path Cargo.toml --workspace --all-targets -- -D warnings && cargo fmt --manifest-path Cargo.toml --all --check	manual / CI	-		no	package.json:23; run by CI
+pnpm-script	-	perf:core	cargo run --release --manifest-path Cargo.toml -p aurora-kernel --example perf-heightfield && cargo run --release --manifest-path Cargo.toml -p aurora-kernel --	manual	-		yes	package.json:17
+pnpm-script	-	perf:core:baseline	cargo run --release --manifest-path Cargo.toml -p aurora-kernel --example perf-baseline -- --write-baseline	manual	-		yes	package.json:19
+pnpm-script	-	perf:core:check	cargo run --release --manifest-path Cargo.toml -p aurora-kernel --example perf-baseline -- --check	manual / CI	-		yes	package.json:18; run by CI
+pnpm-script	-	perf:core:history	cargo run --release --manifest-path Cargo.toml -p aurora-kernel --example perf-history	manual	-		yes	package.json:20
+pnpm-script	-	perf:web	pnpm run build:wasm:dev && vite --open /perf.html	manual	-		yes	package.json:21
+pnpm-script	-	perf:web:check	./scripts/check_web_perf_baseline.sh	manual / CI	-		yes	package.json:22; run by CI
+pnpm-script	-	test:core	cargo test --manifest-path Cargo.toml --workspace	manual / CI	-		no	package.json:14; run by CI
+pnpm-script	-	test:core:quiet	"tmp=$(mktemp ""${TMPDIR:-/tmp}/aurora-test.XXXXXX"") && (./scripts/task.sh cargo-test -- -q --manifest-path Cargo.toml --workspace 2>&1; echo $? >""$tmp.rc"") | tee"	manual	-		no	package.json:15
+pnpm-script	-	typecheck	./scripts/check_typecheck_staleness.sh && svelte-check --tsconfig ./tsconfig.app.json	manual / CI	-		no	package.json:24; run by CI
+pnpm-script	-	verify:supply-chain	./scripts/check_supply_chain.sh	manual / CI	-		no	package.json:13; run by CI
+ci	-	(trigger)	push: branches: [main] pull_request: workflow_dispatch:	on these events (GitHub Actions)			no	.github/workflows/ci.yml:21
+ci	supply-chain.1	(setup) corepack enable	corepack enable	every CI run	setup	-	no	.github/workflows/ci.yml:63 (job 'supply-chain' at :50)
+ci	supply-chain.2	pnpm verify:supply-chain	pnpm verify:supply-chain	every CI run	blocking for CI	-	no	.github/workflows/ci.yml:65 (job 'supply-chain' at :50)
+ci	core.1	(setup) Rust toolchain	rustup component add clippy rustfmt ; rustup target add wasm32-unknown-unknown ; rustc --version ; cargo --version	every CI run	setup	-	no	.github/workflows/ci.yml:79 (job 'core' at :73)
+ci	core.2	(setup) corepack enable	corepack enable	every CI run	setup	-	no	.github/workflows/ci.yml:101 (job 'core' at :73)
+ci	core.3	pnpm test:core	pnpm test:core	every CI run	blocking for CI	-	no	.github/workflows/ci.yml:103 (job 'core' at :73)
+ci	core.4	pnpm lint:core	pnpm lint:core	every CI run	blocking for CI	-	no	.github/workflows/ci.yml:105 (job 'core' at :73)
+ci	core.5	cargo clippy (wasm32)	cargo clippy --manifest-path Cargo.toml --workspace --target wasm32-unknown-unknown -- -D warnings	every CI run	blocking for CI	-	no	.github/workflows/ci.yml:121 (job 'core' at :73)
+ci	perf.1	(setup) corepack enable	corepack enable	every CI run	setup	-	no	.github/workflows/ci.yml:165 (job 'perf' at :142)
+ci	perf.2	pnpm perf:core:check	pnpm perf:core:check	every CI run	advisory (continue-on-error)	-	yes	.github/workflows/ci.yml:167 (job 'perf' at :142)
+ci	web.1	(setup) Rust toolchain (wasm32)	rustup target add wasm32-unknown-unknown	every CI run (after job supply-chain)	setup	-	no	.github/workflows/ci.yml:178 (job 'web' at :169)
+ci	web.2	(setup) Install wasm-pack if it is not cached	command -v wasm-pack || cargo install wasm-pack --locked	every CI run (after job supply-chain)	setup	-	no	.github/workflows/ci.yml:192 (job 'web' at :169)
+ci	web.3	(setup) corepack enable	corepack enable	every CI run (after job supply-chain)	setup	-	no	.github/workflows/ci.yml:203 (job 'web' at :169)
+ci	web.4	(setup) pnpm install --frozen-lockfile	pnpm install --frozen-lockfile	every CI run (after job supply-chain)	setup	-	no	.github/workflows/ci.yml:205 (job 'web' at :169)
+ci	web.5	Build the WASM package (typecheck needs pkg/*.d.ts)	pnpm build:wasm:dev	every CI run (after job supply-chain)	blocking for CI	-	no	.github/workflows/ci.yml:213 (job 'web' at :169)
+ci	web.6	pnpm typecheck	pnpm typecheck	every CI run (after job supply-chain)	blocking for CI	-	no	.github/workflows/ci.yml:216 (job 'web' at :169)
+ci	scripts.1	shellcheck	if ! command -v shellcheck >/dev/null 2>&1; then sudo apt-get update && sudo apt-get install -y shellcheck ; fi ; shellcheck --version ; shellcheck scripts/*.sh	every CI run	blocking for CI	-	no	.github/workflows/ci.yml:227 (job 'scripts' at :218)
+ci	scripts.2	(setup) Rust toolchain	rustup component add clippy rustfmt ; rustup target add wasm32-unknown-unknown	every CI run	setup	-	no	.github/workflows/ci.yml:235 (job 'scripts' at :218)
+ci	scripts.3	task.sh selftest	./scripts/task_selftest.sh	every CI run	blocking for CI	-	no	.github/workflows/ci.yml:254 (job 'scripts' at :218)
+ci	scripts.4	task graph and idea queue lint	./scripts/task.sh lint	every CI run	blocking for CI	-	no	.github/workflows/ci.yml:263 (job 'scripts' at :218)
+ci	scripts.5	PLAN.md citation checker selftest	./scripts/check_citations.sh --selftest	every CI run	blocking for CI	-	no	.github/workflows/ci.yml:276 (job 'scripts' at :218)
+ci	scripts.6	PLAN.md citations resolve	./scripts/check_citations.sh	every CI run	blocking for CI	-	no	.github/workflows/ci.yml:279 (job 'scripts' at :218)
+ci	scripts.7	Web perf baseline (advisory)	pnpm perf:web:check	every CI run	advisory (continue-on-error)	-	yes	.github/workflows/ci.yml:288 (job 'scripts' at :218)
+ci	-	(count)		13 checking steps in 5 jobs; 2 advisory (pnpm perf:core:check, Web perf baseline (advisory))		golden/parity steps: 0	benchmark steps: 2, all advisory	.github/workflows/ci.yml (whether GitHub Actions actually ran during the study is not recorded in the repository)

@@ -1,0 +1,507 @@
+{
+ "stl": {
+  "bytes": 4884,
+  "triangles": 96,
+  "size_ok": true,
+  "header": "Aurora binary STL - model space, Z-up, 1 unit = 1 metre",
+  "signed_volume_m3": 95.96703,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "misoriented_edges": 0,
+  "facet_normals_disagreeing_with_winding": 0
+ },
+ "obj": {
+  "vertices": 192,
+  "objects": {
+   "Party wall": {
+    "triangles": 12,
+    "volume_m3": 3.240000186,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "misoriented_edges": 0,
+    "bbox": [
+     [
+      0.0,
+      -0.0,
+      -0.0
+     ],
+     [
+      4.0,
+      0.3,
+      2.7
+     ]
+    ]
+   },
+   "Opening-1": {
+    "triangles": 12,
+    "volume_m3": 0.566999982,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "misoriented_edges": 0,
+    "bbox": [
+     [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     [
+      0.9,
+      0.3,
+      2.1
+     ]
+    ]
+   },
+   "Generic-3": {
+    "triangles": 12,
+    "volume_m3": 36.0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "misoriented_edges": 0,
+    "bbox": [
+     [
+      20.0,
+      0.0,
+      0.0
+     ],
+     [
+      24.0,
+      3.0,
+      3.0
+     ]
+    ]
+   },
+   "Wall-4": {
+    "triangles": 12,
+    "volume_m3": 6.720000153,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "misoriented_edges": 0,
+    "bbox": [
+     [
+      30.0,
+      -0.15,
+      0.0
+     ],
+     [
+      38.0,
+      0.15,
+      2.8
+     ]
+    ]
+   },
+   "Wall-5": {
+    "triangles": 12,
+    "volume_m3": 3.360000076,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "misoriented_edges": 0,
+    "bbox": [
+     [
+      37.85,
+      0.0,
+      0.0
+     ],
+     [
+      38.15,
+      4.0,
+      2.8
+     ]
+    ]
+   },
+   "Wall-6": {
+    "triangles": 12,
+    "volume_m3": 6.720000153,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "misoriented_edges": 0,
+    "bbox": [
+     [
+      30.0,
+      3.85,
+      0.0
+     ],
+     [
+      38.0,
+      4.15,
+      2.8
+     ]
+    ]
+   },
+   "Wall-7": {
+    "triangles": 12,
+    "volume_m3": 3.360000076,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "misoriented_edges": 0,
+    "bbox": [
+     [
+      29.85,
+      0.0,
+      0.0
+     ],
+     [
+      30.15,
+      4.0,
+      2.8
+     ]
+    ]
+   },
+   "Generic-8": {
+    "triangles": 12,
+    "volume_m3": 36.0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "misoriented_edges": 0,
+    "bbox": [
+     [
+      60.0,
+      0.0,
+      0.0
+     ],
+     [
+      64.0,
+      3.0,
+      3.0
+     ]
+    ]
+   }
+  }
+ },
+ "glb": {
+  "magic_ok": true,
+  "version": 2,
+  "length_ok": true,
+  "json_chunk_aligned": true,
+  "bin_chunk_aligned": true,
+  "asset": {
+   "version": "2.0",
+   "generator": "Aurora - Z-up model in a Y-up root node; positions are f32 metres local to each node"
+  },
+  "nodes": 9,
+  "meshes": 8,
+  "accessors": 24,
+  "materials": 1,
+  "problems": [],
+  "total_volume_m3": 95.967001,
+  "mesh_volumes": {
+   "Party wall": 3.24,
+   "Opening-1": 0.567,
+   "Generic-3": 36.0,
+   "Wall-4": 6.72,
+   "Wall-5": 3.36,
+   "Wall-6": 6.72,
+   "Wall-7": 3.36,
+   "Generic-8": 36.0
+  },
+  "root_rotation": [
+   -0.7071067811865476,
+   0.0,
+   0.0,
+   0.7071067811865476
+  ],
+  "extras_example": {
+   "aurora_element": "0/0",
+   "aurora_class": "Wall",
+   "aurora_ifc_type": "IfcWall",
+   "aurora_level": "Ground Floor",
+   "aurora_level_elevation": 0.0,
+   "aurora_property_sets": [
+    {
+     "name": "Pset_WallCommon",
+     "properties": {
+      "GrossArea": 10.8,
+      "IsExternal": true,
+      "LayerCount": -3.0,
+      "LoadBearing": false,
+      "NetVolume": 3.24,
+      "Reference": "W-01",
+      "ThermalTransmittance": 0.18,
+      "Width": 0.3
+     }
+    },
+    {
+     "name": "Pset_WallCommon",
+     "properties": {}
+    }
+   ]
+  }
+ },
+ "ifc": {
+  "header_file_schema": "IFC4",
+  "header_description": "ViewDefinition [ReferenceView_V1.2]",
+  "header_file_name": "'','',(''),(''),'Aurora','Aurora',''",
+  "instances": 209,
+  "census": {
+   "IFCAXIS2PLACEMENT3D": 14,
+   "IFCBUILDING": 1,
+   "IFCBUILDINGELEMENTPROXY": 2,
+   "IFCBUILDINGSTOREY": 2,
+   "IFCCARTESIANPOINT": 14,
+   "IFCCARTESIANPOINTLIST3D": 8,
+   "IFCCOLOURRGB": 1,
+   "IFCDIRECTION": 2,
+   "IFCELEMENTQUANTITY": 8,
+   "IFCGEOMETRICREPRESENTATIONCONTEXT": 1,
+   "IFCINDEXEDPOLYGONALFACE": 48,
+   "IFCLOCALPLACEMENT": 13,
+   "IFCMAPCONVERSION": 1,
+   "IFCOPENINGELEMENT": 1,
+   "IFCPOLYGONALFACESET": 8,
+   "IFCPRESENTATIONLAYERASSIGNMENT": 3,
+   "IFCPRODUCTDEFINITIONSHAPE": 8,
+   "IFCPROJECT": 1,
+   "IFCPROJECTEDCRS": 1,
+   "IFCPROPERTYSET": 1,
+   "IFCPROPERTYSINGLEVALUE": 8,
+   "IFCQUANTITYAREA": 18,
+   "IFCQUANTITYVOLUME": 8,
+   "IFCRELAGGREGATES": 3,
+   "IFCRELCONTAINEDINSPATIALSTRUCTURE": 2,
+   "IFCRELDEFINESBYPROPERTIES": 9,
+   "IFCRELVOIDSELEMENT": 1,
+   "IFCSHAPEREPRESENTATION": 8,
+   "IFCSITE": 1,
+   "IFCSIUNIT": 3,
+   "IFCSLAB": 1,
+   "IFCSTYLEDITEM": 1,
+   "IFCSURFACESTYLE": 1,
+   "IFCSURFACESTYLERENDERING": 1,
+   "IFCUNITASSIGNMENT": 1,
+   "IFCWALL": 5
+  },
+  "dangling_refs": 0,
+  "forward_refs": 0,
+  "globalids": 38,
+  "globalids_unique": true,
+  "globalids_syntax_ok": true,
+  "elementquantity_attribute_layout": {
+   "slot5(MethodOfMeasurement)='list'; slot6(Quantities)='$'": 8
+  },
+  "quantity_value_encoding": {
+   "typed IFCVOLUMEMEASURE": 8,
+   "typed IFCAREAMEASURE": 18
+  },
+  "products": {
+   "#46": {
+    "class": "IFCWALL",
+    "name": "Party wall",
+    "qto": {
+     "NetVolume": 3.24,
+     "NetFootprintArea": 1.2,
+     "GrossSideArea": 12.81,
+     "NetSideArea": 10.92
+    },
+    "facesets_volume_m3": 3.24,
+    "world_bbox": [
+     [
+      0.580051,
+      -4.329145,
+      0.75
+     ],
+     [
+      2.569045,
+      -0.007424,
+      5.580224
+     ]
+    ]
+   },
+   "#76": {
+    "class": "IFCOPENINGELEMENT",
+    "name": "",
+    "qto": {
+     "Volume": 0.5670000000000001,
+     "Area": 0.27
+    },
+    "facesets_volume_m3": 0.567,
+    "world_bbox": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.9,
+      0.3,
+      2.1
+     ]
+    ]
+   },
+   "#84": {
+    "class": "IFCSLAB",
+    "name": "$",
+    "qto": {}
+   },
+   "#98": {
+    "class": "IFCBUILDINGELEMENTPROXY",
+    "name": "$",
+    "qto": {
+     "NetVolume": 36.0,
+     "GrossFootprintArea": 12.0
+    },
+    "facesets_volume_m3": 36.0,
+    "world_bbox": [
+     [
+      20.0,
+      0.0,
+      0.0
+     ],
+     [
+      24.0,
+      3.0,
+      3.0
+     ]
+    ]
+   },
+   "#116": {
+    "class": "IFCWALL",
+    "name": "$",
+    "qto": {
+     "NetVolume": 6.72,
+     "NetFootprintArea": 2.4,
+     "GrossSideArea": 25.64,
+     "NetSideArea": 25.64
+    },
+    "facesets_volume_m3": 6.72,
+    "world_bbox": [
+     [
+      30.0,
+      -0.15,
+      0.0
+     ],
+     [
+      38.0,
+      0.15,
+      2.8
+     ]
+    ]
+   },
+   "#136": {
+    "class": "IFCWALL",
+    "name": "$",
+    "qto": {
+     "NetVolume": 3.359999999999968,
+     "NetFootprintArea": 1.1999999999999886,
+     "GrossSideArea": 13.23999999999998,
+     "NetSideArea": 13.23999999999998
+    },
+    "facesets_volume_m3": 3.36,
+    "world_bbox": [
+     [
+      37.85,
+      0.0,
+      0.0
+     ],
+     [
+      38.15,
+      4.0,
+      2.8
+     ]
+    ]
+   },
+   "#156": {
+    "class": "IFCWALL",
+    "name": "$",
+    "qto": {
+     "NetVolume": 6.720000000000006,
+     "NetFootprintArea": 2.400000000000002,
+     "GrossSideArea": 25.640000000000008,
+     "NetSideArea": 25.640000000000008
+    },
+    "facesets_volume_m3": 6.72,
+    "world_bbox": [
+     [
+      30.0,
+      3.85,
+      0.0
+     ],
+     [
+      38.0,
+      4.15,
+      2.8
+     ]
+    ]
+   },
+   "#176": {
+    "class": "IFCWALL",
+    "name": "$",
+    "qto": {
+     "NetVolume": 3.359999999999968,
+     "NetFootprintArea": 1.1999999999999886,
+     "GrossSideArea": 13.23999999999998,
+     "NetSideArea": 13.23999999999998
+    },
+    "facesets_volume_m3": 3.36,
+    "world_bbox": [
+     [
+      29.85,
+      0.0,
+      0.0
+     ],
+     [
+      30.15,
+      4.0,
+      2.8
+     ]
+    ]
+   },
+   "#196": {
+    "class": "IFCBUILDINGELEMENTPROXY",
+    "name": "$",
+    "qto": {
+     "NetVolume": 36.0,
+     "GrossFootprintArea": 12.0
+    },
+    "facesets_volume_m3": 36.0,
+    "world_bbox": [
+     [
+      60.0,
+      0.0,
+      -3.2
+     ],
+     [
+      64.0,
+      3.0,
+      -0.2
+     ]
+    ]
+   }
+  },
+  "map_conversion": [
+   512345.678,
+   6179876.543,
+   42.5,
+   3.0,
+   4.0,
+   0.9996
+  ]
+ },
+ "dxf": {
+  "pairs": 618,
+  "odd_line_count": false,
+  "acadver": "AC1015",
+  "insunits": "6",
+  "handseed": "111",
+  "entity_census": {
+   "LWPOLYLINE": 12
+  },
+  "handles": 40,
+  "handles_unique": true,
+  "layers_defined": [
+   "0",
+   "Curves",
+   "Ground Floor",
+   "Level 2",
+   "Unassigned"
+  ],
+  "layers_used": [
+   "Curves",
+   "Ground Floor",
+   "Level 2",
+   "Unassigned"
+  ],
+  "all_used_layers_defined": true,
+  "lwpolyline_90_matches_vertices": true,
+  "max_abs_z": 0.0,
+  "ends_with_eof": true
+ }
+}

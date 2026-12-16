@@ -1,0 +1,102 @@
+id	bucket	coder	date	date_source	date_committed	commit	cites_measurement	user_directed	cites_earlier_decision	chars	decision
+D1	P	coder1	2026-08-05	first commit	2026-08-05	986c4baf	0	0	0	96	Command framework and tool state machines in Rust, pure and host-testable
+D2	P	coder1	2026-08-05	first commit	2026-08-05	986c4baf	0	0	0	90	Phase 0 foundations fully before features 1–5
+D3	P	coder1	2026-08-05	first commit	2026-08-05	986c4baf	0	0	0	18	Top-5 features as listed below, unchanged
+D4	P	coder1	2026-08-05	first commit	2026-08-05	986c4baf	0	0	0	125	SubD rejected as a substrate
+D5	P	coder1	2026-08-05	first commit	2026-08-05	986c4baf	0	0	0	86	Build our own B-rep kernel, mirroring truck-geotrait trait shapes
+D6	P	coder1	2026-08-05	first commit	2026-08-05	986c4baf	0	0	0	91	Semantic/BIM element model designed in from Phase 0
+D7	P	coder1	2026-08-05	first commit	2026-08-05	986c4baf	0	0	0	85	Kernel f64, renderer f32
+D8	P	coder1	2026-08-05	first commit	2026-08-05	986c4baf	0	0	0	193	Georeferencing is a first-class Document concern, not a render detail (resolves Q1)
+D9	P	coder1	2026-08-05	first commit	2026-08-05	986c4baf	0	0	0	155	Port geometry/extrude.rs's test invariants into the B-rep extrude, then delete the module (resolves Q2)
+D10	P	coder1	2026-08-05	first commit	2026-08-05	b85fc697	0	0	0	395	SETUP-2 lands EntityId as a working type with a frozen public API, not a todo!() stub; 0.6 therefore depends on SETUP-2 
+D11	CF	coder1	2026-08-05	first commit	2026-08-05	b85fc697	0	0	0	365	At 2–3 agents, manage shared-tree interference by *scheduling* (see the collision-risk table), not by isolating working 
+D12	P	coder1	2026-08-05	first commit	2026-08-05	b85fc697	0	0	0	748	When two designs both satisfy the invariants, take the one that will not need a breaking change later — and name the ext
+D13	CF	coder1	2026-08-06	self-declared	2026-08-06	fee776e9	1	0	0	1121	A RECUR-IDEAS pass triages the open queue in batch — unlimited reject and decide outcomes — but promotes at most one ide
+D14	CF	coder1	2026-08-06	first commit	2026-08-06	fee776e9	1	0	1	847	A RECUR-IDEAS pass does the cheap outcomes over the whole list first and its one promotion last, and a row may be left o
+D15	CF	coder1	2026-08-06	first commit	2026-08-06	fee776e9	0	0	1	704	decide rows exit via a fifth status, settled, and transcribing the user's answer is a cheap uncapped outcome — only an a
+D16	P	coder1	2026-08-06	first commit	2026-08-06	fee776e9	0	0	1	867	A CPlane derived from a planar face keeps the face's own u as its X axis, orthonormalised, and falls back to the arbitra
+D17	P	coder1	2026-08-06	first commit	2026-08-06	fee776e9	0	0	1	1092	EdgeUse.pcurve stays Option, and the winding check's (u, v) form lands in the same change that adds a second Surface var
+D18	CF	coder1	2026-08-06	self-declared	2026-08-06	80d53780	1	0	1	2237	Open questions are re-reported in every session's final message, unconditionally, with each question written out — and o
+D19	P	coder1	2026-08-06	first commit	2026-08-06	80d53780	0	0	1	881	geometry::extrude_polygon never gains a holes parameter: openings are the kernel Profile's job, and the module stays sch
+D20	P	coder1	2026-08-06	first commit	2026-08-06	80d53780	0	0	1	1330	The model gets no Layer entity: Element stays the sole owner of visibility, and a Rhino-style layer arrives later as a m
+D21	P	coder1	2026-08-06	first commit	2026-08-06	80d53780	0	0	1	1627	A topo/ test may not depend on kernel/ops, and the two prism builders are not duplicates: add_prism expresses shapes ext
+D22	O	coder1	2026-08-06	self-declared	2026-08-06	80d53780	1	1	0	2609	Every pnpm setting lives in pnpm-workspace.yaml in camelCase, the minimumReleaseAge floor is 3 days, and no agent may ru
+D23	CF	coder1	2026-08-06	self-declared	2026-08-06	80d53780	1	1	1	2628	done's gate is scoped to the finishing task's own files: the Rust legs always, plus a non-Rust leg only when the task ow
+D24	O	coder1	2026-08-06	self-declared	2026-08-06	80d53780	1	1	1	2520	PLAN.md cites code by file#anchor, never by line number, in every live section — and the four historical sections keep t
+D25	P	coder1	2026-08-06	self-declared	2026-08-06	5a1820bf	1	1	1	1614	Aurora is one product with two object kinds: a direct modeller (Rhino-like) whose objects are explicit geometry, and par
+D26	P	coder1	2026-08-06	self-declared	2026-08-06	5a1820bf	1	1	1	2564	Topological deletion is mark-and-sweep over roots: removing a solid deletes what is reachable from it *minus* what is re
+D27	P	coder1	2026-08-06	self-declared	2026-08-06	5a1820bf	0	1	1	2903	NameRole names an entity by a canonical *bounded* FaceSet, and a name's identity is defined over the generators it actua
+D28	CF	coder1	2026-08-06	self-declared	2026-08-06	5a1820bf	1	1	1	2052	Stay single-tree. At 1–3 agents, shared-tree interference is managed by scheduling (D11), and the trigger for revisiting
+D29	P	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	0	1	0	2027	A pure module never carries wasm_bindgen, not even behind cfg_attr. A type that must cross to JS keeps a plain Rust defi
+D30	P	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	1	3518	Invariant 2 has no exemption at the JS boundary: addExtrusion's footprint widens to f64, and the module-header paragraph
+D31	CF	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	1	2590	A row's files entry declares an intent to edit, not an exclusive reservation. A nearer row may co-declare a file that a 
+D32	CF	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	0	2457	The historical baseline moves out of PLAN.md into its own dated file, BASELINE.md, which a task row *can* own. PLAN.md i
+D33	CF	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	1	2528	A raised-by name identifies a SESSION, not an agent: AURORA_AGENT keeps the six-name vocabulary and gains a per-session 
+D34	CF	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	1	4093	An open idea may carry a CORRECTION without leaving the queue, and done is what finds the rows needing one: corrections 
+D35	CF	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	0	1	1	2476	The detached-worktree escape hatch becomes a scripts/task.sh subcommand, not a paragraph in AGENTS.md: a blocked agent v
+D36	CF	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	1	3383	The outcome column is an unbounded RECORD and the idea column is a capped SCANNABLE LINE. tasks.tsv's title is a record 
+D37	CF	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	1	2114	claim CHECKS the owner string it is handed rather than only echoing it, and the session id must be obtainable without su
+D38	P	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	1	1870	Session state — cplane and last_point — stays OUTSIDE the undo ring: undo restores the drawing, not the drawing context
+D39	P	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	1	2679	A #[cfg(test)] module inside a wasm32-gated module is compiled by NOTHING, so pure logic may not be tested from one. car
+D40	P	coder1	2026-08-07	self-declared	2026-08-08	0ade3f6b	1	1	1	2783	Pure logic does not live in a wasm32-gated module. A gated module holds only code that genuinely names the GPU or DOM st
+D41	CF	coder1	2026-08-08	first commit	2026-08-08	0ade3f6b	1	0	1	2703	Process overhead is capped (user-directed 2026-08-08): the idea bar rises to defect/blocker/requirement with a named fil
+D42	CF	coder1	2026-08-08	self-declared	2026-08-08	0ade3f6b	0	1	1	1354	The idea queue is archived and no standing triage task remains. .aurora/ideas.tsv restarts at the D41 bar holding only t
+D43	P	coder1	2026-08-08	self-declared	2026-08-08	520d61e1	0	1	1	754	An element's placement is RELATIVE to its level's frame: world pose = the level's frame (a translation by (0, 0, elevati
+D44	P	coder1	2026-08-08	self-declared	2026-08-08	520d61e1	1	1	1	881	The seed scene lives in Rust: pure data in crate/src/geometry/seed.rs, one exported seed() in wasm_api.rs, and both the 
+D45	CF	coder1	2026-08-08	self-declared	2026-08-08	520d61e1	0	1	1	1240	Every session commits its own work when its task completes: after done and the PLAN.md/SESSIONS.md updates, git add ONLY
+D46	P	coder1	2026-08-08	first commit	2026-08-08	520d61e1	0	0	1	912	No browser/pixel-level test exists and none is added until 1.3 lands. Accepted and recorded so it stops being re-filed; 
+D47	P	coder1	2026-08-08	self-declared	2026-08-08	f138a305	0	0	1	1542	The render chord budget is ChordBudget in kernel/tess.rs — a metric newtype, 1 mm by default, ceilinged at 16 384 chords
+D48	P	coder1	2026-08-08	self-declared	2026-08-08	ada2cc44	1	0	1	1937	A drawn curve is session-scoped drawing context, not a document object: it lives in a CurveStore owned by the tool runne
+D49	P	coder1	2026-08-08	self-declared	2026-08-08	f0c605e4	1	0	1	1913	A drawing tool authors its solid in MODEL coordinates, and Element::placement states where that authoring frame sits rel
+D50	P	coder1	2026-08-08	self-declared	2026-08-08	f0c605e4	1	0	1	1638	A swept footprint's ElementClass is read from its plan THICKNESS and LENGTH — 2A/P and P/2 - 2A/P — against the sweep: S
+D51	P	coder1	2026-08-08	self-declared	2026-08-08	f0c605e4	0	0	1	1975	A stored element colour is Element::color_override: non-premultiplied 8-bit RGBA whose components are sRGB-encoded with 
+D52	P	coder1	2026-08-08	self-declared	2026-08-08	2f7f822f	0	0	1	1600	A right click in the viewport is Enter, and only when the pointer did not travel past a click slop; a right DRAG still o
+D53	CF	coder1	2026-08-08	self-declared	2026-08-08	2f7f822f	1	0	1	2711	claim REFUSES an owner naming nobody — it does not warn — and session RECORDS what it mints in .aurora/session/<stem>, s
+D54	CF	coder1	2026-08-08	first commit	2026-08-08	d3fd4f46	1	0	1	1520	"Commits go by pathspec — git commit -m ""<id>: …"" -- <own files> — and git add leaves the recipe entirely: the commit tak"
+D55	CF	coder1	2026-08-08	self-declared	2026-08-08	d3fd4f46	1	1	1	1239	Ideas-queue triage passes run ONLY on a Fable-family model, and a pass may promote up to THREE rows, not one
+D56	CF	coder1	2026-08-08	self-declared	2026-08-08	b3bccc93	1	1	1	1651	D54 gains its one exception: a finishing session runs git add on exactly its own new .aurora/done/<id> marker, immediate
+D57	P	coder1	2026-08-08	self-declared	2026-08-08	b3bccc93	0	1	0	841	The selection set lives in session/app state, not in the Document
+D58	O	coder1	2026-08-08	self-declared	2026-08-08	b3bccc93	0	1	1	643	PERSISTENCE.md and opencode.json are tracked. What AGENTS.md cites as enforced must be in the repository, and a design r
+D59	CF	coder1	2026-08-09	first commit	2026-08-09	b89580c6	0	0	1	1903	Finishing commits go through a task.sh commit helper that refuses (or drops and reports — TOOL-55 decides and records wh
+D60	P	coder1	2026-08-09	self-declared	2026-08-10	401d0bf6	0	1	1	1554	The viewport gesture map is Rhino's: when Phase 2's marquee lands, an unmodified left-drag on empty space becomes window
+D61	P	coder1	2026-08-10	self-declared	2026-08-10	e9e49443	0	0	1	1271	Shift is the pan-and-extend modifier, never Rhino's held-Shift temporary Ortho: Shift+drag pans (modeFor, shipped), Shif
+D62	CF	coder1	2026-08-10	first commit	2026-08-10	d5216ab9	1	0	1	1074	The repo migrates to per-agent workspaces, remote-ref claims and branch landing, per MIGRATION.md — executed on the migr
+D63	CF	coder1	2026-08-10	first commit	2026-08-10	d5216ab9	0	0	0	654	The board remote on a single machine is a bare repository at ../aurora.git, registered as the remote board; origin stays
+D64	CF	coder1	2026-08-10	first commit	2026-08-10	d5216ab9	0	0	0	313	A landed task is rebased onto the integration branch and fast-forwarded — linear history, no per-task merge commits (Q2,
+D65	CF	coder1	2026-08-10	first commit	2026-08-10	d5216ab9	0	0	0	488	The landing agent itself re-runs the done gate on the POST-rebase result and lands with a compare-and-swap ref update; a
+D66	CF	coder1	2026-08-10	first commit	2026-08-10	d5216ab9	0	0	1	276	The files: overlap lint survives the migration unchanged (Q4)
+D67	CF	coder1	2026-08-10	first commit	2026-08-10	d5216ab9	0	0	0	344	Id allocation moves to ref-CAS creation on the board remote (refs/aurora/ids/<id>), and ids stay sequential and gapless 
+D68	CF	coder1	2026-08-10	first commit	2026-08-10	d5216ab9	0	0	1	947	SESSIONS.md is frozen as history; a session's write-up is ONE file under SESSIONS.d/, named <UTC stamp>-<session id>.md,
+D69	CF	coder1	2026-08-10	first commit	2026-08-10	ebad4fdd	1	0	1	1427	The two row queues are directories of one-row files: .aurora/tasks.d/<id>.tsv and .aurora/ideas.d/IDEA-<n>.tsv, filename
+D70	CF	coder1	2026-08-10	first commit	2026-08-10	ebad4fdd	0	0	1	1416	Board order is DERIVED, never hand-maintained: status/next sort not-done rows by transitive not-done dependents (most fi
+D71	CF	coder1	2026-08-10	first commit	2026-08-10	1d92c0c1	1	0	1	1623	PLAN.md's per-task briefs split into PLAN.d/<id>.md, one file per id (Stage A4 of MIGRATION.md): a brief is created by t
+D72	CF	coder1	2026-08-10	first commit	2026-08-10	1d92c0c1	0	0	1	859	Decision numbers are minted, never read off the log: task.sh mint decision allocates the next D<n> with the same mkdir p
+D73	CF	coder1	2026-08-10	first commit	2026-08-10	9e2b3012	1	0	1	1326	Stage C of MIGRATION.md: live coordination state moves to the ref database of the board remote. A claim is a create-only
+D74	CF	coder1	2026-08-10	first commit	2026-08-10	9e2b3012	1	0	1	843	session records every mint on the board too: refs/aurora/sessions/<session-id> (blob: session, stem, at), created beside
+D75	CF	coder1	2026-08-11	first commit	2026-08-11	822252b2	1	0	0	2886	Stage B of MIGRATION.md: every agent session works in its OWN git worktree. task.sh workspace <id> creates ../aurora-wor
+D76	CF	coder1	2026-08-11	first commit	2026-08-11	368674ed	1	0	1	3831	Session telemetry: every agent session cuts ONE row under .aurora/stats.d/<opencode-session-id>.tsv — key-value TSV deri
+D77	CF	coder1	2026-08-11	first commit	2026-08-11	1d036bbb	1	0	0	1688	Orchestration telemetry as board refs: every done-gate outcome and every land outcome pushes one small key-value blob to
+D78	CF	coder1	2026-08-11	first commit	2026-08-11	b7021ddb	1	0	1	1081	Stage D of MIGRATION.md is not built: the migration concludes at A+B+C (plus the T/U telemetry addenda), per §9.5's stop
+D79	CF	coder1	2026-08-11	first commit	2026-08-11	83f5e572	1	0	1	974	sccache adopted machine-locally (v0.17.0 via cargo install --locked), wired as rustc-wrapper in ~/.cargo/config.toml — u
+D80	P	coder1	2026-08-11	self-declared	2026-08-11	2f18af2e	1	0	1	1715	A tool learns what is selected through ToolContext::selected_curves: &[DrawnCurveId], handed over by ToolRunner::start v
+D81	P	coder1	2026-08-11	first commit	2026-08-11	5395b619	1	0	1	2832	The crate is a Cargo WORKSPACE: aurora-kernel (crate/, whose lib is still the aurora crate — pure) and aurora-wasm (crat
+D83	P	coder1	2026-08-12	self-declared	2026-08-12	e4216324	1	0	1	2258	The named-CPlane store is DERIVED from the levels, not stored: Document::named_frames() yields (&str, CPlane) for every 
+D84	P	coder1	2026-08-12	self-declared	2026-08-12	2e5210b0	1	0	1	2662	kernel::ops::subtract accepts the family where the tool meets the host ONLY through the interiors of the host's faces — 
+D85	P	coder1	2026-08-12	self-declared	2026-08-12	112a2b86	0	0	1	2301	A named frame that is not a level is a BTreeMap<String, CPlane> field on Document (store_frame / remove_stored_frame / s
+D86	P	coder1	2026-08-13	self-declared	2026-08-13	1ddb8f09	0	0	1	2379	FaceRole gains Boolean { operand_face: u32 } — a face born on the cut of a boolean is a THIRD derivation, neither a cap 
+D88	P	coder1	2026-08-13	first commit	2026-08-13	fb98681f	0	0	1	1921	An imported terrain Site is minted AUTHORED: F9d attaches the TOOL-137 heightfield solid through the existing public set
+D89	P	coder1	2026-08-14	self-declared	2026-08-14	bd3c06bc	0	0	1	2520	The GeoTIFF DEM backend defers its codec choice; the door stays reserved behind import_dem. No dependency lands now: the
+D90	CF	coder1	2026-08-14	self-declared	2026-08-15	162dc78d	1	0	1	1555	The agent seat is flat-rate: dollars are not a scarce resource in this repo's orchestration — user attention, wall-clock
+D91	P	coder1	2026-08-15	first commit	2026-08-15	162dc78d	0	0	1	848	The headless perf-capture harness is its OWN repository that depends on this one — playwright/puppeteer and the flaky he
+D92	P	coder1	2026-08-15	first commit	2026-08-15	162dc78d	0	0	1	588	cp aliases to Copy; CPlane takes cpl — the AutoCAD/Rhino muscle-memory reflex wins because it is the architect-standard 
+D93	P	coder1	2026-08-15	first commit	2026-08-15	162dc78d	0	0	1	488	e aliases to Delete — the Rhino/ACAD erase reflex is registered; the Delete command's name and the Delete-key route (App
+D94	P	coder1	2026-08-15	self-declared	2026-08-15	c78e87e8	0	0	1	1673	The chrome's terrain-import report crosses as the completed command's prompt message (state.svelte.ts's #settleTerrainNo
+D95	P	coder1	2026-08-16	first commit	2026-08-16	5311139f	1	0	1	881	"Aurora's named IFC4 Reference View consumer is BIMvision — the free, RV-focused Windows viewer; this is the ""real consum"
+D96	P	coder1	2026-08-16	first commit	2026-08-16	645b1804	0	0	1	1167	Paper space is a typed fourth frame, decided ahead of the first sheet row: PaperPoint (metres, f64) living in crate/src/
+D97	P	coder1	2026-08-14	self-declared	2026-08-16	62f2ad3f	0	0	1	670	Heightfield samples are absolute z, stated once at the type: elevation(i, j) IS the model-space z of its sample — never 
+D98	P	coder1	2026-08-16	first commit	2026-08-16	106995f2	0	0	1	993	The display-unit readout lives in the Viewport corner legend, beside grid 1 m / 10 m — not in the Toolbar
+D99	P	coder1	2026-08-16	first commit	2026-08-16	45a16808	1	0	1	4072	The wasm address-space contract is recorded in three columns and the answer today is the first: wasm32-only ships; dual-
+D100	P	coder1	2026-08-17	first commit	2026-08-17	b85eca55	1	0	1	2108	Topology-resident heightfields are origin-anchored — grid origin x/y (0, 0) exactly — and every boundary that would mint
+D101	P	coder1	2026-08-18	first commit	2026-08-18	c5368115	0	0	1	1649	The rendering ambition is HIGH and recorded: the viewport grows to presentation grade on its existing pass architecture 
+D102	P	coder1	2026-08-18	first commit	2026-08-18	9cd0a822	0	0	1	1574	The ambition is recorded: Aurora aims LONG-TERM at excellence, with PERFORMANCE and AGENTIC as first-class product pilla
+D103	CF	coder1	2026-08-18	first commit	2026-08-18	6e22c7c5	1	0	0	1160	The scripts/task.sh full multi-file split (the 2026-08-17 panel's P3) is REJECTED on measured churn: 61 commits touching

@@ -1,0 +1,8 @@
+cold build of kernel lib tests: 83 s
+test result: ok. 2183 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 23.37s
+unmutated kernel lib test run: 44 s
+M1_area_plan_div_to_mul	build 31 s	test 43 s	exit 0	failed_tests 0	MISSED
+M2_boxes_apart_or_to_and	build 34 s	test 42 s	exit 0	failed_tests 0	MISSED
+M3_adjacent_in_ring_or_to_and	build 45 s	test 49 s	exit 0	failed_tests 0	MISSED
+M4_euler_minus_rings_to_plus: SED DID NOT APPLY
+done 2026-12-02T21:36:14Z

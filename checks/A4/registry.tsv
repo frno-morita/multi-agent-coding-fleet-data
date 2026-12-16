@@ -1,0 +1,69 @@
+# commands: 37 (22 tools, 15 performed)
+# alias-plan refusals: 0
+index	name	kind	aliases	options	script_runnable	in_service_table	service_headless
+1	Line	tool	l		true	true	true
+2	Polyline	tool	pl		true	true	true
+3	Rectangle	tool	rec		true	true	true
+4	Circle	tool	c		true	true	true
+5	Box	tool		Class,Level,Name,Parametric	true	true	true
+6	ExtrudeCrv	tool		Class,Level,Name	true	true	true
+7	Move	tool	m		true	true	true
+8	Copy	tool	co,cp		true	true	true
+9	Rotate	tool			true	true	true
+10	CPlane	tool	cpl	Name	true	true	true
+11	Offset	tool	o		true	true	true
+12	Drape	tool			true	true	true
+13	ContourLabel	tool		Height,Decimals	true	true	true
+14	Wall	tool		Class,Level,Name,Width,Height,Justify	true	true	true
+15	Door	tool		Class,Level,Name,Width,Height	true	true	true
+16	Window	tool		Class,Level,Name,Width,Height	true	true	true
+17	Levels	tool		From,To,Level,To	true	true	true
+18	Distance	tool			true	true	true
+19	Trim	tool	tr		true	true	true
+20	Extend	tool	ex		true	true	true
+21	SetProperty	tool		Name,Set,Key,Text,Bool,Length	false	false	false
+22	RecipeEdit	tool		Name,Height	true	false	false
+23	ZoomExtents	performed	ze		false	true	false
+24	Delete	performed	e		false	true	false
+25	Hide	performed	h		false	true	false
+26	Show	performed			false	true	false
+27	SelAll	performed	sa		false	true	false
+28	SelNone	performed			false	true	false
+29	Undo	performed	u		false	true	false
+30	Redo	performed			false	true	false
+31	Units	performed			false	true	false
+32	Level	performed		Name	false	true	false
+33	SiteLocation	performed		Crs,Datum	false	true	false
+34	ImportTerrain	performed		Datum,Base,Fill,Stride,Window	false	true	false
+35	Contour	performed		Base,Index	false	true	false
+36	Section	performed		Name	false	true	false
+37	Commands	performed			false	true	false
+
+# alias plan resolution
+l	Line	Exact	Line
+pl	Polyline	Exact	Polyline
+rec	Rectangle	Exact	Rectangle
+m	Move	Exact	Move
+co	Copy	Exact	Copy
+o	Offset	Exact	Offset
+sa	SelAll	Exact	SelAll
+h	Hide	Exact	Hide
+cp	Copy	Exact	Copy
+cpl	CPlane	Exact	CPlane
+e	Delete	Exact	Delete
+red	Redo	Prefix	Redo
+seln	SelNone	Prefix	SelNone
+sh	Show	Prefix	Show
+uni	Units	Prefix	Units
+dr	Drape	Prefix	Drape
+contourl	ContourLabel	Prefix	ContourLabel
+di	Distance	Prefix	Distance
+extr	ExtrudeCrv	Prefix	ExtrudeCrv
+reserved	x	reserved for Explode (D25)	Some("reserved for Explode (D25)")
+reserved	Param	reserved for the document-parameter verbs (TOOL-449)	Some("reserved for the document-parameter verbs (TOOL-449)")
+
+# option reachability (session replies)
+ImportTerrain	Tile=2000	start=Started(CommandId(33))	reply=Rejected(UnknownOption { key: "Tile" })
+ImportTerrain	Stride=2	start=Started(CommandId(33))	reply=OptionSet { key: "Stride", value: Some("2") }
+Wall	Width=0.3	start=Started(CommandId(13))	reply=OptionSet { key: "Width", value: Some("0.3") }
+Box	Parametric=Yes	start=Started(CommandId(4))	reply=OptionSet { key: "Parametric", value: Some("Yes") }

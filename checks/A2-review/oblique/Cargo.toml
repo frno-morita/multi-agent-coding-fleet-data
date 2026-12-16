@@ -1,0 +1,15 @@
+[package]
+name = "a2-review-oblique-driver"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# Reviewer probe: the scout's sweep cut every opening in axis-aligned local
+# coordinates and rotated afterwards. This driver rotates+translates the wall
+# and opening footprints BEFORE minting, so the boolean runs on oblique planes
+# (what a user drawing a wall at an angle gets). No expected values here.
+[dependencies]
+aurora-kernel = { path = "/work/study-end/crate" }
+glam = "0.30"
+
+[workspace]

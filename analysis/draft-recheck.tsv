@@ -1,0 +1,153 @@
+metric	value	unit	basis
+rows in stats-all.tsv	583		all rows, to 2026-08-19
+rows started in the window	583		5-19 Aug UTC
+window row excluded	ses_fe6851689ffe...		started 2026-08-19T10:04:40Z, moonshotai/Kimi-K2.6, wall 3.84 h, title 'Aurora run-mode menu prompt'
+study rows	611		(= TS sessions)
+wall time, study rows	508.1	h	(= TS)
+waiting on operator questions	173.4	h	34.1% of all wall (= TS); 34.3% of wall of sessions with a timing split
+sessions with a timing split	608		3 without
+sessions without a timing split, by start day	2026-08-14 3		models: Kimi K3 3; wall 2.2 h
+phase: loose running, 5-9 Aug: sessions	182		Claude Opus 5 151, Claude Fable 5 31
+phase: loose running, 5-9 Aug: wall time	158.8	h	booked to session start
+phase: loose running, 5-9 Aug: waiting on operator questions	33.4	h	21.0% of the phase's wall
+phase: loose running, 5-9 Aug: median session wall time	21.4	min	
+phase: loose running, 5-9 Aug: median wait per session	0	s	n = 182 with a timing split
+phase: hardening, 10-11 Aug: sessions	90		Claude Opus 5 72, Claude Fable 5 18
+phase: hardening, 10-11 Aug: wall time	65.3	h	booked to session start
+phase: hardening, 10-11 Aug: waiting on operator questions	28.8	h	44.0% of the phase's wall
+phase: hardening, 10-11 Aug: median session wall time	26.2	min	
+phase: hardening, 10-11 Aug: median wait per session	110	s	n = 90 with a timing split
+phase: steady running, 12-19 Aug: sessions	339		Claude Opus 5 50, Kimi K3 266, Claude Fable 5 20, Other 3
+phase: steady running, 12-19 Aug: wall time	284.0	h	booked to session start
+phase: steady running, 12-19 Aug: waiting on operator questions	111.3	h	39.2% of the phase's wall
+phase: steady running, 12-19 Aug: median session wall time	19.9	min	
+phase: steady running, 12-19 Aug: median wait per session	13	s	n = 336 with a timing split
+day 2026-08-05	19	sessions	wall 8.1 h; waiting 0.2 h; Claude Opus 5 19
+day 2026-08-06	24	sessions	wall 10.9 h; waiting 0.1 h; Claude Opus 5 24
+day 2026-08-07	37	sessions	wall 51.8 h; waiting 0.1 h; Claude Opus 5 37
+day 2026-08-08	65	sessions	wall 50.9 h; waiting 8.5 h; Claude Opus 5 56, Claude Fable 5 9
+day 2026-08-09	37	sessions	wall 37.1 h; waiting 24.5 h; Claude Opus 5 15, Claude Fable 5 22
+day 2026-08-10	12	sessions	wall 23.1 h; waiting 10.9 h; Claude Opus 5 2, Claude Fable 5 10
+day 2026-08-11	78	sessions	wall 42.1 h; waiting 17.9 h; Claude Opus 5 70, Claude Fable 5 8
+day 2026-08-12	39	sessions	wall 108.8 h; waiting 96.2 h; Claude Opus 5 36, Kimi K3 1, Other 2
+day 2026-08-13	43	sessions	wall 38.7 h; waiting 5.6 h; Claude Opus 5 1, Kimi K3 42
+day 2026-08-14	52	sessions	wall 21.8 h; waiting 1.8 h; Kimi K3 52
+day 2026-08-15	81	sessions	wall 36.2 h; waiting 0.3 h; Kimi K3 81
+day 2026-08-16	46	sessions	wall 20.7 h; waiting 5.5 h; Claude Opus 5 4, Kimi K3 38, Claude Fable 5 3, Other 1
+day 2026-08-17	33	sessions	wall 24.4 h; waiting 0.4 h; Claude Opus 5 9, Kimi K3 19, Claude Fable 5 5
+day 2026-08-18	39	sessions	wall 29.5 h; waiting 1.0 h; Kimi K3 27, Claude Fable 5 12
+day 2026-08-19	6	sessions	wall 3.9 h; waiting 0.5 h; Kimi K3 6
+12 Aug: sessions started	39		waiting 96.2 h = 55.5% of all waiting
+12 Aug: sessions that waited over 5 h	9		waiting 87.5 h = 50.5% of all waiting (= TS)
+12 Aug: those sessions started	19:26:11 to 19:29:52	UTC	ended 08-13T05:25:00 to 08-13T05:48:15
+12 Aug: those sessions, model	Claude Opus 5 9		tasks: TOOL-97, 5.4, TOOL-106, TOOL-108, TOOL-111, 5.3, F1d, PERF-7, TOOL-115
+12 Aug: those sessions, recorded diff	2-9 files		36-822 inserted lines; operator messages per session: [1]
+12 Aug: wait per session, those sessions	9.4-10.0	h	their wall time 90.4 h
+phase: steady running without those sessions: waiting	23.7	h	12.3% of 193.6 h wall; n = 330
+sessions that waited over 1 h, by start day	2026-08-08 1; 2026-08-09 5; 2026-08-10 1; 2026-08-11 5; 2026-08-12 11; 2026-08-13 1; 2026-08-16 3		27 in all; 3 started after the question-placement rule
+waiting in task-attributed sessions	139.8	h	80.6% of all waiting; 33.6 h in sessions with no task
+waiting held by the 10 longest waits	56.0	%	(= TS)
+waiting held by the 20 longest waits	83.9	%	
+median wait per session	13	s	n = 608 with a timing split
+sessions that never waited	128		of 608
+median wait among sessions that waited	27	s	n = 480
+sessions that waited over 1 h	27		(= TS)
+wait vs operator messages in the session	+0.04	Spearman rho	n = 608
+wait vs inserted lines	-0.05	Spearman rho	n = 394 with a timing split and a recorded diff
+session wall time vs inserted lines	+0.38	Spearman rho	n = 397 with a recorded diff
+operator messages	1122		(= TS)
+waiting, sessions started before the rule	43.9	% of wall	n = 362 with a timing split (= TS)
+idle between turns, sessions started before the rule	5.0	% of wall	n = 362; idle_s only
+stalled, sessions started before the rule	0.3	% of wall	stall_s; recorded from 13 Aug only
+waiting plus idle, sessions started before the rule	48.9	% of wall	n = 362
+waiting, sessions started after the rule	6.7	% of wall	n = 246 with a timing split (= TS)
+idle between turns, sessions started after the rule	11.1	% of wall	n = 246; idle_s only
+stalled, sessions started after the rule	1.7	% of wall	stall_s; recorded from 13 Aug only
+waiting plus idle, sessions started after the rule	17.8	% of wall	n = 246
+idle after the rule	14.6	h	85.8% held by the 5 sessions with the most idle time; median idle per session 0 s; 7 sessions idle for over 10 min
+idle after the rule: the 5 sessions with the most idle time	08-18T08:11 Claude Fable 5 3.09 h; 08-18T07:20 Claude Fable 5 3.09 h; 08-18T07:55 Claude Fable 5 3.09 h; 08-15T17:17 Kimi K3 2.52 h; 08-14T18:11 Kimi K3 0.72 h		start (UTC), model, idle
+idle time, all study rows	33.4	h	stalled 3.3 h; together 36.7 h (= TS)
+longest session	10.4	h	wall time
+waiting before -> after: Claude Opus 5	49.5 -> 1.1	% of wall	n = 260 -> 13 (= TS)
+idle before -> after: Claude Opus 5	2.4 -> 1.6	% of wall	n = 260 -> 13
+waiting plus idle before -> after: Claude Opus 5	51.9 -> 2.7	% of wall	n = 260 -> 13
+waiting before -> after: Kimi K3	14.9 -> 8.4	% of wall	n = 51 -> 212 (= TS)
+idle before -> after: Kimi K3	22.7 -> 4.7	% of wall	n = 51 -> 212
+waiting plus idle before -> after: Kimi K3	37.6 -> 13.1	% of wall	n = 51 -> 212
+waiting before -> after: Claude Fable 5	38.8 -> 2.7	% of wall	n = 49 -> 20 (= TS)
+idle before -> after: Claude Fable 5	4.8 -> 32.2	% of wall	n = 49 -> 20
+waiting plus idle before -> after: Claude Fable 5	43.6 -> 34.9	% of wall	n = 49 -> 20
+sessions started before the rule	362		Claude Opus 5 260, Kimi K3 51, Claude Fable 5 49, Other 2 (all sessions, with or without a timing split)
+sessions started after the rule	249		Claude Opus 5 13, Kimi K3 215, Claude Fable 5 20, Other 1
+operator messages per session, before -> after the rule	1.67 -> 2.08	mean	n = 362 -> 249
+sensitivity: calendar cut at 13 Aug 00:00 UTC, waiting before -> after	47.6 -> 8.6	% of wall	n = 311 -> 300; all sessions, all wall
+sessions started between the two cuts	51		Claude Opus 5 1, Kimi K3 50
+fusion comparison: Claude Opus 5 sessions before / from 13 Aug	259 / 14		later group by start day: 2026-08-13 1; 2026-08-16 4; 2026-08-17 9
+fusion comparison: median tool_calls	87 -> 87	calls	n = 259 -> 14
+fusion comparison: median peak_context	169578 -> 171540	tokens	n = 259 -> 14
+fusion comparison: median cost_est	7.257 -> 6.7962	USD, estimated	n = 259 -> 14
+fusion comparison: median wall_s	1323 -> 1357	s	n = 259 -> 14
+fusion comparison: median tokens_output	60183 -> 60791.5	tokens	n = 259 -> 14
+fusion comparison: median diff_ins	262 -> 341	lines	n = 95 -> 13
+first fusion (TOOL-76): its session ended	2026-08-11T11:07:03Z	UTC	task-attributed Claude Opus 5 sessions started before / after: 148 / 81
+first fusion: median tool_calls	90.5 -> 93	calls	n = 148 -> 81
+first fusion: median peak_context	173854 -> 175784	tokens	n = 148 -> 81
+first fusion: median cost_est	7.54135 -> 8.2195	USD, estimated	n = 148 -> 81
+first fusion: median wall_s	1376 -> 1531	s	n = 148 -> 81
+peak context vs tool calls per session: Claude Opus 5	+0.88	Spearman rho	n = 273
+peak context vs tool calls per session: Kimi K3	+0.92	Spearman rho	n = 266
+peak context vs tool calls per session: Claude Fable 5	+0.82	Spearman rho	n = 69
+peak context vs tool calls per session: all models	+0.77	Spearman rho	n = 611; pooled across vendors, whose context sizes differ
+sessions with landing events recorded	210		earliest started 2026-08-14T10:36:22Z; Claude Opus 5 13, Kimi K3 178, Claude Fable 5 18, Other 1
+sessions landing without a refusal	156		74.3% of 210 (= TS)
+refusals in all	111		per session: 0:156, 1:18, 2:26, 3:2, 4:6, 5:1, 6:1
+landing without a refusal: Claude Opus 5	84.6	%	n = 13; mean refusals 0.23
+landing without a refusal: Kimi K3	73.0	%	n = 178; mean refusals 0.58
+landing without a refusal: Claude Fable 5	77.8	%	n = 18; mean refusals 0.28
+sessions started from 14 Aug	257		210 with landing events
+span from first session start to last session end	345.0	h	
+sessions open at once, time-weighted mean	1.47		over the span
+peak sessions open at once	11		(= TS)
+time with 1 or more sessions open	237.2	h	68.8% of the span
+time with 2 or more sessions open	88.6	h	25.7% of the span
+time with 5 or more sessions open	26.1	h	7.6% of the span
+time with 8 or more sessions open	10.8	h	3.1% of the span
+time with no session open	107.8	h	31.2% of the span
+time with exactly k sessions open	0: 31.2%; 1: 43.1%; 2: 5.8%; 3: 9.0%; 4: 3.3%; 5: 2.6%; 6: 1.5%; 7: 0.3%; 8: 0.2%; 9: 2.8%; 10: 0.1%; 11: 0.0%		share of the span
+sessions open at once, time-weighted median / 90th percentile	1 / 4		over the span
+daily waiting share vs sessions started that day	+0.07	Spearman rho	n = 15 days; all sessions counted; share over sessions with a timing split
+daily waiting share vs peak sessions open that day	+0.26	Spearman rho	n = 15 days
+the same without 12 Aug: sessions started / peak open	+0.05 / +0.14	Spearman rho	n = 14 days
+task attribution of the session row	live 359; claim-log 141; - 109; marker-window 2		task_source; '-' = no task
+task-attributed sessions	502		6 attributed to more than one task
+distinct task ids among task-attributed sessions	499		7 ids appear in more than one session
+session_kind	- 374; task 213; menu 14; ideas 6; migration 4		'-' = not recorded (field exists from 14 Aug)
+reasoning-effort variant	- 255; xhigh 232; max 68; high 40; default 10; low 6		'-' = not recorded
+sessions with a recorded diff	397		
+sessions with a context compaction	0		
+task-attributed sessions from 14 Aug with a TOOL- id	227		of 228
+median peak context per session: all models	139.9	K tokens	n = 611
+median peak context per session: Anthropic models	175.5	K tokens	n = 343
+median peak context per session: Moonshot models	100.6	K tokens	n = 268
+tokens, Anthropic models	tokens_input 0.48 M; tokens_output 22.88 M; cache_read 3447.05 M; cache_write 98.03 M		n = 343 sessions; estimated pay-as-you-go cost 3645 USD
+tokens, Moonshot models	tokens_input 33.66 M; tokens_output 7.11 M; cache_read 2487.87 M; cache_write 0.04 M		n = 268 sessions; estimated pay-as-you-go cost 207 USD
+subagents	sub_tokens_in 5.62 M; sub_tokens_out 2.18 M; sub_cache_read 269.72 M		57 sessions used subagents; estimated cost 227.71 USD; not in the per-session totals
+corpus rows by origin	recorded 582; recovered 29		recorded = at the study-end commit; recovered = derived in December, see analysis/missing-sessions
+time splits filled in	31		sessions of 13 Aug, cut where the stored row was cut
+Kimi K3 before the rule: longest wait	4.67	h	of 6.17 h in 51 sessions; started 2026-08-13T23:28:35Z
+Kimi K3 before the rule, without that session: waiting	4.1	% of wall	n = 50
+check: sessions without a row, from 12 Aug	53		wall 36.4 h; waiting 0.8 h; idle 28.7 h; Claude Opus 5 2, Kimi K3 40, Claude Fable 5 1, Other 10; started 2026-08-12 to 2026-08-18
+check: with them, sessions	664		wall 544.4 h; waiting 174.2 h = 32.0%
+check: with them, waiting before -> after the rule	43.5 -> 5.7	% of wall	n = 379 -> 282
+check: with them, waiting before -> after: Claude Opus 5	49.5 -> 1.4	% of wall	n = 260 -> 15
+check: with them, waiting before -> after: Kimi K3	14.5 -> 6.6	% of wall	n = 58 -> 245
+check: with them, waiting before -> after: Claude Fable 5	38.8 -> 2.7	% of wall	n = 49 -> 21
+check: with them, idle before -> after the rule	5.2 -> 26.0	% of wall	n = 379 -> 282
+check: with them, idle before -> after: Claude Opus 5	2.4 -> 2.7	% of wall	n = 260 -> 15
+check: with them, idle before -> after: Kimi K3	22.9 -> 25.5	% of wall	n = 58 -> 245
+check: with them, idle before -> after: Claude Fable 5	4.8 -> 32.2	% of wall	n = 49 -> 21
+check: with them, waiting plus idle before -> after the rule	48.7 -> 31.7	% of wall	n = 379 -> 282
+check: with them, waiting plus idle before -> after: Claude Opus 5	51.9 -> 4.2	% of wall	n = 260 -> 15
+check: with them, waiting plus idle before -> after: Kimi K3	37.3 -> 32.1	% of wall	n = 58 -> 245
+check: with them, waiting plus idle before -> after: Claude Fable 5	43.6 -> 34.9	% of wall	n = 49 -> 21
+check: with them, idle after the rule	42.5	h	the two longest: 08-15T15:01 16.2 h; 08-14T11:29 10.2 h

@@ -1,0 +1,34 @@
+figure	value	definition
+rev	e0324546	the commit at which the study repository is read
+selection_introduced	c869ca9a 2026-08-08T14:25:20Z	first commit of scripts/task.sh that contains row_owns_web_input (committer date): from here the gate selects its conditional checks from the declaration
+completed_tasks_all	528	completion markers at --rev whose task has a row
+selects_shell_all	91 (17.2%)	declaration selects shellcheck and the self-test
+selects_web_all	77 (14.6%)	declaration selects the interface build and type check
+selects_both_all	1 (0.2%)	declaration selects all three conditional checks
+selects_neither_all	361 (68.4%)	declaration selects none: the five unconditional checks only
+completed_tasks_after_selection	463	completion markers at --rev whose task has a row
+selects_shell_after_selection	76 (16.4%)	declaration selects shellcheck and the self-test
+selects_web_after_selection	75 (16.2%)	declaration selects the interface build and type check
+selects_both_after_selection	1 (0.2%)	declaration selects all three conditional checks
+selects_neither_after_selection	313 (67.6%)	declaration selects none: the five unconditional checks only
+completed_tasks_declaring_nothing	3	"completed tasks whose declaration is empty or ""-"""
+task_commits	574; distinct tasks 471	"commits whose subject starts with ""<id>: "" for a task with a row at --rev"
+task_commits_first_last	2026-08-08T14:19:41Z .. 2026-08-19T21:11:34Z	author dates (UTC) of the first and last task commit
+declared_as_of	commit 487; rev 87	task commits compared with the row in their own tree, and with the row at --rev
+commits_outside_application	92 (16.0%)	task commits that changed at least one application source file (rust or web) outside the declaration
+tasks_outside_application	90 (19.1%)	tasks with at least one such commit
+commits_outside_scripts	19 (3.3%)	task commits that changed at least one file under scripts/ outside the declaration
+tasks_outside_scripts	19 (4.0%)	tasks with at least one such commit
+commits_outside_source	108 (18.8%)	task commits that changed at least one source file (rust, web or scripts) outside the declaration
+tasks_outside_source	106 (22.5%)	tasks with at least one such commit
+commits_outside_other	13 (2.3%)	task commits that changed at least one file of the area other outside the declaration
+tasks_outside_other	13 (2.8%)	tasks with at least one such commit
+commits_outside_application_loose_running	2 of 85 (2.4%)	the same, for the task commits authored in the phase (UTC author date)
+commits_outside_application_hardening	4 of 80 (5.0%)	the same, for the task commits authored in the phase (UTC author date)
+commits_outside_application_steady_running	86 of 409 (21.0%)	the same, for the task commits authored in the phase (UTC author date)
+commits_outside_application_declared_as_of_commit	90 of 487 (18.5%)	the same, split by which row the commit was compared with
+commits_outside_application_declared_as_of_rev	2 of 87 (2.3%)	the same, split by which row the commit was compared with
+commits_changing_shell_files	78 (13.6%)	task commits that changed at least one path that the shell selection recognizes
+commits_changing_shell_files_check_not_selected	3 (3.8% of those); distinct tasks 3	of those, commits whose declaration did not select the shell check
+commits_changing_web_files	79 (13.8%)	task commits that changed at least one path that the web selection recognizes
+commits_changing_web_files_check_not_selected	4 (5.1% of those); distinct tasks 4	of those, commits whose declaration did not select the web check

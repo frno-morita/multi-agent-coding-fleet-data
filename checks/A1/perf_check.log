@@ -1,0 +1,90 @@
+## hw: Apple M4 Pro ncpu=14 mem=51539607552
+## os: 26.7.3 25.6.0 arm64
+rustc 1.97.1 (8bab26f4f 2026-07-14)
+## uptime before build: 22:58  up 22 days,  5:27, 2 users, load averages: 6.30 5.78 5.47
+## build start 2026-12-02T21:58:10Z
+    Finished `release` profile [optimized] target(s) in 1.44s
+real 1.47
+user 0.05
+sys 0.06
+## build exit 0
+## uptime before run: 22:58  up 22 days,  5:27, 2 users, load averages: 6.11 5.75 5.46
+## run start 2026-12-02T21:58:11Z
+perf-baseline: measuring 53 baseline rows...
+probe                        scale                                          base ns/op        ns/op    ratio   limit
+-------------------------------------------------------------------------------------------------------------------
+heightfield/subs             512x512                                                28           31    1.122    1.30
+heightfield/normal           512x512                                                31           37    1.192    1.30
+heightfield/project          512x512                                                63           61    0.971    1.30
+heightfield/tess             512x512, 522252 tri                              96278367    133840167    1.390    1.30  <-- REGRESSED
+heightfield/tess-stride      512x512, k=1, 522252 tri, err 0.000 m            96223317    131914250    1.371    1.30  <-- REGRESSED
+heightfield/tess-stride      512x512, k=8, 8202 tri, err 0.268 m               1495975      2083081    1.392    1.30  <-- REGRESSED
+heightfield/tess-stride      512x512, k=64, 138 tri, err 9.310 m                 26029        36086    1.386    1.30  <-- REGRESSED
+heightfield/subs             2048x2048                                              52           59    1.136    1.30
+heightfield/normal           2048x2048                                              63           78    1.241    1.30
+heightfield/project          2048x2048                                             124          136    1.089    1.30
+heightfield/tess             2048x2048, 8380428 tri                         1520018125   2152328833    1.416    1.30  <-- REGRESSED
+heightfield/tess-stride      2048x2048, k=1, 8380428 tri, err 0.000 m       1528082917   2158537125    1.413    1.30  <-- REGRESSED
+heightfield/tess-stride      2048x2048, k=8, 131082 tri, err 0.017 m          23840929     34105907    1.431    1.30  <-- REGRESSED
+heightfield/tess-stride      2048x2048, k=64, 2058 tri, err 1.050 m             372982       539259    1.446    1.30  <-- REGRESSED
+heightfield/subs             8192x8192                                              64           64    0.995    1.30
+heightfield/normal           8192x8192                                              90           85    0.949    1.30
+heightfield/project          8192x8192                                             140          139    0.995    1.30
+heightfield/tess             8192x8192, 134184972 tri                      24548455833  34200722084    1.393    1.30  <-- REGRESSED
+heightfield/tess-stride      8192x8192, k=1, 134184972 tri, err 0.000 m    24471630208  34157108708    1.396    1.30  <-- REGRESSED
+heightfield/tess-stride      8192x8192, k=8, 2097162 tri, err 0.001 m        383059250    539559000    1.409    1.30  <-- REGRESSED
+heightfield/tess-stride      8192x8192, k=64, 32778 tri, err 0.068 m           5930097      8358718    1.410    1.30  <-- REGRESSED
+snap/best                    8192x8192                                       121454271    124449028    1.025    1.30
+snap/best-cached             8192x8192                                        60662990     64513661    1.063    1.30
+stride/orbit-choice          8192x8192, one choose_stride, 1000 px           996992377    393633125    0.395    1.30
+stride/orbit-settle          8192x8192, band-held frame, 1000 px             842139826    393137792    0.467    2.00
+stride/orbit-churn           8192x8192, churn frame 1/6, 1000 px             874626310    405688833    0.464    5.00
+stride/orbit-churn           8192x8192, churn frame 2/6, 1000 px             889943079    447715459    0.503    5.00
+stride/orbit-churn           8192x8192, churn frame 3/6, 1000 px             857609512    404715667    0.472    5.00
+stride/orbit-churn           8192x8192, churn frame 4/6, 1000 px             852250225    403133625    0.473    5.00
+stride/orbit-churn           8192x8192, churn frame 5/6, 1000 px             859076073    404659042    0.471    5.00
+stride/orbit-churn           8192x8192, churn frame 6/6, 1000 px            1898614356   1705110041    0.898    5.00
+pick/raycast-cached          8192x8192, k=8, 2093059 tri                       8170417      8314417    1.018    1.30
+pick/raycast                 8192x8192, k=8, 2093059 tri                      10395049     10440866    1.004    1.30
+pick/sync-after-replacement  8192x8192, k=8, 2093059 tri                      12417500     12327583    0.993    1.30
+pick/sync-after-replacement  8192x8192, k=64, 32259 tri                         186417       188459    1.011    1.30
+tess/box                     4x4x3, 12 tri                                        1495         1913    1.280    1.30
+tess/l-plan                  6-corner L, 20 tri                                   2109         2571    1.219    1.30
+tess/holed-prism             4x4 w/ 2x2 hole, 32 tri                              3219         3907    1.214    1.30
+ops/extrude                  4-corner prism                                       2121         2418    1.140    1.30
+ops/extrude                  16-corner prism                                      7293         7992    1.096    1.30
+ops/extrude                  64-corner prism                                     43728        47829    1.094    1.30
+ops/subtract                 8x8x4 block - 4-corner pocket                       29318        32655    1.114    1.30
+ops/subtract                 8x8x4 block - 8-corner pocket                       51558        58217    1.129    1.30
+ops/subtract                 8x8x4 block - 16-corner pocket                      99316       111071    1.118    1.30
+codec/encode                 64 elements, 0.2 MB                                622989      1394046    2.238    1.30  <-- REGRESSED
+codec/decode                 64 elements, 0.2 MB                               1300655      1432729    1.102    1.30
+codec/roundtrip              64 elements, 0.2 MB                               1927298      2798389    1.452    1.30  <-- REGRESSED
+codec/encode                 256 elements, 0.6 MB                              2487928      5493411    2.208    1.30  <-- REGRESSED
+codec/decode                 256 elements, 0.6 MB                              5116683      5669531    1.108    1.30
+codec/roundtrip              256 elements, 0.6 MB                              7664411     11344637    1.480    1.30  <-- REGRESSED
+codec/encode                 1024 elements, 2.4 MB                            10061711     23364304    2.322    1.30  <-- REGRESSED
+codec/decode                 1024 elements, 2.4 MB                            20593495     23205206    1.127    1.30
+codec/roundtrip              1024 elements, 2.4 MB                            30676279     46400771    1.513    1.30  <-- REGRESSED
+perf-baseline: 18 of 53 rows regressed past threshold
+      494.41 real       482.66 user        10.37 sys
+         15469314048  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2535860  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  13  voluntary context switches
+              127436  involuntary context switches
+      13390464381875  instructions retired
+       1991809433853  cycles elapsed
+         15098261960  peak memory footprint
+## run exit 1
+## uptime after run: 23:06  up 22 days,  5:35, 2 users, load averages: 3.81 4.26 4.80
+## end 2026-12-02T22:06:26Z

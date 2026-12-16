@@ -1,0 +1,1 @@
+{"schema":1,"outcome":"completed","refusal":null,"linesRun":4,"committed":1,"refused":0,"lines":[{"line":1,"input":"Box","result":"started"},{"line":1,"input":"100000,100000,0","result":"answered"},{"line":1,"input":"100004,100003,0","result":"answered"},{"line":1,"input":"3","result":"answered"}]}

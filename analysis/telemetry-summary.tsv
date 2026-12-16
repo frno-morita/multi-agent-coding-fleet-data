@@ -1,0 +1,68 @@
+metric	value	unit	basis
+sessions	611		telemetry rows
+first session day	2026-08-05		UTC
+last session day	2026-08-19		UTC
+calendar days spanned	15	days	
+busiest day	2026-08-15		81 sessions started
+most sessions started in one clock hour	16	sessions	2026-08-15 12:00 UTC
+most sessions open during one clock hour	20	sessions	2026-08-08 16:00 UTC
+peak sessions open at once	11	sessions	2026-08-13 05:23 UTC
+sessions: Claude Opus 5	273		44.7% of sessions
+sessions: Kimi K3	266		43.5% of sessions
+sessions: Claude Fable 5	69		11.3% of sessions
+sessions: Other	3		0.5% of sessions
+wall time, all sessions	508.1	h	
+wall time: model generating	184.9	h	36.4% of wall
+wall time: tools executing	111.5	h	21.9% of wall
+wall time: waiting on operator question	173.4	h	34.1% of wall
+wall time: idle between turns / stalled	36.7	h	7.2% of wall
+wall time: not attributable	2.2	h	0.4% of wall
+sessions without a trusted timing split	3		collector shape guard
+median session wall time	21.1	min	
+median tool-execution time per session	6.0	min	n = 608
+tool execution, share of active time	37.6	%	sum over sessions
+operator-wait time held by the 10 longest waits	56.0	%	of 173.4 h
+sessions that waited over 1 h on a question	27		
+operator messages	1122		median 1 per session
+tokens: uncached input	34.14	M	
+tokens: output	30.0	M	
+tokens: cache read	5934.92	M	
+tokens: cache write	98.07	M	
+assistant turns	50449		
+mean prompt size per assistant turn	120.3	K tokens	(input + cache read + cache write) / turns
+median peak context per session	139.9	K tokens	
+estimated pay-as-you-go cost	3852.77	USD	plus 227.71 in subagents
+tool calls	56951		median 85 per session
+tool errors	235		0.41% of calls
+tool calls: bash	30249		53.1% of calls
+tool calls: edit	11745		20.6% of calls
+tool calls: read	8114		14.2% of calls
+sessions landing on the first attempt	74.3	%	n = 210 sessions with landing events
+lines inserted / deleted	112616 / 21124		n = 397 sessions with a recorded diff
+tasks on the board	627		tasks.d rows at the checked-out revision
+tasks completed	528		27 forced
+distinct agent names completing tasks	175		
+mean task brief length	364	chars	median 268
+commits	691		reachable from HEAD
+most commits in one day	97		2026-08-15
+blocked on questions, sessions started before the rule	43.9	% of wall	n = 362; rule at 2026-08-14T07:03:58Z; sessions with a timing split
+blocked on questions, sessions started after the rule	6.7	% of wall	n = 246
+blocked before the rule, worst night removed	27.1	% of wall	without 9 sessions started 2026-08-12 (87.5 h waiting)
+blocked before -> after: Claude Opus 5	49.5 -> 1.1	% of wall	n = 260 -> 13
+blocked before -> after: Kimi K3	14.9 -> 8.4	% of wall	n = 51 -> 212
+blocked before -> after: Claude Fable 5	38.8 -> 2.7	% of wall	n = 49 -> 20
+decision records	101		
+decision records: coordination/fleet	42		
+  citing a measurement (CF)	66.7	%	28 of 42
+  citing an earlier record (CF)	81.0	%	34 of 42
+  median citation-chain depth (CF)	2.5	records	max 10
+decision records: product	56		
+  citing a measurement (P)	30.4	%	17 of 56
+  citing an earlier record (P)	75.0	%	42 of 56
+  median citation-chain depth (P)	1.0	records	max 11
+decision records: other	3		D22 D24 D58
+coordination records before the busiest two consecutive days	22		from 2026-08-05
+coordination records in the busiest two consecutive days	18		2026-08-10 and 2026-08-11
+coordination records after those two days	2		through 2026-08-18
+Rust lines at the last measured commit	182346	lines	87979 in test code; commit e0324546
+Rust #[test] functions at the last measured commit	2373		

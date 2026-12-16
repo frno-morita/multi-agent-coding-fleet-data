@@ -1,0 +1,5 @@
+# Figure and telemetry scripts (decision_timeline.py needs only the standard library).
+matplotlib>=3.7
+numpy
+pandas>=2.0
+cmcrameri       # optional: Crameri's scientific colour maps, for --cmap batlow and friends

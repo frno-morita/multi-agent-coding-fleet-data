@@ -1,0 +1,11 @@
+[package]
+name = "a4-wall-door"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dependencies]
+aurora-kernel = { path = "/work/study-end/crate" }
+glam = "0.30"

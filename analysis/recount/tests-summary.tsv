@@ -1,0 +1,198 @@
+section	package	kind	metric	value	definition
+by-package-kind	aurora-kernel	doc-test	static_items	50	test fns (kind inline-unit/integration) or Rust doc code blocks (doc-test) found statically
+by-package-kind	aurora-kernel	doc-test	static_run_by_cargo_test	27	of those, compiled in the host test build of a target cargo test runs
+by-package-kind	aurora-kernel	doc-test	static_ignored	0	#[ignore] (or rustdoc 'ignore') among those run
+by-package-kind	aurora-kernel	doc-test	static_should_panic	0	#[should_panic]
+by-package-kind	aurora-kernel	doc-test	static_not_run	23	found but never run by cargo test (cfg-excluded, test=false target, non-Rust info string, orphan)
+by-package-kind	aurora-kernel	doc-test	executed_listed	27	'running N tests' summed over the binaries
+by-package-kind	aurora-kernel	doc-test	executed_passed	27	'test result:' passed
+by-package-kind	aurora-kernel	doc-test	executed_ignored	0	'test result:' ignored
+by-package-kind	aurora-kernel	doc-test	executed_failed	0	'test result:' failed
+by-package-kind	aurora-kernel	doc-test	matched	27	static rows found by name (doc-tests: file+line) in the log
+by-package-kind	aurora-kernel	doc-test	static_missing_from_log	0	static says it runs, the log does not list it
+by-package-kind	aurora-kernel	inline-unit	static_items	2202	test fns (kind inline-unit/integration) or Rust doc code blocks (doc-test) found statically
+by-package-kind	aurora-kernel	inline-unit	static_run_by_cargo_test	2202	of those, compiled in the host test build of a target cargo test runs
+by-package-kind	aurora-kernel	inline-unit	static_ignored	3	#[ignore] (or rustdoc 'ignore') among those run
+by-package-kind	aurora-kernel	inline-unit	static_should_panic	0	#[should_panic]
+by-package-kind	aurora-kernel	inline-unit	static_not_run	0	found but never run by cargo test (cfg-excluded, test=false target, non-Rust info string, orphan)
+by-package-kind	aurora-kernel	inline-unit	executed_listed	2202	'running N tests' summed over the binaries
+by-package-kind	aurora-kernel	inline-unit	executed_passed	2199	'test result:' passed
+by-package-kind	aurora-kernel	inline-unit	executed_ignored	3	'test result:' ignored
+by-package-kind	aurora-kernel	inline-unit	executed_failed	0	'test result:' failed
+by-package-kind	aurora-kernel	inline-unit	matched	2202	static rows found by name (doc-tests: file+line) in the log
+by-package-kind	aurora-kernel	inline-unit	static_missing_from_log	0	static says it runs, the log does not list it
+by-package-kind	aurora-kernel	integration	static_items	77	test fns (kind inline-unit/integration) or Rust doc code blocks (doc-test) found statically
+by-package-kind	aurora-kernel	integration	static_run_by_cargo_test	77	of those, compiled in the host test build of a target cargo test runs
+by-package-kind	aurora-kernel	integration	static_ignored	1	#[ignore] (or rustdoc 'ignore') among those run
+by-package-kind	aurora-kernel	integration	static_should_panic	0	#[should_panic]
+by-package-kind	aurora-kernel	integration	static_not_run	0	found but never run by cargo test (cfg-excluded, test=false target, non-Rust info string, orphan)
+by-package-kind	aurora-kernel	integration	executed_listed	77	'running N tests' summed over the binaries
+by-package-kind	aurora-kernel	integration	executed_passed	76	'test result:' passed
+by-package-kind	aurora-kernel	integration	executed_ignored	1	'test result:' ignored
+by-package-kind	aurora-kernel	integration	executed_failed	0	'test result:' failed
+by-package-kind	aurora-kernel	integration	matched	77	static rows found by name (doc-tests: file+line) in the log
+by-package-kind	aurora-kernel	integration	static_missing_from_log	0	static says it runs, the log does not list it
+by-package-kind	aurora-service	doc-test	static_items	2	test fns (kind inline-unit/integration) or Rust doc code blocks (doc-test) found statically
+by-package-kind	aurora-service	doc-test	static_run_by_cargo_test	1	of those, compiled in the host test build of a target cargo test runs
+by-package-kind	aurora-service	doc-test	static_ignored	1	#[ignore] (or rustdoc 'ignore') among those run
+by-package-kind	aurora-service	doc-test	static_should_panic	0	#[should_panic]
+by-package-kind	aurora-service	doc-test	static_not_run	1	found but never run by cargo test (cfg-excluded, test=false target, non-Rust info string, orphan)
+by-package-kind	aurora-service	doc-test	executed_listed	1	'running N tests' summed over the binaries
+by-package-kind	aurora-service	doc-test	executed_passed	0	'test result:' passed
+by-package-kind	aurora-service	doc-test	executed_ignored	1	'test result:' ignored
+by-package-kind	aurora-service	doc-test	executed_failed	0	'test result:' failed
+by-package-kind	aurora-service	doc-test	matched	1	static rows found by name (doc-tests: file+line) in the log
+by-package-kind	aurora-service	doc-test	static_missing_from_log	0	static says it runs, the log does not list it
+by-package-kind	aurora-service	inline-unit	static_items	72	test fns (kind inline-unit/integration) or Rust doc code blocks (doc-test) found statically
+by-package-kind	aurora-service	inline-unit	static_run_by_cargo_test	72	of those, compiled in the host test build of a target cargo test runs
+by-package-kind	aurora-service	inline-unit	static_ignored	0	#[ignore] (or rustdoc 'ignore') among those run
+by-package-kind	aurora-service	inline-unit	static_should_panic	0	#[should_panic]
+by-package-kind	aurora-service	inline-unit	static_not_run	0	found but never run by cargo test (cfg-excluded, test=false target, non-Rust info string, orphan)
+by-package-kind	aurora-service	inline-unit	executed_listed	72	'running N tests' summed over the binaries
+by-package-kind	aurora-service	inline-unit	executed_passed	72	'test result:' passed
+by-package-kind	aurora-service	inline-unit	executed_ignored	0	'test result:' ignored
+by-package-kind	aurora-service	inline-unit	executed_failed	0	'test result:' failed
+by-package-kind	aurora-service	inline-unit	matched	72	static rows found by name (doc-tests: file+line) in the log
+by-package-kind	aurora-service	inline-unit	static_missing_from_log	0	static says it runs, the log does not list it
+by-package-kind	aurora-wasm	doc-test	static_items	0	test fns (kind inline-unit/integration) or Rust doc code blocks (doc-test) found statically
+by-package-kind	aurora-wasm	doc-test	static_run_by_cargo_test	0	of those, compiled in the host test build of a target cargo test runs
+by-package-kind	aurora-wasm	doc-test	static_ignored	0	#[ignore] (or rustdoc 'ignore') among those run
+by-package-kind	aurora-wasm	doc-test	static_should_panic	0	#[should_panic]
+by-package-kind	aurora-wasm	doc-test	static_not_run	0	found but never run by cargo test (cfg-excluded, test=false target, non-Rust info string, orphan)
+by-package-kind	aurora-wasm	doc-test	executed_listed	0	'running N tests' summed over the binaries
+by-package-kind	aurora-wasm	doc-test	executed_passed	0	'test result:' passed
+by-package-kind	aurora-wasm	doc-test	executed_ignored	0	'test result:' ignored
+by-package-kind	aurora-wasm	doc-test	executed_failed	0	'test result:' failed
+by-package-kind	aurora-wasm	doc-test	matched	0	static rows found by name (doc-tests: file+line) in the log
+by-package-kind	aurora-wasm	doc-test	static_missing_from_log	0	static says it runs, the log does not list it
+by-package-kind	aurora-wasm	inline-unit	static_items	0	test fns (kind inline-unit/integration) or Rust doc code blocks (doc-test) found statically
+by-package-kind	aurora-wasm	inline-unit	static_run_by_cargo_test	0	of those, compiled in the host test build of a target cargo test runs
+by-package-kind	aurora-wasm	inline-unit	static_ignored	0	#[ignore] (or rustdoc 'ignore') among those run
+by-package-kind	aurora-wasm	inline-unit	static_should_panic	0	#[should_panic]
+by-package-kind	aurora-wasm	inline-unit	static_not_run	0	found but never run by cargo test (cfg-excluded, test=false target, non-Rust info string, orphan)
+by-package-kind	aurora-wasm	inline-unit	executed_listed	0	'running N tests' summed over the binaries
+by-package-kind	aurora-wasm	inline-unit	executed_passed	0	'test result:' passed
+by-package-kind	aurora-wasm	inline-unit	executed_ignored	0	'test result:' ignored
+by-package-kind	aurora-wasm	inline-unit	executed_failed	0	'test result:' failed
+by-package-kind	aurora-wasm	inline-unit	matched	0	static rows found by name (doc-tests: file+line) in the log
+by-package-kind	aurora-wasm	inline-unit	static_missing_from_log	0	static says it runs, the log does not list it
+by-package-kind	aurora-wasm	integration	static_items	22	test fns (kind inline-unit/integration) or Rust doc code blocks (doc-test) found statically
+by-package-kind	aurora-wasm	integration	static_run_by_cargo_test	22	of those, compiled in the host test build of a target cargo test runs
+by-package-kind	aurora-wasm	integration	static_ignored	0	#[ignore] (or rustdoc 'ignore') among those run
+by-package-kind	aurora-wasm	integration	static_should_panic	0	#[should_panic]
+by-package-kind	aurora-wasm	integration	static_not_run	0	found but never run by cargo test (cfg-excluded, test=false target, non-Rust info string, orphan)
+by-package-kind	aurora-wasm	integration	executed_listed	22	'running N tests' summed over the binaries
+by-package-kind	aurora-wasm	integration	executed_passed	22	'test result:' passed
+by-package-kind	aurora-wasm	integration	executed_ignored	0	'test result:' ignored
+by-package-kind	aurora-wasm	integration	executed_failed	0	'test result:' failed
+by-package-kind	aurora-wasm	integration	matched	22	static rows found by name (doc-tests: file+line) in the log
+by-package-kind	aurora-wasm	integration	static_missing_from_log	0	static says it runs, the log does not list it
+reconciliation	ALL	inline-unit+integration	static_test_fns_all	2373	every test-attributed fn in a target's module tree
+reconciliation	ALL	inline-unit+integration	static_test_fns_run	2373	of those, run by cargo test on the host
+reconciliation	ALL	inline-unit+integration	static_not_run_cfg	0	excluded by cfg (e.g. target_arch = wasm32) from the host test build
+reconciliation	ALL	inline-unit+integration	static_not_run_test_false	0	in a target whose manifest says or defaults to test = false (examples and benches by default)
+reconciliation	ALL	inline-unit+integration	static_not_run_required_features	0	in a target with required-features (cargo test enables no features, so skips it)
+reconciliation	ALL	inline-unit+integration	static_nested_in_fn	0	never collected
+reconciliation	ALL	macro-generated	test_emitting_macros	0	macro_rules! whose body contains #[test]
+reconciliation	ALL	macro-generated	macro_test_instances	0	invocations x #[test] in the body
+reconciliation	ALL	orphan	orphan_files	0	member .rs files no target reaches
+reconciliation	ALL	orphan	orphan_tests	0	#[test] fns in orphan files
+reconciliation	ALL	doc-test	doc_code_blocks_in_lib_docs	52	fenced or indented code blocks in lib-target doc comments
+reconciliation	ALL	doc-test	doc_blocks_not_rust	24	info string makes rustdoc treat it as another language (text, sh, ...)
+reconciliation	ALL	doc-test	doc_blocks_cfg_excluded	0	inside cfg(test) or wasm32-gated code
+reconciliation	ALL	doc-test	doc_tests_static	28	Rust doc blocks rustdoc will run
+reconciliation	ALL	doc-test	doc_tests_static_ignored	1	of which 'ignore'
+reconciliation	ALL	doc-test	doc_tests_indented_flagged	0	heuristic markdown indented code blocks
+reconciliation	ALL	doc-test	doc_blocks_outside_lib	13	code blocks in doc comments of bin/test/example files (rustdoc never runs them) or orphans
+reconciliation	ALL	ALL	static_missing_from_log	0	static says it runs, log does not list it
+reconciliation	ALL	ALL	executed_not_in_static	0	log lists it, no static row matches ()
+reconciliation	ALL	ALL	cfg_attr_attributes	5	#[cfg_attr(...)] seen in reached files (could add test/ignore conditionally): crate/src/kernel/geom/contain.rs:201; crate/src/kernel/geom/contain.rs:226; crate/src/kernel/geom/contain.rs:274; crate/src/kernel/geom/contain.rs:386; crate/src/kernel/geom/contain.rs:431
+reconciliation	ALL	ALL	unknown_cfg_tests	0	tests whose cfg could not be decided
+reconciliation	ALL	ALL	unresolved_mod_files	0	mod declarations whose file was not found: 
+headline	ALL	grep	grep_occurrences_#[test]_in_rs	2385	literal '#[test]' occurrences in every *.rs file at rev, comments and strings included (the second count's 2,385); files: crate/src/model/document.rs=116, crate/src/command/session.rs=82, crate/src/pick.rs=80
+headline	ALL	grep	grep_lines_with_#[test]_in_rs	2384	lines containing '#[test]' (git grep -c / grep -c semantics)
+headline	ALL	grep	grep_lines_starting_#[test]_in_rs	2373	lines whose first non-blank text is '#[test]'
+headline	ALL	lexed	test_attributes_outside_comments_strings	2373	'#[test]' tokens left after blanking comments and literals
+headline	aurora-kernel	grep	purity_rs_occurrences_minus_real	12	occurrences in crate/tests/purity.rs that are its own docs/fixtures, not tests
+headline	ALL	static	test_fns_run_by_cargo_test	2373	test fns cargo test runs on the host (all kinds except doc-test)
+headline	ALL	static	doc_tests_run_by_cargo_test	28	rustdoc blocks
+headline	ALL	executed	nondoc_listed	2373	non-doc tests the binaries listed (passed+ignored+failed)
+headline	ALL	executed	nondoc_passed	2369	non-doc passed
+headline	ALL	executed	nondoc_ignored	4	non-doc ignored
+headline	ALL	executed	doc_listed	28	doc-tests listed
+headline	ALL	executed	doc_passed	27	doc-tests passed
+headline	ALL	executed	doc_ignored	1	doc-tests ignored
+headline	ALL	executed	test_total_passed	2396	sum of passed over every 'test result:' line = what `task.sh test-total` prints
+headline	ALL	executed	test_total_ignored	5	sum of ignored, same definition
+headline	ALL	executed	failed	0	sum of failed
+headline	ALL	executed	lib_unit_finished_s	22.17	aurora-kernel lib unit-test binary 'finished in' (execution only)
+headline	ALL	executed	all_binaries_finished_s	29.32	sum of 'finished in' over every binary
+headline	ALL	executed	build_s	19.82	cargo 'Finished `test` profile' compile time
+headline	ALL	executed	command_wall_s	53.615	zsh time 'total' for the whole command
+session-reported-cargo-total	ALL	day-utc	2026-08-10	1257	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (20:30Z, SESSIONS.d/20260810-203010Z-floe.20260810-195808-e31.md:19); 3 reports, range 1257-1257
+session-reported-cargo-total	ALL	day-utc	2026-08-11	1426	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (20:19Z, SESSIONS.d/20260811-201926Z-nacreous.20260811-194737-403.md:31); 33 reports, range 1260-1435
+session-reported-cargo-total	ALL	day-utc	2026-08-12	1605	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (19:58Z, SESSIONS.d/20260812-195819Z-lodestar.20260812-193023-161.md:28); 31 reports, range 1395-1605
+session-reported-cargo-total	ALL	day-utc	2026-08-13	1773	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (23:27Z, SESSIONS.d/20260813-232700Z-eval.20260813-232443-94f.md:35); 40 reports, range 1568-1773
+session-reported-cargo-total	ALL	day-utc	2026-08-14	1891	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (22:20Z, SESSIONS.d/20260814-222005Z-halcyon.20260814-221221-6ef.md:22); 37 reports, range 1694-1896
+session-reported-cargo-total	ALL	day-utc	2026-08-15	2074	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (21:42Z, SESSIONS.d/20260815-214236Z-skyglow.20260815-171800-dc3.md:15); 73 reports, range 1750-2116
+session-reported-cargo-total	ALL	day-utc	2026-08-16	2195	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (21:06Z, SESSIONS.d/20260816-210600Z-vega.20260816-203208-f20.md:13); 24 reports, range 1991-2195
+session-reported-cargo-total	ALL	day-utc	2026-08-17	2242	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (21:02Z, SESSIONS.d/20260817-210222Z-tromso.20260817-203731-24a.md:13); 34 reports, range 2041-2254
+session-reported-cargo-total	ALL	day-utc	2026-08-18	2348	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (17:38Z, SESSIONS.d/20260818-173822Z-fimbulvet.20260818-134054-45b.md:28); 37 reports, range 2128-2356
+session-reported-cargo-total	ALL	day-utc	2026-08-19	2381	last cargo test total quoted in a SESSIONS.d log stamped this UTC day (21:08Z, SESSIONS.d/20260819-210815Z-nightcap.20260819-204623-93f.md:24); 6 reports, range 2371-2385
+session-reported-cargo-total	ALL	day-cest	2026-08-10	1257	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (22:30 CEST, SESSIONS.d/20260810-203010Z-floe.20260810-195808-e31.md:19); 3 reports, range 1257-1257
+session-reported-cargo-total	ALL	day-cest	2026-08-11	1426	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (22:19 CEST, SESSIONS.d/20260811-201926Z-nacreous.20260811-194737-403.md:31); 33 reports, range 1260-1435
+session-reported-cargo-total	ALL	day-cest	2026-08-12	1605	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (21:58 CEST, SESSIONS.d/20260812-195819Z-lodestar.20260812-193023-161.md:28); 31 reports, range 1395-1605
+session-reported-cargo-total	ALL	day-cest	2026-08-13	1740	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (19:00 CEST, SESSIONS.d/20260813-170005Z-kimik3.20260813-160316-af2.md:26); 32 reports, range 1568-1747
+session-reported-cargo-total	ALL	day-cest	2026-08-14	1868	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (23:53 CEST, SESSIONS.d/20260814-215340Z-keogram.20260814-212939-428.md:5); 40 reports, range 1694-1868
+session-reported-cargo-total	ALL	day-cest	2026-08-15	2074	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (23:42 CEST, SESSIONS.d/20260815-214236Z-skyglow.20260815-171800-dc3.md:15); 78 reports, range 1750-2116
+session-reported-cargo-total	ALL	day-cest	2026-08-16	2195	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (23:06 CEST, SESSIONS.d/20260816-210600Z-vega.20260816-203208-f20.md:13); 24 reports, range 1991-2195
+session-reported-cargo-total	ALL	day-cest	2026-08-17	2242	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (23:02 CEST, SESSIONS.d/20260817-210222Z-tromso.20260817-203731-24a.md:13); 34 reports, range 2041-2254
+session-reported-cargo-total	ALL	day-cest	2026-08-18	2348	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (19:38 CEST, SESSIONS.d/20260818-173822Z-fimbulvet.20260818-134054-45b.md:28); 37 reports, range 2128-2356
+session-reported-cargo-total	ALL	day-cest	2026-08-19	2381	last cargo test total quoted in a SESSIONS.d log stamped this Europe/Stockholm (CEST) day (23:08 CEST, SESSIONS.d/20260819-210815Z-nightcap.20260819-204623-93f.md:24); 6 reports, range 2371-2385
+session-reported-cargo-total	ALL	report	2026-08-19T09:37Z / 11:37 CEST	2371	SESSIONS.d/20260819-093724Z-glimmer.20260819-090715-66a.md:20 (4 ignored); log added by 80ba3f4a, where the static suite predicts a green test-total of 2371 pass, 4 ignored
+session-reported-cargo-total	ALL	report	2026-08-19T10:01Z / 12:01 CEST	2373	SESSIONS.d/20260819-100110Z-glimmer.20260819-090715-66a.md:16 (4 ignored); log added by cc70980f, where the static suite predicts a green test-total of 2373 pass, 4 ignored
+session-reported-cargo-total	ALL	report	2026-08-19T20:16Z / 22:16 CEST	2373	SESSIONS.d/20260819-201610Z-skylark.20260819-200433-4d6.md:3 (4 ignored); log added by 965010b8, where the static suite predicts a green test-total of 2373 pass, 4 ignored
+session-reported-cargo-total	ALL	report	2026-08-19T21:05Z / 23:05 CEST	2376	SESSIONS.d/20260819-210557Z-zodiacal.20260819-200338-f96.md:19 (4 ignored); log added by e8b06c7f, where the static suite predicts a green test-total of 2376 pass, 4 ignored
+session-reported-cargo-total	ALL	report	2026-08-19T21:07Z / 23:07 CEST	2385	SESSIONS.d/20260819-210737Z-keogram.20260819-200238-c18.md:28 (5 ignored); log added by e0324546, where the static suite predicts a green test-total of 2396 pass, 5 ignored
+session-reported-cargo-total	ALL	report	2026-08-19T21:08Z / 23:08 CEST	2381	SESSIONS.d/20260819-210815Z-nightcap.20260819-204623-93f.md:24 (4 ignored); log added by 2343c9bb, where the static suite predicts a green test-total of 2384 pass, 4 ignored
+validator-checks	aurora-kernel	at-rev	what_is_checked_table_rows	23	rows of the '# What is checked' table in crate/src/kernel/topo/validate.rs at e0324546
+validator-checks	aurora-kernel	at-rev	defect_enum_variants	29	variants of pub enum Defect in crate/src/kernel/topo/validate.rs
+validator-checks	aurora-kernel	day-end	2026-08-05	rows 13 / variants 20 (UTC); rows 13 / variants 20 (CEST)	last commit by committer date: UTC 4506a68a, CEST 4506a68a
+validator-checks	aurora-kernel	day-end	2026-08-06	rows 15 / variants 23 (UTC); rows 15 / variants 23 (CEST)	last commit by committer date: UTC 5a1820bf, CEST 5a1820bf
+validator-checks	aurora-kernel	day-end	2026-08-07	rows 15 / variants 23 (UTC); rows 15 / variants 23 (CEST)	last commit by committer date: UTC 5a1820bf, CEST 5a1820bf
+validator-checks	aurora-kernel	day-end	2026-08-08	rows 19 / variants 25 (UTC); rows 19 / variants 25 (CEST)	last commit by committer date: UTC 05faa020, CEST 05faa020
+validator-checks	aurora-kernel	day-end	2026-08-09	rows 19 / variants 25 (UTC); rows 19 / variants 25 (CEST)	last commit by committer date: UTC c481fc0d, CEST c481fc0d; by author date (UTC) fcfc9599 -> rows 19, variants 25; by author date (CEST) 401d0bf6 -> rows 19, variants 25 (an author-date pick is not a clean day boundary: rebased commits keep their author date)
+validator-checks	aurora-kernel	day-end	2026-08-10	rows 19 / variants 25 (UTC); rows 19 / variants 25 (CEST)	last commit by committer date: UTC 9e2b3012, CEST 9e2b3012
+validator-checks	aurora-kernel	day-end	2026-08-11	rows 19 / variants 25 (UTC); rows 19 / variants 25 (CEST)	last commit by committer date: UTC 5399bd14, CEST 5399bd14
+validator-checks	aurora-kernel	day-end	2026-08-12	rows 19 / variants 25 (UTC); rows 19 / variants 25 (CEST)	last commit by committer date: UTC 26ff2bd6, CEST 26ff2bd6
+validator-checks	aurora-kernel	day-end	2026-08-13	rows 20 / variants 26 (UTC); rows 20 / variants 26 (CEST)	last commit by committer date: UTC a4be73e6, CEST fb98681f
+validator-checks	aurora-kernel	day-end	2026-08-14	rows 22 / variants 28 (UTC); rows 21 / variants 27 (CEST)	last commit by committer date: UTC 59709204, CEST a3179eca
+validator-checks	aurora-kernel	day-end	2026-08-15	rows 22 / variants 28 (UTC); rows 22 / variants 28 (CEST)	last commit by committer date: UTC dcd3cf90, CEST dcd3cf90
+validator-checks	aurora-kernel	day-end	2026-08-16	rows 23 / variants 29 (UTC); rows 23 / variants 29 (CEST)	last commit by committer date: UTC 1488932d, CEST 1488932d
+validator-checks	aurora-kernel	day-end	2026-08-17	rows 23 / variants 29 (UTC); rows 23 / variants 29 (CEST)	last commit by committer date: UTC b85eca55, CEST b85eca55
+validator-checks	aurora-kernel	day-end	2026-08-18	rows 23 / variants 29 (UTC); rows 23 / variants 29 (CEST)	last commit by committer date: UTC d7b103f0, CEST d7b103f0
+validator-checks	aurora-kernel	day-end	2026-08-19	rows 23 / variants 29 (UTC); rows 23 / variants 29 (CEST)	last commit by committer date: UTC e0324546, CEST e0324546
+validator-checks	aurora-kernel	transition	2026-08-05T16:12Z	rows 0 / variants 	commit b85fc697 (committer 2026-08-05T18:12:25+02:00, author 2026-08-05T18:12:25+02:00) changed the count; was absent
+validator-checks	aurora-kernel	transition	2026-08-05T19:28Z	rows 13 / variants 20	commit 4506a68a (committer 2026-08-05T21:28:35+02:00, author 2026-08-05T21:28:35+02:00) changed the count; was rows 0 / variants 
+validator-checks	aurora-kernel	transition	2026-08-06T20:36Z	rows 15 / variants 23	commit 5a1820bf (committer 2026-08-06T22:36:55+02:00, author 2026-08-06T22:36:55+02:00) changed the count; was rows 13 / variants 20
+validator-checks	aurora-kernel	transition	2026-08-08T11:47Z	rows 16 / variants 23	commit 0ade3f6b (committer 2026-08-08T13:47:03+02:00, author 2026-08-08T13:47:03+02:00) changed the count; was rows 15 / variants 23
+validator-checks	aurora-kernel	transition	2026-08-08T16:04Z	rows 17 / variants 24	commit f0c605e4 (committer 2026-08-08T18:04:22+02:00, author 2026-08-08T18:04:22+02:00) changed the count; was rows 16 / variants 23
+validator-checks	aurora-kernel	transition	2026-08-08T20:12Z	rows 18 / variants 24	commit adee0bb3 (committer 2026-08-08T22:12:25+02:00, author 2026-08-08T22:12:25+02:00) changed the count; was rows 17 / variants 24
+validator-checks	aurora-kernel	transition	2026-08-08T20:34Z	rows 19 / variants 25	commit 9d005e3a (committer 2026-08-08T22:34:34+02:00, author 2026-08-08T22:34:34+02:00) changed the count; was rows 18 / variants 24
+validator-checks	aurora-kernel	transition	2026-08-13T13:37Z	rows 20 / variants 26	commit e8934d2d (committer 2026-08-13T15:37:50+02:00, author 2026-08-13T15:37:50+02:00) changed the count; was rows 19 / variants 25
+validator-checks	aurora-kernel	transition	2026-08-14T18:29Z	rows 21 / variants 27	commit 4101fcb2 (committer 2026-08-14T20:29:49+02:00, author 2026-08-14T20:29:48+02:00) changed the count; was rows 20 / variants 26
+validator-checks	aurora-kernel	transition	2026-08-14T22:19Z	rows 22 / variants 28	commit 7f57e231 (committer 2026-08-15T00:19:53+02:00, author 2026-08-15T00:19:52+02:00) changed the count; was rows 21 / variants 27
+validator-checks	aurora-kernel	transition	2026-08-16T19:36Z	rows 23 / variants 29	commit 45ab6fbb (committer 2026-08-16T21:36:05+02:00, author 2026-08-16T21:32:38+02:00) changed the count; was rows 22 / variants 28
+validator-checks	aurora-kernel	at-rev	texts_saying_sixteen_invariants	7	PLAN.d/0.4c.md:7; PLAN.d/6.1.md:61; PLAN.d/TOOL-115.md:38; PLAN.md:53; PLAN.md:533; PLAN.md:701; SESSIONS.md:5985
+validator-checks	aurora-kernel	sixteen-statement	PLAN.d/0.4c.md:7	rows 19 / variants 25	line last written by 1d92c0c1 at 2026-08-10T20:32Z (git blame); counts are validate.rs at that commit
+validator-checks	aurora-kernel	sixteen-statement	PLAN.d/6.1.md:61	rows 19 / variants 25	line last written by 81cd386d at 2026-08-12T06:04Z (git blame); counts are validate.rs at that commit
+validator-checks	aurora-kernel	sixteen-statement	PLAN.d/TOOL-115.md:38	rows 19 / variants 25	line last written by 06fb7e87 at 2026-08-12T19:22Z (git blame); counts are validate.rs at that commit
+validator-checks	aurora-kernel	sixteen-statement	PLAN.md:53	rows 13 / variants 20	line last written by 4506a68a at 2026-08-05T19:28Z (git blame); counts are validate.rs at that commit
+validator-checks	aurora-kernel	sixteen-statement	PLAN.md:533	rows 19 / variants 25	line last written by d8898d75 at 2026-08-12T19:01Z (git blame); counts are validate.rs at that commit
+validator-checks	aurora-kernel	sixteen-statement	PLAN.md:701	rows 13 / variants 20	line last written by 4506a68a at 2026-08-05T19:28Z (git blame); counts are validate.rs at that commit
+validator-checks	aurora-kernel	sixteen-statement	SESSIONS.md:5985	rows 16 / variants 23	line last written by 0ade3f6b at 2026-08-08T11:47Z (git blame); counts are validate.rs at that commit
+frontend	aurora (package.json)	ts/svelte	source_files	51	app frontend files at e0324546: *.ts/*.svelte/*.js/*.tsx/*.jsx/*.mjs/*.cjs under src/, what the app builds (index.html loads /src/main.ts; tsconfig.app.json includes src/**/*.ts and src/**/*.svelte)
+frontend	aurora (package.json)	ts/svelte	non_app_script_files	6	the same extensions outside src/, node_modules/ and pkg/ (agent tooling, build configs), not counted as app source: .opencode/plugins/ 4, svelte.config.js 1, vite.config.ts 1
+frontend	aurora (package.json)	ts/svelte	test_files	0	files named *.test.* / *.spec.* or under __tests__/, tests/ or test/, among all 57 files with those extensions (app and non-app)
+frontend	aurora (package.json)	ts/svelte	describe_it_test_calls	0	lines starting describe( / it( / test( in the same 57 files
+frontend	aurora (package.json)	ts/svelte	test_runner_dependencies	0	none of vitest/jest/playwright/mocha/uvu/ava in package.json

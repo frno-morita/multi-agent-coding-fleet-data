@@ -1,0 +1,169 @@
+32334877843	e0324546	2026-08-20T05:14:57Z	Rust core — test, clippy, fmt, wasm32	success	
+32334877843	e0324546	2026-08-20T05:14:58Z	Supply chain — hardening is in force	success	
+32334877843	e0324546	2026-08-20T05:14:57Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+32334877843	e0324546	2026-08-20T05:14:57Z	Rust perf baseline (advisory)	failure	Run pnpm perf:core:check
+32334877843	e0324546	2026-08-20T05:15:21Z	Svelte chrome — typecheck	success	
+32265511923	cc70980f	2026-08-19T14:41:26Z	Supply chain — hardening is in force	success	
+32265511923	cc70980f	2026-08-19T14:41:26Z	Rust perf baseline (advisory)	failure	Run pnpm perf:core:check
+32265511923	cc70980f	2026-08-19T14:41:27Z	Rust core — test, clippy, fmt, wasm32	success	
+32265511923	cc70980f	2026-08-19T14:41:26Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+32265511923	cc70980f	2026-08-19T14:41:47Z	Svelte chrome — typecheck	success	
+32177625851	d7b103f0	2026-08-18T19:37:10Z	Rust core — test, clippy, fmt, wasm32	success	
+32177625851	d7b103f0	2026-08-18T19:37:10Z	Supply chain — hardening is in force	success	
+32177625851	d7b103f0	2026-08-18T19:37:10Z	Rust perf baseline (advisory)	failure	Run pnpm perf:core:check
+32177625851	d7b103f0	2026-08-18T19:37:10Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+32177625851	d7b103f0	2026-08-18T19:37:33Z	Svelte chrome — typecheck	success	
+32043679765	02b0687a	2026-08-17T15:53:18Z	Rust perf baseline (advisory)	failure	Run pnpm perf:core:check
+32043679765	02b0687a	2026-08-17T15:53:18Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+32043679765	02b0687a	2026-08-17T15:53:18Z	Supply chain — hardening is in force	success	
+32043679765	02b0687a	2026-08-17T15:53:19Z	Rust core — test, clippy, fmt, wasm32	success	
+32043679765	02b0687a	2026-08-17T15:53:38Z	Svelte chrome — typecheck	success	
+31972884820	1488932d	2026-08-16T21:14:05Z	Rust core — test, clippy, fmt, wasm32	success	
+31972884820	1488932d	2026-08-16T21:14:05Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31972884820	1488932d	2026-08-16T21:14:07Z	Rust perf baseline (advisory)	failure	Run pnpm perf:core:check
+31972884820	1488932d	2026-08-16T21:14:05Z	Supply chain — hardening is in force	success	
+31972884820	1488932d	2026-08-16T21:14:26Z	Svelte chrome — typecheck	success	
+31946762571	4dc2e9e9	2026-08-16T12:19:54Z	Supply chain — hardening is in force	success	
+31946762571	4dc2e9e9	2026-08-16T12:19:54Z	Rust perf baseline (advisory)	failure	Run pnpm perf:core:check
+31946762571	4dc2e9e9	2026-08-16T12:19:56Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31946762571	4dc2e9e9	2026-08-16T12:19:54Z	Rust core — test, clippy, fmt, wasm32	success	
+31946762571	4dc2e9e9	2026-08-16T12:20:15Z	Svelte chrome — typecheck	success	
+31935503153	a6318e98	2026-08-16T08:04:01Z	Rust perf baseline (advisory)	failure	Run pnpm perf:core:check
+31935503153	a6318e98	2026-08-16T08:04:01Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31935503153	a6318e98	2026-08-16T08:04:03Z	Rust core — test, clippy, fmt, wasm32	success	
+31935503153	a6318e98	2026-08-16T08:04:01Z	Supply chain — hardening is in force	success	
+31935503153	a6318e98	2026-08-16T08:04:19Z	Svelte chrome — typecheck	success	
+31934026241	de918b77	2026-08-16T07:30:05Z	Rust core — test, clippy, fmt, wasm32	success	
+31934026241	de918b77	2026-08-16T07:30:05Z	Rust perf baseline (advisory)	failure	Run pnpm perf:core:check
+31934026241	de918b77	2026-08-16T07:30:05Z	Supply chain — hardening is in force	success	
+31934026241	de918b77	2026-08-16T07:30:05Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31934026241	de918b77	2026-08-16T07:30:21Z	Svelte chrome — typecheck	success	
+31879502042	0e880c85	2026-08-15T10:26:10Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31879502042	0e880c85	2026-08-15T10:26:10Z	Rust core — test, clippy, fmt, wasm32	success	
+31879502042	0e880c85	2026-08-15T10:26:10Z	Supply chain — hardening is in force	success	
+31879502042	0e880c85	2026-08-15T10:26:28Z	Svelte chrome — typecheck	success	
+31878533332	162dc78d	2026-08-15T10:02:51Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31878533332	162dc78d	2026-08-15T10:02:52Z	Rust core — test, clippy, fmt, wasm32	success	
+31878533332	162dc78d	2026-08-15T10:02:51Z	Supply chain — hardening is in force	success	
+31878533332	162dc78d	2026-08-15T10:03:11Z	Svelte chrome — typecheck	success	
+31873971562	95c5f073	2026-08-15T08:14:01Z	Supply chain — hardening is in force	success	
+31873971562	95c5f073	2026-08-15T08:14:01Z	Rust core — test, clippy, fmt, wasm32	success	
+31873971562	95c5f073	2026-08-15T08:14:00Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31873971562	95c5f073	2026-08-15T08:14:20Z	Svelte chrome — typecheck	success	
+31866242563	de54e965	2026-08-15T05:09:32Z	Rust core — test, clippy, fmt, wasm32	success	
+31866242563	de54e965	2026-08-15T05:09:32Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31866242563	de54e965	2026-08-15T05:09:33Z	Supply chain — hardening is in force	success	
+31866242563	de54e965	2026-08-15T05:09:55Z	Svelte chrome — typecheck	success	
+31845235588	22c6a345	2026-08-14T22:05:52Z	Supply chain — hardening is in force	success	
+31845235588	22c6a345	2026-08-14T22:05:50Z	Rust core — test, clippy, fmt, wasm32	success	
+31845235588	22c6a345	2026-08-14T22:05:50Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31845235588	22c6a345	2026-08-14T22:06:12Z	Svelte chrome — typecheck	success	
+31753944582	bd3c06bc	2026-08-13T23:28:34Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31753944582	bd3c06bc	2026-08-13T23:28:34Z	Rust core — test, clippy, fmt, wasm32	success	
+31753944582	bd3c06bc	2026-08-13T23:28:34Z	Supply chain — hardening is in force	success	
+31753944582	bd3c06bc	2026-08-13T23:28:53Z	Svelte chrome — typecheck	success	
+31727132628	fb98681f	2026-08-13T17:43:33Z	Rust core — test, clippy, fmt, wasm32	success	
+31727132628	fb98681f	2026-08-13T17:43:41Z	Supply chain — hardening is in force	success	
+31727132628	fb98681f	2026-08-13T17:43:33Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31727132628	fb98681f	2026-08-13T17:44:02Z	Svelte chrome — typecheck	success	
+31726377916	c9a2321f	2026-08-13T17:34:27Z	Supply chain — hardening is in force	success	
+31726377916	c9a2321f	2026-08-13T17:34:27Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31726377916	c9a2321f	2026-08-13T17:34:27Z	Rust core — test, clippy, fmt, wasm32	success	
+31726377916	c9a2321f	2026-08-13T17:34:47Z	Svelte chrome — typecheck	success	
+31724699574	f899c0a9	2026-08-13T17:14:28Z	Rust core — test, clippy, fmt, wasm32	success	
+31724699574	f899c0a9	2026-08-13T17:14:28Z	Supply chain — hardening is in force	success	
+31724699574	f899c0a9	2026-08-13T17:14:27Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31724699574	f899c0a9	2026-08-13T17:14:48Z	Svelte chrome — typecheck	success	
+31671551936	ba3789f4	2026-08-13T05:47:52Z	Supply chain — hardening is in force	success	
+31671551936	ba3789f4	2026-08-13T05:47:52Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31671551936	ba3789f4	2026-08-13T05:47:53Z	Rust core — test, clippy, fmt, wasm32	success	
+31671551936	ba3789f4	2026-08-13T05:48:13Z	Svelte chrome — typecheck	success	
+31632623826	4ff58ef5	2026-08-12T19:26:07Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31632623826	4ff58ef5	2026-08-12T19:26:14Z	Supply chain — hardening is in force	success	
+31632623826	4ff58ef5	2026-08-12T19:26:06Z	Rust core — test, clippy, fmt, wasm32	success	
+31632623826	4ff58ef5	2026-08-12T19:26:32Z	Svelte chrome — typecheck	success	
+31606202849	253a1903	2026-08-12T14:20:13Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31606202849	253a1903	2026-08-12T14:20:12Z	Rust core — test, clippy, fmt, wasm32	success	
+31606202849	253a1903	2026-08-12T14:20:12Z	Supply chain — hardening is in force	success	
+31606202849	253a1903	2026-08-12T14:20:34Z	Svelte chrome — typecheck	success	
+31600116293	302950e6	2026-08-12T13:11:01Z	Supply chain — hardening is in force	success	
+31600116293	302950e6	2026-08-12T13:11:01Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31600116293	302950e6	2026-08-12T13:11:02Z	Rust core — test, clippy, fmt, wasm32	success	
+31600116293	302950e6	2026-08-12T13:11:17Z	Svelte chrome — typecheck	success	
+31524606603	5395b619	2026-08-11T18:48:11Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31524606603	5395b619	2026-08-11T18:48:12Z	Rust core — test, clippy, fmt, wasm32	success	
+31524606603	5395b619	2026-08-11T18:48:11Z	Supply chain — hardening is in force	success	
+31524606603	5395b619	2026-08-11T18:48:32Z	Svelte chrome — typecheck	success	
+31521506983	5892c26b	2026-08-11T18:12:23Z	Supply chain — hardening is in force	success	
+31521506983	5892c26b	2026-08-11T18:12:23Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31521506983	5892c26b	2026-08-11T18:12:31Z	Rust core — test, clippy, fmt, wasm32	success	
+31521506983	5892c26b	2026-08-11T18:12:41Z	Svelte chrome — typecheck	success	
+31520856499	a467f8da	2026-08-11T18:04:53Z	Rust core — test, clippy, fmt, wasm32	success	
+31520856499	a467f8da	2026-08-11T18:04:54Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31520856499	a467f8da	2026-08-11T18:04:54Z	Supply chain — hardening is in force	success	
+31520856499	a467f8da	2026-08-11T18:05:16Z	Svelte chrome — typecheck	success	
+31519895605	273b8952	2026-08-11T17:53:37Z	Supply chain — hardening is in force	success	
+31519895605	273b8952	2026-08-11T17:53:43Z	Rust core — test, clippy, fmt, wasm32	success	
+31519895605	273b8952	2026-08-11T17:53:35Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31519895605	273b8952	2026-08-11T17:53:58Z	Svelte chrome — typecheck	success	
+31516902319	5a98320c	2026-08-11T17:18:56Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31516902319	5a98320c	2026-08-11T17:18:43Z	Supply chain — hardening is in force	success	
+31516902319	5a98320c	2026-08-11T17:18:48Z	Rust core — test, clippy, fmt, wasm32	success	
+31516902319	5a98320c	2026-08-11T17:19:02Z	Svelte chrome — typecheck	success	
+31514092863	959d574e	2026-08-11T16:45:41Z	Supply chain — hardening is in force	success	
+31514092863	959d574e	2026-08-11T16:45:41Z	Rust core — test, clippy, fmt, wasm32	success	
+31514092863	959d574e	2026-08-11T16:45:41Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31514092863	959d574e	2026-08-11T16:46:01Z	Svelte chrome — typecheck	success	
+31497302893	5c04c105	2026-08-11T13:39:23Z	Rust core — test, clippy, fmt, wasm32	success	
+31497302893	5c04c105	2026-08-11T13:39:23Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31497302893	5c04c105	2026-08-11T13:39:23Z	Supply chain — hardening is in force	success	
+31497302893	5c04c105	2026-08-11T13:39:51Z	Svelte chrome — typecheck	success	
+31482008681	3996e6d9	2026-08-11T10:23:48Z	Rust core — test, clippy, fmt, wasm32	success	
+31482008681	3996e6d9	2026-08-11T10:23:56Z	Supply chain — hardening is in force	success	
+31482008681	3996e6d9	2026-08-11T10:23:48Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31482008681	3996e6d9	2026-08-11T10:24:15Z	Svelte chrome — typecheck	success	
+31469063117	6fe81ab1	2026-08-11T07:28:23Z	Rust core — test, clippy, fmt, wasm32	success	
+31469063117	6fe81ab1	2026-08-11T07:28:21Z	Supply chain — hardening is in force	success	
+31469063117	6fe81ab1	2026-08-11T07:28:15Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31469063117	6fe81ab1	2026-08-11T07:28:43Z	Svelte chrome — typecheck	success	
+31402346250	aab80e47	2026-08-10T15:12:43Z	Rust core — test, clippy, fmt, wasm32	success	
+31402346250	aab80e47	2026-08-10T15:12:43Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31402346250	aab80e47	2026-08-10T15:12:43Z	Supply chain — hardening is in force	success	
+31402346250	aab80e47	2026-08-10T15:13:05Z	Svelte chrome — typecheck	success	
+31371763020	1a616f98	2026-08-10T08:49:21Z	Supply chain — hardening is in force	success	
+31371763020	1a616f98	2026-08-10T08:49:22Z	Rust core — test, clippy, fmt, wasm32	success	
+31371763020	1a616f98	2026-08-10T08:49:13Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31371763020	1a616f98	2026-08-10T08:49:42Z	Svelte chrome — typecheck	success	
+31333773422	c481fc0d	2026-08-09T20:15:07Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31333773422	c481fc0d	2026-08-09T20:15:07Z	Rust core — test, clippy, fmt, wasm32	success	
+31333773422	c481fc0d	2026-08-09T20:15:07Z	Supply chain — hardening is in force	success	
+31333773422	c481fc0d	2026-08-09T20:15:30Z	Svelte chrome — typecheck	success	
+31331981016	9c0e78f3	2026-08-09T19:34:03Z	Rust core — test, clippy, fmt, wasm32	success	
+31331981016	9c0e78f3	2026-08-09T19:34:03Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31331981016	9c0e78f3	2026-08-09T19:34:03Z	Supply chain — hardening is in force	success	
+31331981016	9c0e78f3	2026-08-09T19:34:29Z	Svelte chrome — typecheck	success	
+31278557126	92192207	2026-08-08T21:07:35Z	Rust core — test, clippy, fmt, wasm32	success	
+31278557126	92192207	2026-08-08T21:07:35Z	Supply chain — hardening is in force	success	
+31278557126	92192207	2026-08-08T21:07:34Z	Coordination scripts — shellcheck and selftest	failure	task.sh selftest
+31278557126	92192207	2026-08-08T21:07:57Z	Svelte chrome — typecheck	success	
+31255765094	0ade3f6b	2026-08-08T11:47:31Z	Supply chain — hardening is in force	success	
+31255765094	0ade3f6b	2026-08-08T11:47:21Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31255765094	0ade3f6b	2026-08-08T11:47:23Z	Rust core — test, clippy, fmt, wasm32	success	
+31255765094	0ade3f6b	2026-08-08T11:47:52Z	Svelte chrome — typecheck	success	
+31126976268	4b2f076c	2026-08-06T19:34:04Z	Rust core — test, clippy, fmt, wasm32	cancelled	
+31126976268	4b2f076c	2026-08-06T19:34:04Z	Coordination scripts — shellcheck and selftest	cancelled	
+31126976268	4b2f076c	2026-08-06T19:36:03Z	Supply chain — hardening is in force	failure	
+31126976268	4b2f076c	2026-08-06T20:21:04Z	Svelte chrome — typecheck	skipped	
+31124102677	80d53780	2026-08-06T17:51:36Z	Supply chain — hardening is in force	success	
+31124102677	80d53780	2026-08-06T17:52:12Z	Rust core — test, clippy, fmt, wasm32	success	
+31124102677	80d53780	2026-08-06T17:51:36Z	Coordination scripts — shellcheck and selftest	failure	shellcheck
+31124102677	80d53780	2026-08-06T17:52:17Z	Svelte chrome — typecheck	cancelled	
+31092078924	01dccdd3	2026-08-06T10:09:15Z	Svelte chrome — typecheck	success	
+31092078924	01dccdd3	2026-08-06T10:09:07Z	Coordination scripts — shellcheck and selftest	success	
+31092078924	01dccdd3	2026-08-06T10:09:08Z	Rust core — test, clippy, fmt, wasm32	success	
+31087284407	fee776e9	2026-08-06T09:00:56Z	Rust core — test, clippy, fmt, wasm32	success	
+31087284407	fee776e9	2026-08-06T09:00:56Z	Svelte chrome — typecheck	success	
+31087284407	fee776e9	2026-08-06T09:00:56Z	Coordination scripts — shellcheck and selftest	success	
+31039599194	4506a68a	2026-08-05T19:28:54Z	Rust core — test, clippy, fmt, wasm32	success	
+31039599194	4506a68a	2026-08-05T19:28:55Z	Svelte chrome — typecheck	success	
+31039599194	4506a68a	2026-08-05T19:28:55Z	Coordination scripts — shellcheck and selftest	success	

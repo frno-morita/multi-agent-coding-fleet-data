@@ -1,0 +1,102 @@
+id	bucket	coder	decision_abbrev
+D1	P	coder1	Command framework and tool state machines in Rust, pure and host-testable
+D2	P	coder1	Phase 0 foundations fully before features 1–5
+D3	P	coder1	Top-5 features as listed below, unchanged
+D4	P	coder1	SubD rejected as a substrate
+D5	P	coder1	Build our own B-rep kernel, mirroring truck-geotrait trait shapes
+D6	P	coder1	Semantic/BIM element model designed in from Phase 0
+D7	P	coder1	Kernel f64, renderer f32
+D8	P	coder1	Georeferencing is a first-class Document concern, not a render detail (resolves Q1)
+D9	P	coder1	Port geometry/extrude.rs's test invariants into the B-rep extrude, then delete the module 
+D10	P	coder1	SETUP-2 lands EntityId as a working type with a frozen public API, not a todo!() stub; 0.6
+D11	CF	coder1	At 2–3 agents, manage shared-tree interference by *scheduling* (see the collision-risk tab
+D12	P	coder1	When two designs both satisfy the invariants, take the one that will not need a breaking c
+D13	CF	coder1	A RECUR-IDEAS pass triages the open queue in batch — unlimited reject and decide outcomes 
+D14	CF	coder1	A RECUR-IDEAS pass does the cheap outcomes over the whole list first and its one promotion
+D15	CF	coder1	decide rows exit via a fifth status, settled, and transcribing the user's answer is a chea
+D16	P	coder1	A CPlane derived from a planar face keeps the face's own u as its X axis, orthonormalised,
+D17	P	coder1	EdgeUse.pcurve stays Option, and the winding check's (u, v) form lands in the same change 
+D18	CF	coder1	Open questions are re-reported in every session's final message, unconditionally, with eac
+D19	P	coder1	geometry::extrude_polygon never gains a holes parameter: openings are the kernel Profile's
+D20	P	coder1	The model gets no Layer entity: Element stays the sole owner of visibility, and a Rhino-st
+D21	P	coder1	A topo/ test may not depend on kernel/ops, and the two prism builders are not duplicates: 
+D22	O	coder1	Every pnpm setting lives in pnpm-workspace.yaml in camelCase, the minimumReleaseAge floor 
+D23	CF	coder1	done's gate is scoped to the finishing task's own files: the Rust legs always, plus a non-
+D24	O	coder1	PLAN.md cites code by file#anchor, never by line number, in every live section — and the f
+D25	P	coder1	Aurora is one product with two object kinds: a direct modeller (Rhino-like) whose objects 
+D26	P	coder1	Topological deletion is mark-and-sweep over roots: removing a solid deletes what is reacha
+D27	P	coder1	NameRole names an entity by a canonical *bounded* FaceSet, and a name's identity is define
+D28	CF	coder1	Stay single-tree. At 1–3 agents, shared-tree interference is managed by scheduling (D11), 
+D29	P	coder1	A pure module never carries wasm_bindgen, not even behind cfg_attr. A type that must cross
+D30	P	coder1	Invariant 2 has no exemption at the JS boundary: addExtrusion's footprint widens to f64, a
+D31	CF	coder1	A row's files entry declares an intent to edit, not an exclusive reservation. A nearer row
+D32	CF	coder1	The historical baseline moves out of PLAN.md into its own dated file, BASELINE.md, which a
+D33	CF	coder1	A raised-by name identifies a SESSION, not an agent: AURORA_AGENT keeps the six-name vocab
+D34	CF	coder1	An open idea may carry a CORRECTION without leaving the queue, and done is what finds the 
+D35	CF	coder1	The detached-worktree escape hatch becomes a scripts/task.sh subcommand, not a paragraph i
+D36	CF	coder1	The outcome column is an unbounded RECORD and the idea column is a capped SCANNABLE LINE. 
+D37	CF	coder1	claim CHECKS the owner string it is handed rather than only echoing it, and the session id
+D38	P	coder1	Session state — cplane and last_point — stays OUTSIDE the undo ring: undo restores the dra
+D39	P	coder1	A #[cfg(test)] module inside a wasm32-gated module is compiled by NOTHING, so pure logic m
+D40	P	coder1	Pure logic does not live in a wasm32-gated module. A gated module holds only code that gen
+D41	CF	coder1	Process overhead is capped (user-directed 2026-08-08): the idea bar rises to defect/blocke
+D42	CF	coder1	The idea queue is archived and no standing triage task remains. .aurora/ideas.tsv restarts
+D43	P	coder1	An element's placement is RELATIVE to its level's frame: world pose = the level's frame (a
+D44	P	coder1	The seed scene lives in Rust: pure data in crate/src/geometry/seed.rs, one exported seed()
+D45	CF	coder1	Every session commits its own work when its task completes: after done and the PLAN.md/SES
+D46	P	coder1	No browser/pixel-level test exists and none is added until 1.3 lands. Accepted and recorde
+D47	P	coder1	The render chord budget is ChordBudget in kernel/tess.rs — a metric newtype, 1 mm by defau
+D48	P	coder1	A drawn curve is session-scoped drawing context, not a document object: it lives in a Curv
+D49	P	coder1	A drawing tool authors its solid in MODEL coordinates, and Element::placement states where
+D50	P	coder1	A swept footprint's ElementClass is read from its plan THICKNESS and LENGTH — 2A/P and P/2
+D51	P	coder1	A stored element colour is Element::color_override: non-premultiplied 8-bit RGBA whose com
+D52	P	coder1	A right click in the viewport is Enter, and only when the pointer did not travel past a cl
+D53	CF	coder1	claim REFUSES an owner naming nobody — it does not warn — and session RECORDS what it mint
+D54	CF	coder1	Commits go by pathspec — git commit -m "<id>: …" -- <own files> — and git add leaves the r
+D55	CF	coder1	Ideas-queue triage passes run ONLY on a Fable-family model, and a pass may promote up to T
+D56	CF	coder1	D54 gains its one exception: a finishing session runs git add on exactly its own new .auro
+D57	P	coder1	The selection set lives in session/app state, not in the Document
+D58	O	coder1	PERSISTENCE.md and opencode.json are tracked. What AGENTS.md cites as enforced must be in 
+D59	CF	coder1	Finishing commits go through a task.sh commit helper that refuses (or drops and reports — 
+D60	P	coder1	The viewport gesture map is Rhino's: when Phase 2's marquee lands, an unmodified left-drag
+D61	P	coder1	Shift is the pan-and-extend modifier, never Rhino's held-Shift temporary Ortho: Shift+drag
+D62	CF	coder1	The repo migrates to per-agent workspaces, remote-ref claims and branch landing, per MIGRA
+D63	CF	coder1	The board remote on a single machine is a bare repository at ../aurora.git, registered as 
+D64	CF	coder1	A landed task is rebased onto the integration branch and fast-forwarded — linear history, 
+D65	CF	coder1	The landing agent itself re-runs the done gate on the POST-rebase result and lands with a 
+D66	CF	coder1	The files: overlap lint survives the migration unchanged (Q4)
+D67	CF	coder1	Id allocation moves to ref-CAS creation on the board remote (refs/aurora/ids/<id>), and id
+D68	CF	coder1	SESSIONS.md is frozen as history; a session's write-up is ONE file under SESSIONS.d/, name
+D69	CF	coder1	The two row queues are directories of one-row files: .aurora/tasks.d/<id>.tsv and .aurora/
+D70	CF	coder1	Board order is DERIVED, never hand-maintained: status/next sort not-done rows by transitiv
+D71	CF	coder1	PLAN.md's per-task briefs split into PLAN.d/<id>.md, one file per id (Stage A4 of MIGRATIO
+D72	CF	coder1	Decision numbers are minted, never read off the log: task.sh mint decision allocates the n
+D73	CF	coder1	Stage C of MIGRATION.md: live coordination state moves to the ref database of the board re
+D74	CF	coder1	session records every mint on the board too: refs/aurora/sessions/<session-id> (blob: sess
+D75	CF	coder1	Stage B of MIGRATION.md: every agent session works in its OWN git worktree. task.sh worksp
+D76	CF	coder1	Session telemetry: every agent session cuts ONE row under .aurora/stats.d/<opencode-sessio
+D77	CF	coder1	Orchestration telemetry as board refs: every done-gate outcome and every land outcome push
+D78	CF	coder1	Stage D of MIGRATION.md is not built: the migration concludes at A+B+C (plus the T/U telem
+D79	CF	coder1	sccache adopted machine-locally (v0.17.0 via cargo install --locked), wired as rustc-wrapp
+D80	P	coder1	A tool learns what is selected through ToolContext::selected_curves: &[DrawnCurveId], hand
+D81	P	coder1	The crate is a Cargo WORKSPACE: aurora-kernel (crate/, whose lib is still the aurora crate
+D83	P	coder1	The named-CPlane store is DERIVED from the levels, not stored: Document::named_frames() yi
+D84	P	coder1	kernel::ops::subtract accepts the family where the tool meets the host ONLY through the in
+D85	P	coder1	A named frame that is not a level is a BTreeMap<String, CPlane> field on Document (store_f
+D86	P	coder1	FaceRole gains Boolean { operand_face: u32 } — a face born on the cut of a boolean is a TH
+D88	P	coder1	An imported terrain Site is minted AUTHORED: F9d attaches the TOOL-137 heightfield solid t
+D89	P	coder1	The GeoTIFF DEM backend defers its codec choice; the door stays reserved behind import_dem
+D90	CF	coder1	The agent seat is flat-rate: dollars are not a scarce resource in this repo's orchestratio
+D91	P	coder1	The headless perf-capture harness is its OWN repository that depends on this one — playwri
+D92	P	coder1	cp aliases to Copy; CPlane takes cpl — the AutoCAD/Rhino muscle-memory reflex wins because
+D93	P	coder1	e aliases to Delete — the Rhino/ACAD erase reflex is registered; the Delete command's name
+D94	P	coder1	The chrome's terrain-import report crosses as the completed command's prompt message (stat
+D95	P	coder1	Aurora's named IFC4 Reference View consumer is BIMvision — the free, RV-focused Windows vi
+D96	P	coder1	Paper space is a typed fourth frame, decided ahead of the first sheet row: PaperPoint (met
+D97	P	coder1	Heightfield samples are absolute z, stated once at the type: elevation(i, j) IS the model-
+D98	P	coder1	The display-unit readout lives in the Viewport corner legend, beside grid 1 m / 10 m — not
+D99	P	coder1	The wasm address-space contract is recorded in three columns and the answer today is the f
+D100	P	coder1	Topology-resident heightfields are origin-anchored — grid origin x/y (0, 0) exactly — and 
+D101	P	coder1	The rendering ambition is HIGH and recorded: the viewport grows to presentation grade on i
+D102	P	coder1	The ambition is recorded: Aurora aims LONG-TERM at excellence, with PERFORMANCE and AGENTI
+D103	CF	coder1	The scripts/task.sh full multi-file split (the 2026-08-17 panel's P3) is REJECTED on measu

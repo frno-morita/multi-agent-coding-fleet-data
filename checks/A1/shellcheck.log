@@ -1,0 +1,18 @@
+ShellCheck - shell script analysis tool
+version: 0.11.0
+license: GNU General Public License, version 3
+website: https://www.shellcheck.net
+
+In scripts/agent_report.sh line 64:
+PARK_WEEK_BUDGET_H=-
+^----------------^ SC2034 (warning): PARK_WEEK_BUDGET_H appears unused. Verify use (or export if used externally).
+
+
+In scripts/agent_report.sh line 529:
+printf '   $7.77/line session filed TOOL-73..78). Highest-provenance rows:\n'
+       ^-- SC2016 (info): Expressions don't expand in single quotes, use double quotes for that.
+
+For more information:
+  https://www.shellcheck.net/wiki/SC2034 -- PARK_WEEK_BUDGET_H appears unused...
+  https://www.shellcheck.net/wiki/SC2016 -- Expressions don't expand in singl...
+## exit 1

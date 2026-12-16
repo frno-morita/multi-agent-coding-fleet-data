@@ -1,0 +1,200 @@
+box_4x3x2.5	kernel_solid_volume	3.00000000000000000e1
+box_4x3x2.5	kernel_validate_defects	0
+box_4x3x2.5	kernel_shells	1
+box_4x3x2.5	kernel_q_class	Generic
+box_4x3x2.5	kernel_q_volume	3.00000000000000000e1
+box_4x3x2.5	kernel_q_footprint	1.20000000000000000e1
+box_4x3x2.5	kernel_qto_NetVolume	3.00000000000000000e1
+box_4x3x2.5	kernel_qto_GrossFootprintArea	1.20000000000000000e1
+box_4x3x2.5	stl_file	box_4x3x2.5.stl
+lplan_prism	kernel_solid_volume	5.40000000000000000e1
+lplan_prism	kernel_validate_defects	0
+lplan_prism	kernel_shells	1
+lplan_prism	kernel_q_class	Generic
+lplan_prism	kernel_q_volume	5.40000000000000000e1
+lplan_prism	kernel_q_footprint	1.80000000000000000e1
+lplan_prism	kernel_qto_NetVolume	5.40000000000000000e1
+lplan_prism	kernel_qto_GrossFootprintArea	1.80000000000000000e1
+lplan_prism	stl_file	lplan_prism.stl
+ngon32_prism	kernel_solid_volume	1.40465031851612423e1
+ngon32_prism	kernel_validate_defects	0
+ngon32_prism	kernel_shells	1
+ngon32_prism	kernel_q_class	Generic
+ngon32_prism	kernel_q_volume	1.40465031851612423e1
+ngon32_prism	kernel_q_footprint	7.02325159258062026e0
+ngon32_prism	kernel_qto_NetVolume	1.40465031851612423e1
+ngon32_prism	kernel_qto_GrossFootprintArea	7.02325159258062026e0
+ngon32_prism	stl_file	ngon32_prism.stl
+star7_prism	kernel_solid_volume	1.03264329909978940e1
+star7_prism	kernel_validate_defects	0
+star7_prism	kernel_shells	1
+star7_prism	kernel_q_class	Wall
+star7_prism	kernel_q_volume	1.03264329909978940e1
+star7_prism	kernel_q_footprint	6.07437234764581913e0
+star7_prism	kernel_q_wall_gross_side_area	2.01351402664102110e1
+star7_prism	kernel_q_wall_net_side_area	2.01351402664102110e1
+star7_prism	kernel_qto_NetVolume	1.03264329909978940e1
+star7_prism	kernel_qto_NetFootprintArea	6.07437234764581913e0
+star7_prism	kernel_qto_GrossSideArea	2.01351402664102110e1
+star7_prism	kernel_qto_NetSideArea	2.01351402664102110e1
+star7_prism	stl_file	star7_prism.stl
+far_box_at_5km	kernel_solid_volume	1.00000000000000000e0
+far_box_at_5km	kernel_validate_defects	0
+far_box_at_5km	kernel_shells	1
+far_box_at_5km	kernel_q_class	Generic
+far_box_at_5km	kernel_q_volume	1.00000000000000000e0
+far_box_at_5km	kernel_q_footprint	1.00000000000000000e0
+far_box_at_5km	kernel_qto_NetVolume	1.00000000000000000e0
+far_box_at_5km	kernel_qto_GrossFootprintArea	1.00000000000000000e0
+far_box_at_5km	stl_file	far_box_at_5km.stl
+wall_door	mint_opening	Ok
+wall_door	kernel_solid_volume	4.80000000000001137e0
+wall_door	kernel_validate_defects	0
+wall_door	kernel_shells	1
+wall_door	kernel_q_class	Wall
+wall_door	kernel_q_volume	4.80000000000001137e0
+wall_door	kernel_q_footprint	1.80000000000000426e0
+wall_door	kernel_q_wall_gross_side_area	1.93000000000000114e1
+wall_door	kernel_q_wall_net_side_area	1.73000000000000114e1
+wall_door	kernel_qto_NetVolume	4.80000000000001137e0
+wall_door	kernel_qto_NetFootprintArea	1.80000000000000426e0
+wall_door	kernel_qto_GrossSideArea	1.93000000000000114e1
+wall_door	kernel_qto_NetSideArea	1.73000000000000114e1
+wall_door	stl_file	wall_door.stl
+section_wall_door_z1.0	kernel_section_loops	2
+section_wall_door_z2.5	kernel_section_loops	1
+wall_multi	mint_opening_win_a	Ok
+wall_multi	mint_opening_win_b	Ok
+wall_multi	mint_opening_door_c	Ok
+wall_multi	kernel_solid_volume	5.14199999999997992e0
+wall_multi	kernel_validate_defects	0
+wall_multi	kernel_shells	1
+wall_multi	kernel_q_class	Wall
+wall_multi	kernel_q_volume	5.14199999999997992e0
+wall_multi	kernel_q_footprint	2.47999999999999110e0
+wall_multi	kernel_q_wall_gross_side_area	2.96099999999999923e1
+wall_multi	kernel_q_wall_net_side_area	2.53199999999999932e1
+wall_multi	kernel_qto_NetVolume	5.14199999999997992e0
+wall_multi	kernel_qto_NetFootprintArea	2.47999999999999110e0
+wall_multi	kernel_qto_GrossSideArea	2.96099999999999923e1
+wall_multi	kernel_qto_NetSideArea	2.53199999999999932e1
+wall_multi	stl_file	wall_multi.stl
+section_wall_multi_z1.5	kernel_section_loops	4
+section_wall_multi_elev	kernel_section_loops	3
+wall_plain	kernel_solid_volume	5.39999999999994884e0
+wall_plain	kernel_validate_defects	0
+wall_plain	kernel_shells	1
+wall_plain	kernel_q_class	Wall
+wall_plain	kernel_q_volume	5.39999999999994884e0
+wall_plain	kernel_q_footprint	1.79999999999998295e0
+wall_plain	kernel_q_wall_gross_side_area	2.06999999999999744e1
+wall_plain	kernel_q_wall_net_side_area	2.06999999999999744e1
+wall_plain	kernel_qto_NetVolume	5.39999999999994884e0
+wall_plain	kernel_qto_NetFootprintArea	1.79999999999998295e0
+wall_plain	kernel_qto_GrossSideArea	2.06999999999999744e1
+wall_plain	kernel_qto_NetSideArea	2.06999999999999744e1
+wall_plain	stl_file	wall_plain.stl
+section_box_z1.25	kernel_section_loops	1
+section_box_x2	kernel_section_loops	1
+section_box_z0_on_face	kernel_section	Err(Grazing { edge: EdgeId(EntityId { index: 0, generation: 0 }), face: FaceId(EntityId { index: 3, generation: 0 }), distance: 0.0 })
+xf_rotate37_translate	outcome	Ok
+xf_rotate37_translate	kernel_solid_volume	2.99999999999999574e1
+xf_rotate37_translate	kernel_validate_defects	0
+xf_rotate37_translate	kernel_shells	1
+xf_rotate37_translate	kernel_q_class	Generic
+xf_rotate37_translate	kernel_q_volume	2.99999999999999574e1
+xf_rotate37_translate	kernel_q_footprint	1.56974242605195542e1
+xf_rotate37_translate	kernel_qto_NetVolume	2.99999999999999574e1
+xf_rotate37_translate	kernel_qto_GrossFootprintArea	1.56974242605195542e1
+xf_rotate37_translate	stl_file	xf_rotate37_translate.stl
+xf_scale_2_0.5_3	outcome	Ok
+xf_scale_2_0.5_3	kernel_solid_volume	9.00000000000000000e1
+xf_scale_2_0.5_3	kernel_validate_defects	0
+xf_scale_2_0.5_3	kernel_shells	1
+xf_scale_2_0.5_3	kernel_q_class	Generic
+xf_scale_2_0.5_3	kernel_q_volume	9.00000000000000000e1
+xf_scale_2_0.5_3	kernel_q_footprint	1.20000000000000000e1
+xf_scale_2_0.5_3	kernel_qto_NetVolume	9.00000000000000000e1
+xf_scale_2_0.5_3	kernel_qto_GrossFootprintArea	1.20000000000000000e1
+xf_scale_2_0.5_3	stl_file	xf_scale_2_0.5_3.stl
+xf_mirror_x	outcome	Err(Mirrored { determinant: -1.0 })
+xf_flatten_z	outcome	Err(Singular { flatness: 0.0 })
+xf_wall_rot	mint_opening_a	Ok
+xf_wall_rot	mint_opening_b	Ok
+xf_wall_rot	kernel_solid_volume	5.52000000000102720e0
+xf_wall_rot	kernel_validate_defects	0
+xf_wall_rot	kernel_shells	1
+xf_wall_rot	kernel_q_class	Wall
+xf_wall_rot	kernel_q_volume	5.52000000000102720e0
+xf_wall_rot	kernel_q_footprint	2.48000000000029130e0
+xf_wall_rot	kernel_q_wall_gross_side_area	3.10800000000003003e1
+xf_wall_rot	kernel_q_wall_net_side_area	2.86800000000003230e1
+xf_wall_rot	kernel_qto_NetVolume	5.52000000000102720e0
+xf_wall_rot	kernel_qto_NetFootprintArea	2.48000000000029130e0
+xf_wall_rot	kernel_qto_GrossSideArea	3.10800000000003003e1
+xf_wall_rot	kernel_qto_NetSideArea	2.86800000000003230e1
+xf_wall_rot	stl_file	xf_wall_rot.stl
+terrain_plane	kernel_solid_volume	3.50000000000000000e2
+terrain_plane	kernel_validate_defects	0
+terrain_plane	kernel_shells	1
+terrain_plane	kernel_q_class	Site
+terrain_plane	kernel_q_volume	3.50000000000000000e2
+terrain_plane	kernel_q_footprint	1.00000000000000000e2
+terrain_plane	stl_file	terrain_plane.stl
+contour_plane	kernel_chains	12
+contour_plane	kernel_levels	13
+terrain_hypar	kernel_solid_volume	2.25416666666666657e2
+terrain_hypar	kernel_validate_defects	0
+terrain_hypar	kernel_shells	1
+terrain_hypar	kernel_q_class	Site
+terrain_hypar	kernel_q_volume	2.25416666666666657e2
+terrain_hypar	kernel_q_footprint	1.00000000000000000e2
+terrain_hypar	stl_file	terrain_hypar.stl
+contour_hypar	kernel_chains	10
+contour_hypar	kernel_levels	11
+terrain_parab	kernel_solid_volume	1.33520833333333343e2
+terrain_parab	kernel_validate_defects	0
+terrain_parab	kernel_shells	1
+terrain_parab	kernel_q_class	Site
+terrain_parab	kernel_q_volume	1.33520833333333343e2
+terrain_parab	kernel_q_footprint	1.00000000000000000e2
+terrain_parab	stl_file	terrain_parab.stl
+contour_parab	kernel_chains	7
+contour_parab	kernel_levels	3
+neg_bowtie	outcome	Err(DegenerateRing { ring: 0 })
+neg_bowtie_asym	outcome	Err(SelfIntersectingRing { ring: 0, first: 3, second: 1 })
+neg_zero_height	outcome	Err(DegenerateSweep)
+neg_sweep_in_plane	outcome	Err(SweepInProfilePlane { depth: 0.0 })
+neg_collinear_ring	outcome	Err(DegenerateRing { ring: 0 })
+neg_repeated_corner	outcome	Err(CoincidentCorners { first: 1, second: 3, distance: 0.0 })
+neg_nonplanar_ring	outcome	Err(NonPlanarProfile { ring: 0, deviation: 0.14673479641335554 })
+neg_two_point_ring	outcome	Err(RingTooShort { ring: 0, edges: 2 })
+neg_nan_corner	outcome	Err(DegenerateProfileEdge { ring: 0, edge: 0 })
+neg_hole_outside	outcome	Err(HoleOutsideBoundary { ring: 1, corner: 7 })
+neg_crossing_holes	outcome	Err(CrossingRings { ring: 1, other: 2, first: 6, second: 11 })
+neg_arc_profile_edge	outcome	Err(CurvedProfileEdge { ring: 0, edge: 0 })
+neg_opening_larger_than_wall	outcome	Err(HostConsumed)
+neg_opening_through_wall_top	outcome	Err(HostCut { edge: EdgeId(EntityId { index: 1, generation: 0 }), face: FaceId(EntityId { index: 7, generation: 0 }) })
+neg_opening_flush_faces	outcome	Err(CoplanarFaces { host: FaceId(EntityId { index: 0, generation: 0 }), tool: FaceId(EntityId { index: 6, generation: 0 }), distance: 0.0 })
+neg_opening_disjoint	outcome	Err(Disjoint)
+neg_opening_blind_pocket	outcome	Ok((Some(5.25), 0))
+pos_opening_internal_void	outcome	Ok((Some(5.3), 0))
+neg_overlapping_openings	first	Ok
+neg_overlapping_openings	second	Err(Subtract(CoplanarFaces { host: FaceId(EntityId { index: 364, generation: 0 }), tool: FaceId(EntityId { index: 345, generation: 1 }), distance: 0.0 }))
+neg_overlap_wall	kernel_solid_volume	5.04000000000000359e0
+neg_overlap_wall	kernel_validate_defects	0
+neg_overlap_wall	kernel_shells	1
+neg_overlap_wall	kernel_q_class	Wall
+neg_overlap_wall	kernel_q_volume	5.04000000000000359e0
+neg_overlap_wall	kernel_q_footprint	2.15999999999999659e0
+neg_overlap_wall	kernel_q_wall_gross_side_area	2.01600000000000037e1
+neg_overlap_wall	kernel_q_wall_net_side_area	1.89600000000000151e1
+neg_overlap_wall	kernel_qto_NetVolume	5.04000000000000359e0
+neg_overlap_wall	kernel_qto_NetFootprintArea	2.15999999999999659e0
+neg_overlap_wall	kernel_qto_GrossSideArea	2.01600000000000037e1
+neg_overlap_wall	kernel_qto_NetSideArea	1.89600000000000151e1
+neg_overlap_wall	stl_file	neg_overlap_wall.stl
+neg_terrain_base_above	outcome	Err(BaseAboveTerrain { highest: 2.2 })
+neg_terrain_coarse_boundary_parab	outcome	Err(ChordOffSurface { corner: 0, deviation: 0.5 })
+document	obj_file	document.obj
+document	ifc_file	document.ifc

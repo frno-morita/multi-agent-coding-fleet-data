@@ -1,0 +1,76 @@
+## 1. validate fixtures v1..v6
+v1 exit=0 in_bytes=6025 report={"schema":1,"outcome":"valid","format":"aurora","summary":{"document":"67e55044-10b1-426f-9a47-249bc5f95324","schema":1,"writer":"0.1.0","revision":3,"elements":3,"levels":2,"curves":2,"solids":2,"shells":2,"faces":12,"edges":24,"vertices":16},"lineage":null,"georeference":null,"quantities":null,"refusal":null,"findings":[],"findingCount":0}
+v2 exit=0 in_bytes=6026 report={"schema":1,"outcome":"valid","format":"aurora","summary":{"document":"67e55044-10b1-426f-9a47-249bc5f95324","schema":2,"writer":"0.1.0","revision":3,"elements":3,"levels":2,"curves":2,"solids":2,"shells":2,"faces":12,"edges":24,"vertices":16},"lineage":null,"georeference":null,"quantities":null,"refusal":null,"findings":[],"findingCount":0}
+v3 exit=0 in_bytes=6030 report={"schema":1,"outcome":"valid","format":"aurora","summary":{"document":"67e55044-10b1-426f-9a47-249bc5f95324","schema":3,"writer":"0.1.0","revision":3,"elements":3,"levels":2,"curves":2,"solids":2,"shells":2,"faces":12,"edges":24,"vertices":16},"lineage":null,"georeference":null,"quantities":null,"refusal":null,"findings":[],"findingCount":0}
+v4 exit=0 in_bytes=6042 report={"schema":1,"outcome":"valid","format":"aurora","summary":{"document":"67e55044-10b1-426f-9a47-249bc5f95324","schema":4,"writer":"0.1.0","revision":3,"elements":3,"levels":2,"curves":2,"solids":2,"shells":2,"faces":12,"edges":24,"vertices":16},"lineage":null,"georeference":null,"quantities":null,"refusal":null,"findings":[],"findingCount":0}
+v5 exit=0 in_bytes=6046 report={"schema":1,"outcome":"valid","format":"aurora","summary":{"document":"67e55044-10b1-426f-9a47-249bc5f95324","schema":5,"writer":"0.1.0","revision":3,"elements":3,"levels":2,"curves":2,"solids":2,"shells":2,"faces":12,"edges":24,"vertices":16},"lineage":null,"georeference":null,"quantities":null,"refusal":null,"findings":[],"findingCount":0}
+v6 exit=0 in_bytes=6050 report={"schema":1,"outcome":"valid","format":"aurora","summary":{"document":"67e55044-10b1-426f-9a47-249bc5f95324","schema":6,"writer":"0.1.0","revision":3,"elements":3,"levels":2,"curves":2,"solids":2,"shells":2,"faces":12,"edges":24,"vertices":16},"lineage":null,"georeference":null,"quantities":null,"refusal":null,"findings":[],"findingCount":0}
+
+## 2. convert v6 to every output format (twice, for determinism)
+aurora exit=0 bytes=6050 sha256=95f587cc0366cb17 deterministic=yes err=
+dxf exit=0 bytes=3118 sha256=0527e0cdcb8028ae deterministic=yes err=
+glb exit=0 bytes=3884 sha256=87a878a1143baa1c deterministic=yes err=
+ifc exit=0 bytes=5408 sha256=c00f525da914d457 deterministic=yes err=
+obj exit=0 bytes=4076 sha256=8fd0499d2f5d89e4 deterministic=yes err=
+stl exit=0 bytes=1284 sha256=7c22658cc8411b52 deterministic=yes err=
+
+## 3. read our own exports back (internal round trip; NOT independent)
+validate --format dxf exit=3 report={"schema":1,"outcome":"refused","format":"dxf","summary":null,"lineage":null,"georeference":null,"quantities":null,"refusal":{"code":"tolerance-required","message":"reading dxf needs an explicit tolerance: a foreign drawing carries none of its own, and one that is guessed at is a modelling decision made by a server"},"findings":[],"findingCount":0} err=
+convert --format dxf --to aurora exit=3 bytes=0 err=this build cannot convert dxf to aurora: reading dxf yields neutral linework, and assembling a document from it is not part of this service
+validate --format ifc exit=3 report={"schema":1,"outcome":"refused","format":"ifc","summary":null,"lineage":null,"georeference":null,"quantities":null,"refusal":{"code":"format-not-readable","message":"this build writes ifc and does not read it: there is no importer for it yet"},"findings":[],"findingCount":0} err=
+convert --format ifc --to aurora exit=3 bytes=0 err=this build writes ifc and does not read it: there is no importer for it yet
+
+## 4. scripted headless session over a blank document
+blank validate exit=0 {"schema":1,"outcome":"valid","format":"aurora","summary":{"document":"03030303-0303-0303-0303-030303030303","schema":6,"writer":"0.1.0","revision":0,"elements":0,"levels":0,"curves":0,"solids":0,"shells":0,"faces":0,"edges":0,"vertices":0},"lineage":null,"georeference":null,"quantities":null,"refusal":null,"findings":[],"findingCount":0}
+run day14.txt exit=0 out_bytes=15333
+report: {"schema":1,"outcome":"completed","refusal":null,"linesRun":36,"committed":7,"refused":0,"lines":[{"line":4,"input":"Box","result":"started"},{"line":4,"input":"0,0,0","result":"answered"},{"line":4,"input":"4,3,0","result":"answered"},{"line":4,"input":"3","result":"answered"},{"line":6,"input":"Wall","result":"started"},{"line":6,"input":"Width=0.3","result":"option Width=0.3"},{"line":6,"input":"Height=2.8","result":"option Height=2.8"},{"line":6,"input":"10,0","result":"answered"},{"line":6,"input":"18,0","result":"answered"},{"line":6,"input":"18,6","result":"answered"},{"line":6,"input":"10,6","result":"answered"},{"line":6,"input":"","result":"completed"},{"line":8,"input":"Rectangle","result":"started"},{"line":8,"input":"0,10","result":"answered"},{"line":8,"input":"5,14","result":"answered"},{"line":9,"input":"Circle","result":"started"},{"line":9,"input":"10,12","result":"answered"},{"line":9,"input":"2","result":"answered"},{"line":10,"input":"Polyline","result":"started"},{"line":10,"input":"20,10","result":"answered"},{"line":10,"input":"25,10","result":"answered"},{"line":10,"input":"25,14","result":"answered"},{"line":10,"input":"","result":"completed"},{"line":11,"input":"Line","result":"started"},{"line":11,"input":"0,20","result":"answered"},{"line":11,"input":"10,20","result":"answered"},{"line":13,"input":"CPlane","result":"started"},{"line":13,"input":"Elevation","result":"answered"},{"line":13,"input":"3","result":"answered"},{"line":14,"input":"Box","result":"started"},{"line":14,"input":"0,0,0","result":"answered"},{"line":14,"input":"2,2,0","result":"answered"},{"line":14,"input":"1","result":"answered"},{"line":16,"input":"Distance","result":"started"},{"line":16,"input":"0,0","result":"answered"},{"line":16,"input":"3,4","result":"answered; Distance: 5 m, dx: 3 m, dy: 4 m, dz: 0 m"}]}
+run deterministic: yes
+day14 validate exit=0 {"schema":1,"outcome":"valid","format":"aurora","summary":{"document":"03030303-0303-0303-0303-030303030303","schema":6,"writer":"0.1.0","revision":1,"elements":5,"levels":0,"curves":4,"solids":5,"shells":5,"faces":30,"edges":60,"vertices":40},"lineage":null,"georeference":null,"quantities":null,"refusal":null,"findings":[],"findingCount":0}
+day14 convert dxf exit=0 bytes=7839 err=
+day14 convert glb exit=0 bytes=7688 err=
+day14 convert ifc exit=0 bytes=6938 err=
+day14 convert obj exit=0 bytes=6644 err=
+day14 convert stl exit=0 bytes=3084 err=
+
+## 5. one-command scripts: what a headless script can and cannot reach
+Line	exit=0		
+Polyline	exit=0		
+Rectangle	exit=0		
+Circle	exit=0		
+Box	exit=0		
+Box Parametric=Yes	exit=5	"code":"derived-not-savable"	"message":"line 1: the script minted a parametric element (`Parametric=Yes`), and the format cannot carry one today: the encoder writes the derived solid its de
+ExtrudeCrv	exit=5	"code":"unfinished-command"	"message":"the script ended with `ExtrudeCrv` still waiting for input (last input on line 1); the run was cancelled and nothing was written"
+Move	exit=5	"code":"command-refused"	"message":"line 1: `Move`: this command works on what is selected and nothing is; select an object or a curve first"
+Copy	exit=5	"code":"command-refused"	"message":"line 1: `Copy`: this command works on what is selected and nothing is; select an object or a curve first"
+Rotate	exit=5	"code":"command-refused"	"message":"line 1: `Rotate`: this command works on what is selected and nothing is; select an object or a curve first"
+CPlane	exit=0		
+Offset	exit=5	"code":"unfinished-command"	"message":"the script ended with `Offset` still waiting for input (last input on line 1); the run was cancelled and nothing was written"
+Drape	exit=5	"code":"command-refused"	"message":"line 1: `Drape`: nothing has been drawn to extrude; draw a curve first"
+ContourLabel	exit=5	"code":"unfinished-command"	"message":"the script ended with `ContourLabel` still waiting for input (last input on line 1); the run was cancelled and nothing was written"
+Wall	exit=0		
+Door	exit=5	"code":"unfinished-command"	"message":"the script ended with `Door` still waiting for input (last input on line 1); the run was cancelled and nothing was written"
+Window	exit=5	"code":"unfinished-command"	"message":"the script ended with `Window` still waiting for input (last input on line 1); the run was cancelled and nothing was written"
+Levels	exit=0		
+Distance	exit=0		
+Trim	exit=5	"code":"unfinished-command"	"message":"the script ended with `Trim` still waiting for input (last input on line 1); the run was cancelled and nothing was written"
+Extend	exit=5	"code":"unfinished-command"	"message":"the script ended with `Extend` still waiting for input (last input on line 1); the run was cancelled and nothing was written"
+SetProperty	exit=5	"code":"unknown-command"	"message":"line 1: `SetProperty`: unknown command `SetProperty`"
+RecipeEdit	exit=5	"code":"unknown-command"	"message":"line 1: `RecipeEdit`: unknown command `RecipeEdit`"
+ZoomExtents	exit=5	"code":"command-not-runnable"	"message":"line 1: `ZoomExtents` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Delete	exit=5	"code":"command-not-runnable"	"message":"line 1: `Delete` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Hide	exit=5	"code":"command-not-runnable"	"message":"line 1: `Hide` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Show	exit=5	"code":"command-not-runnable"	"message":"line 1: `Show` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+SelAll	exit=5	"code":"command-not-runnable"	"message":"line 1: `SelAll` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+SelNone	exit=5	"code":"command-not-runnable"	"message":"line 1: `SelNone` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Undo	exit=5	"code":"command-not-runnable"	"message":"line 1: `Undo` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Redo	exit=5	"code":"command-not-runnable"	"message":"line 1: `Redo` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Units	exit=5	"code":"command-not-runnable"	"message":"line 1: `Units` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Level	exit=5	"code":"command-not-runnable"	"message":"line 1: `Level` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+SiteLocation	exit=5	"code":"command-not-runnable"	"message":"line 1: `SiteLocation` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+ImportTerrain	exit=5	"code":"command-not-runnable"	"message":"line 1: `ImportTerrain` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Contour	exit=5	"code":"command-not-runnable"	"message":"line 1: `Contour` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Section	exit=5	"code":"command-not-runnable"	"message":"line 1: `Section` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Commands	exit=5	"code":"command-not-runnable"	"message":"line 1: `Commands` is performed by the seat and cannot run headlessly: there is no App behind a script to perform it"
+Explode(x reserved)	exit=5	"code":"unknown-command"	"message":"line 1: `x`: unknown command `x`"
+Param(reserved)	exit=5	"code":"unknown-command"	"message":"line 1: `Param`: unknown command `Param`"
+## done
