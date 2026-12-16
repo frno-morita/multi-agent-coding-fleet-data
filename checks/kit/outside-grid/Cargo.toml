@@ -1,0 +1,12 @@
+[package]
+name = "outside-grid"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# @WORK@ is replaced by run.sh with the folder in which the kit works.
+[dependencies]
+aurora-kernel = { path = "@WORK@/study-end/crate" }
+glam = "0.30"
+
+[workspace]

@@ -14,7 +14,7 @@ The application and the coordination layer that the sessions built are in a sepa
 | `analysis/decisions.tsv`, `decision-*.tsv`, `decision-buckets.md` | The 101 decision records with their dates and subjects, the citations between them, and the reasons for the coding |
 | `analysis/telemetry-summary.tsv`, `draft-recheck.tsv` | The numbers that the paper quotes |
 | `analysis/recount/` | Commits, lines, tests, completions and capabilities at the study-end commit, and the 97 gate and landing events of the trial that survive |
-| `checks/` | Scripts, outputs and logs of the author-written checks |
+| `checks/` | Scripts, outputs and logs of the author-written checks. `checks/kit/run.sh` repeats those behind Tables 8 and 9 |
 | `scripts/` | The scripts behind every table and figure |
 
 Appendix C of the paper defines the fields of a session row. Times are in UTC, durations in seconds, and `-` means that no value was recorded.
@@ -40,6 +40,12 @@ sh scripts/recount/run_all.sh                         # analysis/recount/
 ```
 
 `build_corpus.py`, `draft_recheck.py` and the recount need only Python 3.9 or later and git.
+
+The checks of the application's output need nothing from the steps above. They fetch the study repository, build it, and compare each result with Tables 8 and 9 (see [`checks/`](checks/README.md)):
+
+```
+bash checks/kit/run.sh
+```
 
 ## What is not here
 
