@@ -1,6 +1,6 @@
 # Recount of what the fleet produced
 
-Every table here is written by a script in `scripts/recount/`, which states its rules in its docstring. `sh scripts/recount/run_all.sh` rebuilds them all from the study repository.
+Every table here is written by a script in `scripts/recount/`, which states its rules in its docstring. `sh scripts/recount/run_all.sh` rebuilds them from the study repository, except `board-events.tsv`: `board_events.py` reads it from a coordination board that exists on one machine only and is not public.
 
 | Figure at the study-end commit `e0324546` | Value | Table |
 | --- | --- | --- |
@@ -11,6 +11,6 @@ Every table here is written by a script in `scripts/recount/`, which states its 
 | `cargo test --workspace` | 2,396 passed, 0 failed, 5 ignored | `tests-executed.tsv`, `raw/` |
 | Completion markers | 528, of which 25 were forced past a failing gate | `completions-by-day.tsv` |
 
-Other tables: `gate-legs.tsv` (what the gate ran), `selftest-summary.tsv` (checks of the coordination layer), `declared-*.tsv` (declared files against changed files), and `capabilities.md` with `capabilities.tsv` (what the application could do).
+Other tables: `gate-legs.tsv` (what the gate ran), `selftest-summary.tsv` (checks of the coordination layer), `declared-*.tsv` (declared files against changed files), `board-events.tsv` (the 97 gate runs and landing attempts whose record survives), and `capabilities.md` with `capabilities.tsv` (what the application could do).
 
 Rows named `draft-*` or `check:*` compare a count with an earlier draft of the paper or with a second count. They are kept because the scripts print them.

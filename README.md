@@ -13,7 +13,7 @@ The application and the coordination layer that the sessions built are in a sepa
 | `stats-all.tsv` | The authors' telemetry export, cut at 19 August 2026: 583 rows, of which one is excluded from the corpus (see below) |
 | `analysis/decisions.tsv`, `decision-*.tsv`, `decision-buckets.md` | The 101 decision records with their dates and subjects, the citations between them, and the reasons for the coding |
 | `analysis/telemetry-summary.tsv`, `draft-recheck.tsv` | The numbers that the paper quotes |
-| `analysis/recount/` | Commits, lines, tests, completions and capabilities at the study-end commit |
+| `analysis/recount/` | Commits, lines, tests, completions and capabilities at the study-end commit, and the 97 gate and landing events of the trial that survive |
 | `checks/` | Scripts, outputs and logs of the author-written checks |
 | `scripts/` | The scripts behind every table and figure |
 
